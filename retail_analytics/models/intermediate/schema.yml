@@ -1,0 +1,228 @@
+version: 2
+
+models:
+
+  ########################################################
+  # INT CUSTOMER LATEST
+  ########################################################
+
+  - name: int_customer_latest
+    description: >
+      Customer intermediate model producing the latest customer
+      record per customer_id after handling duplicate and
+      slowly changing customer records.
+
+    columns:
+
+      - name: customer_id
+        description: Business identifier for the customer.
+
+      - name: full_name
+        description: Standardized customer full name.
+
+      - name: email
+        description: Cleaned customer email address.
+
+      - name: phone
+        description: Customer phone number.
+
+      - name: gender
+        description: Standardized gender classification.
+
+      - name: date_of_birth
+        description: Validated customer birth date.
+
+      - name: customer_age
+        description: Customer age calculated using signup date as reference date.
+
+      - name: signup_date
+        description: Customer signup timestamp.
+
+      - name: city
+        description: Standardized customer city.
+
+      - name: state
+        description: Customer state or province.
+
+      - name: country
+        description: Standardized customer country.
+
+      - name: loyalty_status
+        description: Latest loyalty tier for the customer.
+
+      - name: is_active
+        description: Indicator showing customer active status.
+
+      - name: updated_at
+        description: Latest source update timestamp.
+
+  ########################################################
+  # INT ORDER ITEM ENRICHED
+  ########################################################
+
+  - name: int_order_item_enriched
+    description: >
+      Order-item grain intermediate model enriching sales line items
+      with order context, product attributes, profitability metrics
+      and anomaly detection flags.
+
+    columns:
+
+      - name: order_item_id
+        description: Unique order line identifier.
+
+      - name: order_id
+        description: Parent order identifier.
+
+      - name: product_id
+        description: Product identifier.
+
+      - name: customer_id
+        description: Customer associated with the order.
+
+      - name: order_date
+        description: Order creation timestamp.
+
+      - name: order_status
+        description: Order lifecycle status.
+
+      - name: sales_channel
+        description: Channel through which the order was placed.
+
+      - name: category
+        description: Product category.
+
+      - name: subcategory
+        description: Product subcategory.
+
+      - name: brand
+        description: Product brand.
+
+      - name: quantity
+        description: Ordered quantity.
+
+      - name: unit_price
+        description: Selling price per unit.
+
+      - name: discount_amount
+        description: Discount applied to the order line.
+
+      - name: line_total
+        description: Net sales amount for the order line.
+
+      - name: cost_price
+        description: Product cost basis.
+
+      - name: estimated_cost
+        description: Estimated cost of goods sold for the order line.
+
+      - name: gross_margin
+        description: Estimated gross profit amount.
+
+      - name: gross_margin_pct
+        description: Estimated gross margin percentage.
+
+      - name: discontinued_flag
+        description: Product lifecycle indicator.
+
+      - name: has_missing_product_reference
+        description: Flag identifying invalid product references.
+
+      - name: is_discontinued_product_sale
+        description: Flag identifying sales involving discontinued products.
+
+      - name: has_negative_quantity
+        description: Flag identifying negative quantity transactions.
+
+      - name: has_extreme_price
+        description: Flag identifying extreme pricing anomalies.
+
+      - name: has_missing_order_reference
+        description: Flag identifying orphaned order item records.
+
+      - name: anomaly_score
+        description: Aggregate anomaly severity score for the order line.
+
+  ########################################################
+  # INT ORDER FINANCIAL RECONCILIATION
+  ########################################################
+
+  - name: int_order_financial_reconciliation
+    description: >
+      Order-grain intermediate model supporting financial controls,
+      payment reconciliation, referential integrity monitoring and
+      order-level anomaly classification.
+
+    columns:
+
+      - name: order_id
+        description: Business identifier for the order.
+
+      - name: customer_id
+        description: Customer associated with the order.
+
+      - name: order_date
+        description: Order creation timestamp.
+
+      - name: order_status
+        description: Order lifecycle status.
+
+      - name: order_total
+        description: Recorded order total from source systems.
+
+      - name: shipping_cost
+        description: Shipping charge applied to the order.
+
+      - name: item_count
+        description: Number of order lines in the order.
+
+      - name: calculated_order_total
+        description: Reconstructed order value from order items.
+
+      - name: payment_count
+        description: Number of recorded payment transactions.
+
+      - name: total_paid
+        description: Total captured payment amount.
+
+      - name: return_count
+        description: Number of recorded returns.
+
+      - name: total_refunded
+        description: Total refund amount.
+
+      - name: gross_order_revenue
+        description: Gross reconstructed order revenue before refunds.
+
+      - name: net_order_revenue
+        description: Net revenue after refund adjustments.
+
+      - name: payment_coverage_ratio
+        description: Ratio of captured payment amount to order total.
+
+      - name: orphan_item_count
+        description: Number of orphaned order item records.
+
+      - name: invalid_product_count
+        description: Number of invalid product references detected.
+
+      - name: is_missing_payment
+        description: Flag identifying missing payment activity.
+
+      - name: has_payment_mismatch
+        description: Flag identifying payment reconciliation failures.
+
+      - name: has_order_total_mismatch
+        description: Flag identifying order total reconstruction failures.
+
+      - name: has_orphan_activity
+        description: Flag identifying orphaned order item activity.
+
+      - name: has_invalid_product_activity
+        description: Flag identifying invalid product reference activity.
+
+      - name: reconciliation_status
+        description: Business classification describing reconciliation outcome.
+
+      - name: anomaly_score
+        description: Aggregate order-level anomaly severity score.

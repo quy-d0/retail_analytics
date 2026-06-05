@@ -1,0 +1,229 @@
+version: 2
+
+models:
+
+  ########################################################
+  # STG CUSTOMERS
+  ########################################################
+
+  - name: stg_customers
+    description: >
+      Cleaned customer staging model containing standardized customer
+      attributes, normalized demographics, validated emails and
+      deduplicated customer records.
+
+    columns:
+
+      - name: customer_id
+        description: Business identifier for the customer.
+
+      - name: first_name, last_name
+        description: Standardized customer full name.
+
+      - name: email
+        description: Normalized customer email address.
+
+      - name: phone
+        description: Customer phone number.
+
+      - name: gender
+        description: Standardized customer gender value.
+
+      - name: date_of_birth
+        description: Customer birth date after anomaly handling.
+
+      - name: signup_date
+        description: Customer registration timestamp.
+
+      - name: city
+        description: Standardized customer city.
+
+      - name: state
+        description: Customer state or province.
+
+      - name: country
+        description: Standardized customer country value.
+
+      - name: loyalty_status
+        description: Customer loyalty program tier.
+
+      - name: is_active
+        description: Indicator showing whether the customer is active.
+
+      - name: updated_at
+        description: Source update timestamp.
+
+  ########################################################
+  # STG PRODUCTS
+  ########################################################
+
+  - name: stg_products
+    description: >
+      Cleaned product staging model containing standardized catalog,
+      pricing and product lifecycle attributes.
+
+    columns:
+
+      - name: product_id
+        description: Business identifier for the product.
+
+      - name: sku
+        description: Product stock keeping unit.
+
+      - name: product_name
+        description: Product display name.
+
+      - name: category
+        description: Standardized product category.
+
+      - name: subcategory
+        description: Product subcategory.
+
+      - name: brand
+        description: Product manufacturer or brand.
+
+      - name: cost_price
+        description: Product cost price.
+
+      - name: retail_price
+        description: Product retail selling price.
+
+      - name: launch_date
+        description: Product launch date.
+
+      - name: discontinued_flag
+        description: Indicator showing whether the product is discontinued.
+
+  ########################################################
+  # STG ORDERS
+  ########################################################
+
+  - name: stg_orders
+    description: >
+      Cleaned order staging model containing normalized order attributes,
+      standardized statuses and shipping information.
+
+    columns:
+
+      - name: order_id
+        description: Business identifier for the order.
+
+      - name: customer_id
+        description: Customer associated with the order.
+
+      - name: order_date
+        description: Order creation timestamp.
+
+      - name: order_status
+        description: Standardized order lifecycle status.
+
+      - name: sales_channel
+        description: Channel through which the order was placed.
+
+      - name: shipping_city
+        description: Shipping destination city.
+
+      - name: shipping_state
+        description: Shipping destination state or province.
+
+      - name: shipping_country
+        description: Shipping destination country.
+
+      - name: shipping_cost
+        description: Shipping charge applied to the order.
+
+      - name: order_total
+        description: Final recorded order amount.
+
+  ########################################################
+  # STG ORDER ITEMS
+  ########################################################
+
+  - name: stg_order_items
+    description: >
+      Cleaned order item staging model containing line-level sales
+      transactions, quantities, discounts and pricing information.
+
+    columns:
+
+      - name: order_item_id
+        description: Unique order line identifier.
+
+      - name: order_id
+        description: Parent order identifier.
+
+      - name: product_id
+        description: Product associated with the order line.
+
+      - name: quantity
+        description: Ordered quantity.
+
+      - name: unit_price
+        description: Selling price per unit.
+
+      - name: discount_amount
+        description: Discount applied to the order line.
+
+      - name: line_total
+        description: Net order line amount.
+
+  ########################################################
+  # STG PAYMENTS
+  ########################################################
+
+  - name: stg_payments
+    description: >
+      Cleaned payment staging model containing standardized payment
+      methods, statuses and captured payment amounts.
+
+    columns:
+
+      - name: payment_id
+        description: Business identifier for the payment transaction.
+
+      - name: order_id
+        description: Order associated with the payment.
+
+      - name: payment_date
+        description: Payment processing timestamp.
+
+      - name: payment_method
+        description: Standardized payment method.
+
+      - name: payment_status
+        description: Standardized payment status.
+
+      - name: amount_paid
+        description: Recorded payment amount.
+
+  ########################################################
+  # STG RETURNS
+  ########################################################
+
+  - name: stg_returns
+    description: >
+      Cleaned returns staging model containing return events,
+      refund values and operational return statuses.
+
+    columns:
+
+      - name: return_id
+        description: Business identifier for the return transaction.
+
+      - name: order_id
+        description: Related order identifier.
+
+      - name: product_id
+        description: Returned product identifier.
+
+      - name: return_date
+        description: Return processing date.
+
+      - name: return_reason
+        description: Business reason for the return.
+
+      - name: refund_amount
+        description: Monetary refund amount.
+
+      - name: return_status
+        description: Return workflow status.

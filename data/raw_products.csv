@@ -1,0 +1,199 @@
+product_id,sku,product_name,category,subcategory,brand,cost_price,retail_price,launch_date,discontinued_flag
+PROD00001,SKU-1001,Gaming Keyboard,Electronics,Accessories,Razer,98.49,180.99,2025-08-22,True
+PROD00002,SKU-1002,Gaming Keyboard,Electronics,Accessories,Philips,443.2,1002.85,2023-01-16,True
+PROD00003,SKU-1003,Wireless Mouse,Electronics,Accessories,HP,216.07,387.1,2024-01-23,False
+PROD00004,SKU-1004,Laptop Stand,electronics,Office,Samsung,72.96,158.73,2024-09-15,False
+PROD00005,SKU-1005,Wireless Mouse,Electronics,Accessories,Logitech,59.47,72.41,2024-05-30,False
+PROD00006,SKU-1006,Wireless Mouse,Electronics,Accessories,Logitech,137.49,332.75,2022-06-27,False
+PROD00007,SKU-1007,Wireless Mouse,Electronics,Accessories,Samsung,273.47,619.06,2022-03-19,False
+PROD00008,SKU-1008,Monitor,Electronics,Displays,Razer,381.04,899.3,2024-03-15,False
+PROD00009,SKU-1009,Gaming Keyboard,Electronics,Accessories,,125.69,239.64,2024-11-06,False
+PROD00010,SKU-1010,Wireless Mouse,Electronics,Accessories,HP,55.89,88.63,2025-09-01,False
+PROD00011,SKU-1011,Gaming Keyboard,Electronics,Accessories,Razer,16.88,29.63,2022-03-30,False
+PROD00012,SKU-1012,Monitor,Electronics,Displays,Dell,344.95,734.5,2025-08-28,False
+PROD00013,SKU-1013,Wireless Mouse,Electronics,Accessories,Samsung,116.14,283.78,2022-08-30,False
+PROD00014,SKU-1014,Wireless Mouse,electronics,Accessories,Logitech,183.44,440.64,2021-08-02,False
+PROD00015,SKU-1015,Gaming Keyboard,Electronics,Accessories,HP,217.17,355.14,2024-08-20,False
+PROD00016,SKU-1016,USB-C Hub,Electronics,Accessories,Razer,314.26,494.36,2025-06-10,False
+PROD00017,SKU-DUPLICATE,USB-C Hub,Electronics,Accessories,Samsung,466.78,,2021-09-14,False
+PROD00018,SKU-1018,Gaming Keyboard,Electronics,Accessories,Dell,390.0,542.32,2023-11-08,False
+PROD00019,SKU-DUPLICATE,Monitor,Electronics,Displays,Razer,408.25,,2022-10-03,False
+PROD00020,SKU-1020,USB-C Hub,Electronics,Accessories,Sony,497.41,714.5,2022-09-03,False
+PROD00021,SKU-1021,Monitor,Electronics,Displays,Sony,348.24,605.29,2025-04-28,False
+PROD00022,SKU-1022,Gaming Keyboard,Electronics,Accessories,Dell,194.68,372.64,2022-01-20,False
+PROD00023,SKU-1023,Gaming Keyboard,Electronics,Accessories,Philips,195.39,382.04,2022-03-06,False
+PROD00024,SKU-1024,Gaming Keyboard,Electronics,Accessories,Sony,184.05,269.5,2023-05-10,False
+PROD00025,SKU-1025,Gaming Keyboard,Electronics,Accessories,Apple,460.85,588.71,2023-03-21,False
+PROD00026,SKU-1026,Gaming Keyboard,Electronics,Accessories,HP,418.45,802.15,2022-08-01,False
+PROD00027,SKU-1027,Gaming Keyboard,Electronics,Accessories,Apple,32.65,45.03,2022-10-03,False
+PROD00028,SKU-1028,Wireless Mouse,electronics,Accessories,Samsung,349.58,612.51,2025-08-26,False
+PROD00029,SKU-1029,Wireless Mouse,Electronics,Accessories,Apple,241.03,475.34,2025-10-11,False
+PROD00030,SKU-1030,Wireless Mouse,Electronics,Accessories,HP,126.3,153.61,2025-11-01,False
+PROD00031,SKU-DUPLICATE,Gaming Keyboard,Electronics,Accessories,Razer,237.53,,2024-04-15,False
+PROD00032,SKU-1032,USB-C Hub,electronics,Accessories,Samsung,224.77,458.15,2025-03-11,False
+PROD00033,SKU-1033,Wireless Mouse,Electronics,Accessories,HP,304.07,433.5,2022-07-02,False
+PROD00034,SKU-1034,Monitor,Electronics,Displays,,279.31,636.37,2024-04-08,False
+PROD00035,SKU-1035,Gaming Keyboard,Electronics,Accessories,,214.72,301.43,2023-11-10,False
+PROD00036,SKU-1036,Gaming Keyboard,electronics,Accessories,HP,372.85,641.5,2024-06-13,False
+PROD00037,SKU-1037,Laptop Stand,Electronics,Office,Dell,304.52,395.99,2025-01-18,False
+PROD00038,SKU-1038,Monitor,Electronics,Displays,HP,414.49,586.2,2021-09-22,False
+PROD00039,SKU-1039,Wireless Mouse,Electronics,Accessories,Sony,56.68,94.74,2024-09-06,True
+PROD00040,SKU-1040,USB-C Hub,Electronics,Accessories,Logitech,85.57,114.53,2023-06-02,False
+PROD00041,SKU-1041,USB-C Hub,Electronics,Accessories,Philips,97.93,143.2,2023-02-28,False
+PROD00042,SKU-1042,Laptop Stand,Electronics,Office,Logitech,284.57,550.03,2022-01-09,True
+PROD00043,SKU-1043,Wireless Mouse,Electronics,Accessories,Razer,472.04,571.65,2022-09-06,False
+PROD00044,SKU-1044,Laptop Stand,Electronics,Office,Apple,101.47,220.94,2026-03-17,False
+PROD00045,SKU-1045,Wireless Mouse,Electronics,Accessories,,169.0,399.76,2025-08-13,False
+PROD00046,SKU-1046,Gaming Keyboard,Electronics,Accessories,Logitech,16.72,37.37,2022-03-19,False
+PROD00047,SKU-1047,Gaming Keyboard,Electronics,Accessories,Philips,342.78,446.43,2021-07-06,False
+PROD00048,SKU-1048,Gaming Keyboard,Electronics,Accessories,,385.57,543.41,2022-08-07,False
+PROD00049,SKU-1049,Laptop Stand,Electronics,Office,Apple,327.44,788.9,2024-01-07,False
+PROD00050,SKU-1050,USB-C Hub,electronics,Accessories,HP,313.62,759.65,2026-01-14,False
+PROD00051,SKU-1051,Laptop Stand,Electronics,Office,Dell,305.4,746.83,2022-02-15,True
+PROD00052,SKU-1052,Wireless Mouse,Electronics,Accessories,Samsung,75.6,176.27,2025-08-18,False
+PROD00053,SKU-1053,Monitor,Electronics,Displays,Razer,160.29,386.98,2022-03-09,False
+PROD00054,SKU-1054,USB-C Hub,Electronics,Accessories,Razer,49.17,70.46,2025-04-03,False
+PROD00055,SKU-1055,USB-C Hub,Electronics,Accessories,Samsung,382.76,679.27,2024-01-20,False
+PROD00056,SKU-1056,Monitor,Electronics,Displays,Apple,24.6,56.99,2022-10-30,False
+PROD00057,SKU-1057,Laptop Stand,Electronics,Office,HP,423.19,1031.59,2023-11-25,False
+PROD00058,SKU-1058,USB-C Hub,electronics,Accessories,Logitech,439.32,1093.3,2022-10-04,False
+PROD00059,SKU-1059,Gaming Keyboard,Electronics,Accessories,Samsung,351.37,677.81,2021-12-18,False
+PROD00060,SKU-1060,Gaming Keyboard,Electronics,Accessories,Dell,287.22,663.47,2023-10-08,False
+PROD00061,SKU-1061,USB-C Hub,Electronics,Accessories,Dell,235.61,479.52,2026-04-16,False
+PROD00062,SKU-1062,Gaming Keyboard,Electronics,Accessories,HP,367.23,878.67,2024-06-22,False
+PROD00063,SKU-1063,USB-C Hub,Electronics,Accessories,Philips,36.91,60.72,2024-05-22,False
+PROD00064,SKU-1064,Monitor,Electronics,Displays,Dell,61.59,110.3,2022-02-22,False
+PROD00065,SKU-1065,Gaming Keyboard,Electronics,Accessories,HP,163.49,202.85,2021-12-28,True
+PROD00066,SKU-DUPLICATE,USB-C Hub,Electronics,Accessories,Philips,395.83,,2022-11-28,False
+PROD00067,SKU-1067,Storage Box,home,Storage,Samsung,138.57,280.8,2025-04-21,False
+PROD00068,SKU-1068,Vacuum Cleaner,Home,Cleaning,,152.68,324.58,2023-07-31,False
+PROD00069,SKU-1069,Desk Lamp,Home,Lighting,HP,96.12,122.06,2025-05-30,False
+PROD00070,SKU-1070,Desk Lamp,Home,Lighting,Dell,86.44,142.98,2023-07-25,False
+PROD00071,SKU-1071,Air Fryer,Home,Kitchen,HP,482.97,853.8,2025-02-22,False
+PROD00072,SKU-1072,Air Fryer,Home,Kitchen,Sony,43.52,90.01,2022-07-31,False
+PROD00073,SKU-1073,Desk Lamp,Home,Lighting,Dell,12.02,28.43,2022-06-10,False
+PROD00074,SKU-1074,Vacuum Cleaner,Home,Cleaning,Logitech,397.05,824.33,2026-03-22,False
+PROD00075,SKU-1075,Air Fryer,Home,Kitchen,Logitech,318.98,647.72,2025-07-15,False
+PROD00076,SKU-1076,Air Fryer,Home,Kitchen,HP,212.99,406.79,2021-09-21,False
+PROD00077,SKU-1077,Air Fryer,Home,Kitchen,Logitech,476.43,1173.57,2024-06-23,False
+PROD00078,SKU-1078,Desk Lamp,Home,Lighting,Samsung,13.01,30.78,2023-10-28,False
+PROD00079,SKU-1079,Storage Box,Home,Storage,HP,209.96,347.96,2024-10-17,False
+PROD00080,SKU-1080,Desk Lamp,Home,Lighting,Apple,61.12,87.31,2024-11-11,False
+PROD00081,SKU-1081,Air Fryer,Home,Kitchen,HP,273.67,464.15,2022-06-25,False
+PROD00082,SKU-1082,Vacuum Cleaner,Home,Cleaning,Logitech,497.7,1118.69,2025-02-18,False
+PROD00083,SKU-1083,Storage Box,Home,Storage,,56.32,122.49,2024-07-03,True
+PROD00084,SKU-1084,Storage Box,Home,Storage,HP,254.16,571.26,2025-09-29,False
+PROD00085,SKU-1085,Storage Box,Home,Storage,Samsung,278.04,375.03,2024-01-20,False
+PROD00086,SKU-1086,Storage Box,Home,Storage,HP,209.4,474.61,2024-07-24,True
+PROD00087,SKU-1087,Desk Lamp,Home,Lighting,Razer,392.19,729.41,2022-02-04,False
+PROD00088,SKU-1088,Storage Box,Home,Storage,Logitech,338.28,407.76,2024-11-24,True
+PROD00089,SKU-1089,Air Fryer,Home,Kitchen,Sony,396.3,908.72,2025-09-08,False
+PROD00090,SKU-1090,Storage Box,Home,Storage,HP,124.71,307.48,2025-03-19,False
+PROD00091,SKU-1091,Storage Box,Home,Storage,Apple,68.79,139.45,2023-08-15,False
+PROD00092,SKU-1092,Desk Lamp,home,Lighting,Apple,261.05,461.7,2021-09-30,False
+PROD00093,SKU-1093,Storage Box,Home,Storage,,422.3,851.15,2021-11-14,False
+PROD00094,SKU-1094,Desk Lamp,Home,Lighting,Apple,105.86,139.87,2023-06-20,True
+PROD00095,SKU-1095,Vacuum Cleaner,Home,Cleaning,Dell,288.04,355.12,2026-02-26,False
+PROD00096,SKU-1096,Desk Lamp,Home,Lighting,Philips,97.34,199.38,2021-06-14,False
+PROD00097,SKU-1097,Air Fryer,Home,Kitchen,Razer,364.52,819.89,2022-09-13,False
+PROD00098,SKU-1098,Desk Lamp,home,Lighting,Samsung,46.07,63.89,2022-04-13,False
+PROD00099,SKU-1099,Vacuum Cleaner,Home,Cleaning,Samsung,58.0,90.9,2023-11-10,True
+PROD00100,SKU-1100,Desk Lamp,Home,Lighting,Logitech,456.8,671.66,2024-07-31,False
+PROD00101,SKU-1101,Storage Box,Home,Storage,HP,479.81,623.37,2022-09-24,False
+PROD00102,SKU-1102,Storage Box,home,Storage,Apple,405.23,581.0,2026-03-27,False
+PROD00103,SKU-1103,Vacuum Cleaner,Home,Cleaning,,63.02,103.71,2024-10-12,True
+PROD00104,SKU-1104,Desk Lamp,home,Lighting,Logitech,463.66,672.63,2022-01-02,False
+PROD00105,SKU-1105,Air Fryer,Home,Kitchen,Logitech,112.07,187.65,2023-04-13,False
+PROD00106,SKU-1106,Air Fryer,Home,Kitchen,Razer,46.3,97.19,2024-09-08,False
+PROD00107,SKU-1107,Vacuum Cleaner,Home,Cleaning,Dell,177.53,340.32,2025-04-26,False
+PROD00108,SKU-1108,Storage Box,Home,Storage,Razer,461.56,703.93,2022-03-07,False
+PROD00109,SKU-1109,Vacuum Cleaner,Home,Cleaning,Philips,293.91,645.54,2024-05-09,False
+PROD00110,SKU-1110,Storage Box,Home,Storage,Razer,219.57,390.84,2025-05-07,False
+PROD00111,SKU-1111,Vacuum Cleaner,Home,Cleaning,Sony,305.61,537.3,2025-05-15,False
+PROD00112,SKU-1112,Vacuum Cleaner,Home,Cleaning,Razer,227.45,535.94,2025-12-08,False
+PROD00113,SKU-1113,Desk Lamp,Home,Lighting,,303.92,711.3,2025-05-04,False
+PROD00114,SKU-1114,Vacuum Cleaner,Home,Cleaning,Apple,61.75,139.05,2022-04-25,False
+PROD00115,SKU-DUPLICATE,Vacuum Cleaner,Home,Cleaning,Sony,111.52,,2022-02-11,False
+PROD00116,SKU-1116,Desk Lamp,Home,Lighting,Sony,345.7,736.98,2022-12-02,False
+PROD00117,SKU-1117,Vacuum Cleaner,Home,Cleaning,Samsung,195.87,388.28,2022-04-22,False
+PROD00118,SKU-1118,Vacuum Cleaner,Home,Cleaning,HP,289.1,589.81,2024-10-05,False
+PROD00119,SKU-1119,Desk Lamp,Home,Lighting,Logitech,103.08,130.35,2025-01-25,False
+PROD00120,SKU-1120,Storage Box,Home,Storage,HP,64.03,114.53,2023-01-30,False
+PROD00121,SKU-1121,Vacuum Cleaner,Home,Cleaning,Logitech,146.09,297.55,2024-10-19,False
+PROD00122,SKU-1122,Desk Lamp,home,Lighting,,69.87,171.66,2024-03-07,False
+PROD00123,SKU-1123,Vacuum Cleaner,Home,Cleaning,HP,172.01,210.05,2021-12-07,False
+PROD00124,SKU-1124,Desk Lamp,home,Lighting,Sony,162.01,267.25,2024-01-31,False
+PROD00125,SKU-1125,Vacuum Cleaner,Home,Cleaning,Samsung,199.7,420.45,2024-04-18,False
+PROD00126,SKU-1126,Vacuum Cleaner,home,Cleaning,Samsung,19.5,24.61,2025-07-09,False
+PROD00127,SKU-DUPLICATE,Storage Box,Home,Storage,Sony,117.04,,2023-03-12,False
+PROD00128,SKU-1128,Vacuum Cleaner,Home,Cleaning,Logitech,467.38,1088.26,2025-06-08,False
+PROD00129,SKU-1129,Desk Lamp,Home,Lighting,HP,42.15,68.63,2022-05-11,False
+PROD00130,SKU-1130,Air Fryer,Home,Kitchen,Sony,462.8,906.39,2023-10-02,False
+PROD00131,SKU-1131,Storage Box,Home,Storage,Philips,320.27,662.54,2025-04-02,False
+PROD00132,SKU-1132,Storage Box,Home,Storage,Philips,488.29,790.29,2021-09-16,True
+PROD00133,SKU-1133,Printer Paper,Office Supplies,Stationery,Philips,357.13,592.45,2026-01-08,False
+PROD00134,SKU-1134,Whiteboard,office supplies,Office,Dell,428.65,901.65,2022-09-16,True
+PROD00135,SKU-1135,Notebook,Office Supplies,Stationery,Dell,336.9,609.32,2025-05-20,False
+PROD00136,SKU-1136,Notebook,Office Supplies,Stationery,Sony,407.93,893.4,2022-08-16,False
+PROD00137,SKU-1137,Printer Paper,Office Supplies,Stationery,Samsung,355.71,729.87,2023-03-15,False
+PROD00138,SKU-1138,Notebook,Office Supplies,Stationery,,458.77,780.48,2024-02-09,False
+PROD00139,SKU-1139,Printer Paper,Office Supplies,Stationery,Razer,98.04,153.06,2026-03-21,False
+PROD00140,SKU-1140,Whiteboard,Office Supplies,Office,Samsung,325.95,453.55,2021-08-26,False
+PROD00141,SKU-DUPLICATE,Printer Paper,Office Supplies,Stationery,Dell,97.58,,2024-08-14,False
+PROD00142,SKU-DUPLICATE,Notebook,Office Supplies,Stationery,Apple,463.83,,2021-11-30,False
+PROD00143,SKU-1143,Printer Paper,Office Supplies,Stationery,Samsung,256.42,325.42,2024-06-17,True
+PROD00144,SKU-1144,Printer Paper,Office Supplies,Stationery,HP,367.34,642.61,2025-01-16,False
+PROD00145,SKU-1145,Printer Paper,Office Supplies,Stationery,Logitech,267.13,491.97,2025-05-30,False
+PROD00146,SKU-1146,Notebook,office supplies,Stationery,Razer,113.69,144.28,2023-03-15,False
+PROD00147,SKU-1147,Whiteboard,Office Supplies,Office,HP,55.01,82.21,2021-11-05,False
+PROD00148,SKU-1148,Notebook,Office Supplies,Stationery,Dell,113.84,258.56,2023-03-09,False
+PROD00149,SKU-1149,Notebook,Office Supplies,Stationery,Logitech,177.08,278.79,2021-07-31,True
+PROD00150,SKU-1150,Whiteboard,Office Supplies,Office,Philips,454.35,912.68,2024-12-24,False
+PROD00151,SKU-1151,Whiteboard,Office Supplies,Office,Apple,39.38,56.85,2023-09-06,False
+PROD00152,SKU-1152,Whiteboard,Office Supplies,Office,Razer,239.93,392.11,2023-07-13,False
+PROD00153,SKU-1153,Notebook,Office Supplies,Stationery,Dell,341.21,787.86,2022-11-19,False
+PROD00154,SKU-1154,Printer Paper,office supplies,Stationery,Logitech,437.24,793.3,2022-02-04,False
+PROD00155,SKU-1155,Printer Paper,Office Supplies,Stationery,Apple,418.5,787.97,2022-08-04,False
+PROD00156,SKU-1156,Notebook,Office Supplies,Stationery,Sony,155.78,336.02,2021-12-22,False
+PROD00157,SKU-DUPLICATE,Printer Paper,Office Supplies,Stationery,Sony,333.39,,2023-09-18,False
+PROD00158,SKU-1158,Printer Paper,Office Supplies,Stationery,Dell,446.23,984.78,2024-10-30,False
+PROD00159,SKU-1159,Whiteboard,Office Supplies,Office,HP,262.06,532.44,2022-01-29,False
+PROD00160,SKU-1160,Whiteboard,office supplies,Office,HP,497.07,827.3,2023-12-03,False
+PROD00161,SKU-1161,Whiteboard,Office Supplies,Office,Samsung,49.19,117.9,2025-03-23,False
+PROD00162,SKU-1162,Whiteboard,Office Supplies,Office,,341.01,807.85,2024-12-15,False
+PROD00163,SKU-1163,Whiteboard,Office Supplies,Office,Razer,177.68,289.72,2025-11-06,False
+PROD00164,SKU-1164,Notebook,Office Supplies,Stationery,Samsung,291.86,616.52,2023-03-17,False
+PROD00165,SKU-1165,Printer Paper,Office Supplies,Stationery,Samsung,285.5,636.75,2023-08-05,False
+PROD00166,SKU-1166,Printer Paper,Office Supplies,Stationery,,463.98,645.52,2022-12-13,False
+PROD00167,SKU-1167,Whiteboard,Office Supplies,Office,Samsung,281.28,397.0,2021-11-03,False
+PROD00168,SKU-DUPLICATE,Notebook,Office Supplies,Stationery,Samsung,229.66,,2022-03-04,True
+PROD00169,SKU-1169,Printer Paper,Office Supplies,Stationery,Logitech,7.52,12.47,2025-01-11,False
+PROD00170,SKU-1170,Printer Paper,Office Supplies,Stationery,,439.97,977.1,2024-04-17,False
+PROD00171,SKU-1171,Notebook,Office Supplies,Stationery,HP,358.03,496.03,2023-11-29,False
+PROD00172,SKU-1172,Notebook,Office Supplies,Stationery,Philips,148.95,184.96,2022-10-14,False
+PROD00173,SKU-1173,Whiteboard,Office Supplies,Office,Razer,196.19,337.22,2023-01-28,False
+PROD00174,SKU-1174,Whiteboard,Office Supplies,Office,Sony,158.81,306.99,2024-05-10,False
+PROD00175,SKU-1175,Notebook,Office Supplies,Stationery,,343.24,500.91,2024-12-13,False
+PROD00176,SKU-1176,Printer Paper,Office Supplies,Stationery,,47.37,91.74,2025-06-25,False
+PROD00177,SKU-1177,Printer Paper,Office Supplies,Stationery,,52.54,99.01,2025-06-06,False
+PROD00178,SKU-1178,Whiteboard,Office Supplies,Office,HP,181.99,302.19,2025-12-09,False
+PROD00179,SKU-1179,Whiteboard,office supplies,Office,Apple,18.08,39.72,2022-10-02,False
+PROD00180,SKU-1180,Printer Paper,Office Supplies,Stationery,,394.38,770.78,2025-02-06,False
+PROD00181,SKU-1181,Printer Paper,Office Supplies,Stationery,Logitech,31.5,72.41,2024-05-26,False
+PROD00182,SKU-1182,Whiteboard,office supplies,Office,Samsung,232.81,295.82,2026-03-27,False
+PROD00183,SKU-1183,Notebook,Office Supplies,Stationery,Logitech,411.86,796.98,2024-09-11,False
+PROD00184,SKU-1184,Whiteboard,office supplies,Office,Philips,338.83,732.27,2021-06-20,False
+PROD00185,SKU-1185,Whiteboard,Office Supplies,Office,Apple,371.51,685.03,2026-02-26,False
+PROD00186,SKU-1186,Printer Paper,Office Supplies,Stationery,Philips,360.98,872.67,2023-01-27,False
+PROD00187,SKU-1187,Notebook,Office Supplies,Stationery,Philips,80.75,189.27,2022-01-17,False
+PROD00188,SKU-1188,Printer Paper,Office Supplies,Stationery,Samsung,17.2,31.95,2022-08-13,False
+PROD00189,SKU-1189,Printer Paper,Office Supplies,Stationery,,491.43,1113.75,2024-02-20,False
+PROD00190,SKU-1190,Whiteboard,Office Supplies,Office,HP,342.25,793.03,2024-01-29,False
+PROD00191,SKU-1191,Notebook,Office Supplies,Stationery,Apple,96.48,218.44,2021-07-04,False
+PROD00192,SKU-1192,Whiteboard,Office Supplies,Office,Samsung,275.61,501.34,2022-08-31,False
+PROD00193,SKU-1193,Printer Paper,Office Supplies,Stationery,Samsung,186.83,291.03,2025-04-15,False
+PROD00194,SKU-1194,Printer Paper,Office Supplies,Stationery,HP,78.34,122.87,2022-08-22,True
+PROD00195,SKU-1195,Printer Paper,Office Supplies,Stationery,Dell,21.87,44.74,2025-08-19,True
+PROD00196,SKU-1196,Printer Paper,Office Supplies,Stationery,Razer,481.58,870.83,2024-01-29,True
+PROD00197,SKU-1197,Notebook,Office Supplies,Stationery,Sony,182.09,421.1,2022-05-08,False
+PROD00198,SKU-1198,Whiteboard,Office Supplies,Office,Sony,198.36,254.22,2024-11-03,False

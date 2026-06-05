@@ -1,0 +1,286 @@
+version: 2
+
+models:
+
+  ########################################################
+  # DIM CUSTOMERS
+  ########################################################
+
+  - name: dim_customers
+    description: >
+      Customer dimension table containing the latest customer profile,
+      demographic attributes, loyalty information and customer
+      segmentation features for analytical reporting.
+
+    columns:
+
+      - name: customer_id
+        description: Business identifier for the customer.
+        tests:
+          - unique
+          - not_null
+
+      - name: full_name
+        description: Standardized customer full name.
+
+      - name: email
+        description: Customer email address.
+        tests:
+          - not_null
+
+      - name: phone
+        description: Customer phone number.
+
+      - name: gender
+        description: Standardized customer gender classification.
+
+      - name: date_of_birth
+        description: Validated customer birth date.
+
+      - name: customer_age
+        description: Customer age calculated relative to signup date.
+
+      - name: age_band
+        description: Customer age segmentation bucket.
+
+      - name: signup_date
+        description: Customer registration timestamp.
+
+      - name: city
+        description: Customer city.
+
+      - name: state
+        description: Customer state or province.
+
+      - name: country
+        description: Customer country.
+
+      - name: loyalty_status
+        description: Current loyalty program tier.
+        tests:
+          - accepted_values:
+              values:
+                - Bronze
+                - Silver
+                - Gold
+
+      - name: is_active
+        description: Indicator showing whether the customer is active.
+
+  ########################################################
+  # DIM PRODUCTS
+  ########################################################
+
+  - name: dim_products
+    description: >
+      Product dimension table containing standardized product
+      hierarchy, catalog information, pricing attributes and
+      lifecycle indicators.
+
+    columns:
+
+      - name: product_id
+        description: Business identifier for the product.
+        tests:
+          - unique
+          - not_null
+
+      - name: sku
+        description: Product stock keeping unit.
+
+      - name: product_name
+        description: Product display name.
+
+      - name: category
+        description: Product category.
+        tests:
+          - not_null
+
+      - name: subcategory
+        description: Product subcategory.
+
+      - name: brand
+        description: Product manufacturer or brand.
+
+      - name: cost_price
+        description: Product cost basis.
+
+      - name: retail_price
+        description: Standard retail selling price.
+
+      - name: launch_date
+        description: Product launch date.
+
+      - name: discontinued_flag
+        description: Indicator showing whether the product is discontinued.
+
+  ########################################################
+  # FCT SALES
+  ########################################################
+
+  - name: fct_sales
+    description: >
+      Sales fact table at order-item grain supporting product sales,
+      profitability, discount, margin and anomaly reporting.
+
+    columns:
+
+      - name: order_item_id
+        description: Unique order line identifier.
+        tests:
+          - unique
+          - not_null
+
+      - name: order_id
+        description: Parent order identifier.
+        tests:
+          - not_null
+
+      - name: customer_id
+        description: Customer associated with the transaction.
+        tests:
+          - relationships:
+              to: ref('dim_customers')
+              field: customer_id
+
+      - name: product_id
+        description: Product associated with the transaction.
+        tests:
+          - relationships:
+              to: ref('dim_products')
+              field: product_id
+
+      - name: order_date
+        description: Transaction order date.
+
+      - name: order_status
+        description: Order lifecycle status.
+
+      - name: sales_channel
+        description: Channel through which the order was placed.
+
+      - name: category
+        description: Product category.
+
+      - name: subcategory
+        description: Product subcategory.
+
+      - name: brand
+        description: Product brand.
+
+      - name: quantity
+        description: Ordered quantity.
+
+      - name: unit_price
+        description: Selling price per unit.
+
+      - name: discount_amount
+        description: Discount amount applied.
+
+      - name: line_total
+        description: Net order line revenue.
+
+      - name: estimated_cost
+        description: Estimated cost of goods sold.
+
+      - name: gross_margin
+        description: Estimated gross profit amount.
+
+      - name: gross_margin_pct
+        description: Estimated gross margin percentage.
+
+      - name: total_anomaly_score
+        description: Aggregate anomaly severity score for the sales line.
+
+  ########################################################
+  # FCT ORDERS
+  ########################################################
+
+  - name: fct_orders
+    description: >
+      Order fact table at order grain supporting order analytics,
+      payment monitoring, refund analysis and financial reconciliation.
+
+    columns:
+
+      - name: order_id
+        description: Business identifier for the order.
+        tests:
+          - unique
+          - not_null
+
+      - name: customer_id
+        description: Customer associated with the order.
+        tests:
+          - relationships:
+              to: ref('dim_customers')
+              field: customer_id
+
+      - name: order_date
+        description: Order creation date.
+
+      - name: order_status
+        description: Order lifecycle status.
+
+      - name: sales_channel
+        description: Channel through which the order was placed.
+
+      - name: shipping_city
+        description: Shipping destination city.
+
+      - name: shipping_state
+        description: Shipping destination state or province.
+
+      - name: shipping_country
+        description: Shipping destination country.
+
+      - name: order_total
+        description: Recorded source order value.
+
+      - name: shipping_cost
+        description: Shipping charge applied to the order.
+
+      - name: gross_order_revenue
+        description: Gross reconstructed order revenue.
+
+      - name: net_order_revenue
+        description: Net order revenue after refunds.
+
+      - name: total_paid
+        description: Total captured payment amount.
+
+      - name: total_refunded
+        description: Total refunded amount.
+
+      - name: item_count
+        description: Number of items associated with the order.
+
+      - name: payment_count
+        description: Number of payment transactions.
+
+      - name: return_count
+        description: Number of recorded returns.
+
+      - name: avg_item_value
+        description: Average value per order line.
+
+      - name: refund_ratio
+        description: Refund amount relative to order total.
+
+      - name: payment_coverage_ratio
+        description: Payment amount relative to order total.
+
+      - name: reconciliation_status
+        description: Business classification describing reconciliation outcome.
+        tests:
+          - accepted_values:
+              values:
+                - Healthy
+                - Missing Payment
+                - Payment Mismatch
+                - Order Reconciliation Failure
+                - Orphan Activity
+                - Invalid Product Reference
+
+      - name: anomaly_score
+        description: Aggregate order-level anomaly severity score.

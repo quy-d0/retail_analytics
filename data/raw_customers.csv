@@ -1,0 +1,1036 @@
+customer_id,first_name,last_name,email,phone,gender,date_of_birth,signup_date,city,state,country,loyalty_status,is_active,updated_at
+CUST00001,Sarah,Smith,Sarah.Smith1@gmail.com,4332 1819,Unknown,1993-11-25,2023-11-11 18:05:41,Perth,WA,Australia,Bronze,True,2024-10-22 18:05:41.000000
+CUST00002,John,Smith,JOHN.SMITH2@GMAIL.COM,1338 9083,Unknown,,2023-07-11 04:18:57,Perth,WA,Australia,Silver,True,2023-10-20 04:18:57.000000
+CUST00003,Sophia,Wilson,Sophia.Wilson3@gmail.com,0463-794-026,Male,1999-02-10,2026-02-25 08:49:10,Sydney,NSW,Australia,Silver,True,2026-09-29 08:49:10.000000
+CUST00004,Jessica,Lee,JESSICA.LEE4@GMAIL.COM,03 5116 1559,M,1973-07-16,2024-07-27 11:09:58,Melbourne,VIC,Australia,Gold,True,2024-12-09 11:09:58.000000
+CUST00005,Sarah,Martin,SARAH.MARTIN5@GMAIL.COM,+61.2.6184.9593,Unknown,1968-05-21,2023-07-29 07:19:17,Adelaide,SA,Australia,Bronze,True,2024-01-30 07:19:17.000000
+CUST00006,John,Brown,JOHN.SMITH2@GMAIL.COM,3413-1647,Male,1998-05-02,2023-09-07 20:34:32,Melbourne,VIC,Australia,Silver,True,2024-03-19 20:34:32.000000
+CUST00007,Jessica,Nguyen,Jessica.Nguyen7@gmail.com,07-5341-9283,M,1993-08-24,2024-12-09 13:18:04,Perth,WA,Australia,Gold,True,2025-11-23 13:18:04.000000
+CUST00008,James,Brown,James.Brown8@gmail.com,+61 7 8350 3056,Unknown,1961-07-04,2025-05-09 21:40:53,Wellington,WGN,New Zealand,Bronze,True,2026-04-26 21:40:53.000000
+CUST00009,John,Brown,John.Brown9@gmail.com,07.3767.2423,Male,1968-08-09,2023-09-02 15:03:42,Auckland,AUK,New Zealand,Bronze,True,2024-06-18 15:03:42.000000
+CUST00010,Daniel,Walker,DANIEL.WALKER10@GMAIL.COM,0449-696-532,Unknown,2001-01-30,2025-10-10 20:41:33,Brisbane,QLD,Australia,Silver,True,2026-02-21 20:41:33.000000
+CUST00011,Daniel,Taylor,Daniel.Taylor11@gmail.com,0122.6916,M,1985-01-22,2025-06-27 10:58:32,Brisbane,QLD,Australia,Bronze,True,2025-07-21 10:58:32.000000
+CUST00012,Daniel,Clark,DANIEL.CLARK12@GMAIL.COM,+61.7.8018.4514,Unknown,1976-05-10,2025-12-03 11:42:08,Wellington,WGN,New Zealand,Bronze,True,2026-04-10 11:42:08.000000
+CUST00013,Sarah,Harris,Sarah.Harris13@gmail.com,+61.2.4828.1489,M,1979-12-22,2024-01-23 11:55:12,Auckland,AUK,New Zealand,Gold,True,2024-09-11 11:55:12.000000
+CUST00014,David,Harris,David.Harris14@gmail.com,(03)88095701,Unknown,1963-12-03,2024-01-15 05:37:57,Melbourne,VIC,Australia,Gold,True,2024-12-07 05:37:57.000000
+CUST00015,Jessica,Nguyen,Jessica.Nguyen15@gmail.com,0239117182,Male,1975-02-01,2024-09-11 12:19:45,Sydney,NSW,Australia,Silver,True,2024-11-07 12:19:45.000000
+CUST00016,Emily,Clark,Emily.Clark16@gmail.com,+61348963834,F,1959-02-15,2026-03-12 16:39:54,Melbourne,VIC,Australia,Bronze,True,2026-12-09 16:39:54.000000
+CUST00017,James,Nguyen,James.Nguyen17@gmail.com,+61-457-871-331,F,1977-07-16,2026-03-31 05:40:35,Wellington,WGN,New Zealand,Gold,True,2027-03-19 05:40:35.000000
+CUST00018,Jessica,Walker,Jessica.Walker18@gmail.com,0483.930.103,M,1973-05-24,2023-06-24 11:35:08,Singapore,SG,Singapore,Gold,True,2023-12-14 11:35:08.000000
+CUST00019,Sophia,Brown,SOPHIA.BROWN19@GMAIL.COM,(02).8347.3829,M,1954-12-22,2023-07-10 14:31:53,Sydney,NSW,Australia,Gold,True,2023-12-26 14:31:53.000000
+CUST00020,Olivia,Brown,Olivia.Brown20@gmail.com,0863116566,F,1989-08-06,2025-05-26 01:49:29,Singapore,SG,Singapore,Bronze,False,2025-12-20 01:49:29.000000
+CUST00021,Daniel,Taylor,Daniel.Taylor21@gmail.com,+61.410.651.333,M,1982-03-02,2023-08-14 23:01:11,Singapore,SG,Singapore,Bronze,True,2024-07-13 23:01:11.000000
+CUST00022,Jessica,Lee,Jessica.Lee22@gmail.com,08 2473 1781,Male,1986-11-18,2025-04-18 16:53:49,Perth,WA,Australia,Silver,True,2025-07-20 16:53:49.000000
+CUST00023,Sarah,Walker,Sarah.Walker23@gmail.com,0401-326-773,M,1953-10-30,2026-02-28 21:05:43,Melbourne,VIC,Australia,Bronze,True,2026-03-07 21:05:43.000000
+CUST00024,Olivia,Walker,Olivia.Walker24@gmail.com,08-0647-4687,Female,1977-09-04,2023-08-21 21:27:28,Wellington,WGN,New Zealand,Silver,True,2023-08-22 21:27:28.000000
+CUST00025,Olivia,Wilson,Olivia.Wilson25@gmail.com,(03)-0980-5009,Unknown,1960-12-02,2024-03-12 19:16:38,Singapore,SG,Singapore,Gold,True,2024-04-10 19:16:38.000000
+CUST00026,Jessica,Smith,JESSICA.SMITH26@GMAIL.COM,0420 812 191,M,1982-10-31,2025-07-11 22:59:33,Singapore,SG,Singapore,Gold,False,2025-09-29 22:59:33.000000
+CUST00027,Michael,Lee,Michael.Lee27@gmail.com,+61 2 9399 0916,F,1996-05-02,2024-05-22 04:24:30,Perth,WA,Australia,Gold,True,2025-03-09 04:24:30.000000
+CUST00028,Sophia,Lee,Sophia.Lee28@gmail.com,0485.435.346,F,1995-02-14,2025-11-14 12:15:06,Auckland,AUK,New Zealand,Silver,True,2026-04-23 12:15:06.000000
+CUST00029,David,Walker,David.Walker29@gmail.com,+61-447-510-799,M,1959-04-17,2026-03-31 05:47:53,Melbourn,VIC,Australia,Bronze,True,2027-01-13 05:47:53.000000
+CUST00030,James,Wilson,JAMES.WILSON30@GMAIL.COM,0438-425-135,Male,1957-03-11,2023-09-13 14:43:45,Auckland,AUK,New Zealand,Bronze,True,2024-03-20 14:43:45.000000
+CUST00031,James,Wilson,James.Wilson31@gmail.com,+61.7.9808.4124,M,1969-10-12,2024-01-22 20:35:59,Sydney,NSW,Australia,Bronze,True,2024-12-26 20:35:59.000000
+CUST00032,Sarah,Harris,Sarah.Harris32@gmail.com,0424-493-534,Male,1958-03-29,2023-11-05 01:57:43,Adelaide,SA,au,Gold,True,2024-02-17 01:57:43.000000
+CUST00033,John,Lee,John.Lee33@gmail.com,(02) 1640 0524,Male,1984-10-12,2025-06-19 17:09:33,Adelaide,SA,Australia,Bronze,True,2025-08-24 17:09:33.000000
+CUST00034,James,Martin,James.Martin34@gmail.com,0468-011-280,Unknown,1961-05-20,2025-04-08 04:11:36,Melbourne,VIC,Australia,Bronze,True,2025-06-23 04:11:36.000000
+CUST00035,Sophia,Harris,SOPHIA.HARRIS35@GMAIL.COM,0482.620.450,Male,2007-03-07,2024-12-16 08:44:28,Brisbane,QLD,Australia,Bronze,True,2025-01-05 08:44:28.000000
+CUST00036,Sarah,Taylor,Sarah.Taylor36@gmail.com,+61.431.586.923,F,1974-09-26,2024-04-13 03:35:33,Wellington,WGN,New Zealand,Bronze,True,2024-08-12 03:35:33.000000
+CUST00037,John,Nguyen,John.Nguyen37@gmail.com,+61-2-2563-4216,F,1961-06-12,2024-02-21 20:21:44,Auckland,AUK,New Zealand,Silver,True,2025-01-28 20:21:44.000000
+CUST00038,Sarah,Martin,Sarah.Martin38@gmail.com,0375433036,Male,1953-01-08,2025-05-22 23:58:03,Singapore,SG,Singapore,Silver,True,2026-01-12 23:58:03.000000
+CUST00039,Emily,Brown,EMILY.BROWN39@GMAIL.COM,4586.8501,Male,1972-09-21,2024-07-28 14:26:47,Perth,WA,Australia,Silver,True,2024-09-01 14:26:47.000000
+CUST00040,Daniel,Harris,Daniel.Harris40@gmail.com,0440.196.556,Unknown,1968-02-29,2024-02-24 04:51:44,Sydney,NSW,Australia,Silver,False,2024-05-25 04:51:44.000000
+CUST00041,Sophia,Martin,Sophia.Martin41@gmail.com,69340608,Female,1991-08-22,2025-07-25 06:36:19,Auckland,AUK,New Zealand,Gold,True,2025-09-22 06:36:19.000000
+CUST00042,John,Martin,JOHN.MARTIN42@GMAIL.COM,+61.435.615.951,Male,2005-04-08,2025-09-05 06:19:01,Perth,WA,Australia,Gold,True,2026-08-11 06:19:01.000000
+CUST00043,Sarah,Wilson,Sarah.Wilson43@gmail.com,0446 564 823,F,1999-05-14,2024-08-31 08:11:50,Wellington,WGN,New Zealand,Bronze,True,2025-06-10 08:11:50.000000
+CUST00044,Daniel,Nguyen,Daniel.Nguyen44@gmail.com,+61 3 9946 8044,Male,1978-12-31,2026-03-20 17:44:15,Adelaide,SA,Australia,Bronze,True,2026-08-22 17:44:15.000000
+CUST00045,Sophia,Clark,Sophia.Clark45@gmail.com,0495.777.387,Female,1964-09-09,2025-03-20 14:45:48,Singapore,SG,Singapore,Gold,True,2025-12-06 14:45:48.000000
+CUST00046,Sarah,Wilson,Sarah.Wilson46@gmail.com,+61.414.895.134,Male,2004-05-26,2024-02-10 09:55:31,Auckland,AUK,New Zealand,Bronze,True,2024-06-09 09:55:31.000000
+CUST00047,Michael,Smith,MICHAEL.SMITH47@GMAIL.COM,02 0379 1769,Female,1965-09-03,2024-03-27 03:28:25,Singapore,SG,Singapore,Gold,True,2024-11-15 03:28:25.000000
+CUST00048,Daniel,Walker,Daniel.Walker48@gmail.com,+61 8 6320 1632,Female,,2026-05-08 13:20:23,Brisbane,QLD,Australia,Bronze,True,2026-07-01 13:20:23.000000
+CUST00049,James,Walker,JAMES.WALKER49@GMAIL.COM,0470 831 727,Female,2005-02-08,2026-05-07 20:50:35,Perth,WA,Australia,Gold,True,2026-07-14 20:50:35.000000
+CUST00050,James,Clark,James.Clark50@gmail.com,0495-798-687,Female,1995-10-25,2025-08-24 21:24:12,Singapore,SG,Singapore,Gold,True,2026-05-09 21:24:12.000000
+CUST00051,Michael,Walker,Michael.Walker51@gmail.com,+61.7.3487.3471,Female,1961-03-20,2025-05-29 04:31:02,Perth,WA,Australia,Gold,True,2026-02-19 04:31:02.000000
+CUST00052,Olivia,Lee,Olivia.Lee52@gmail.com,0755812236,M,1998-12-11,2024-08-08 16:05:21,Perth,WA,Australia,Bronze,True,2025-05-11 16:05:21.000000
+CUST00053,Daniel,Nguyen,Daniel.Nguyen53@gmail.com,02.6658.7603,Female,1997-08-11,2024-01-15 04:21:53,Melbourne,VIC,Australia,Bronze,True,2024-09-09 04:21:53.000000
+CUST00054,Daniel,Martin,Daniel.Martin54@gmail.com,+61 2 9670 5466,Female,2007-01-24,2025-03-05 11:27:26,Sydney,NSW,Australia,Bronze,True,2025-09-15 11:27:26.000000
+CUST00055,David,Martin,David.Martin55@gmail.com,+61 437 346 706,F,1987-01-05,2025-09-17 04:39:35,Wellington,WGN,New Zealand,Silver,True,2026-07-22 04:39:35.000000
+CUST00056,Daniel,Walker,DANIEL.WALKER56@GMAIL.COM,+61.462.729.806,Female,1973-04-05,2026-03-26 20:47:15,Auckland,AUK,New Zealand,Bronze,True,2026-06-18 20:47:15.000000
+CUST00057,James,Smith,James.Smith57@gmail.com,+61.401.627.204,F,1990-08-31,2025-10-15 13:25:47,Sydney,NSW,Australia,Bronze,True,2026-06-08 13:25:47.000000
+CUST00058,Jessica,Brown,Jessica.Brown58@gmail.com,08.5564.6417,Male,1976-03-08,2024-10-12 07:57:49,Auckland,AUK,New Zealand,Bronze,True,2025-05-15 07:57:49.000000
+CUST00059,James,Smith,James.Smith59@gmail.com,5310-0330,M,1951-09-15,2025-09-06 18:22:17,Auckland,AUK,New Zealand,Bronze,True,2026-08-05 18:22:17.000000
+CUST00060,Emily,Smith,Emily.Smith60@gmail.com,0371937452,F,1992-09-01,2024-01-14 12:35:50,Perth,WA,Australia,Silver,True,2024-10-28 12:35:50.000000
+CUST00061,Jessica,Nguyen,Jessica.Nguyen61@gmail.com,24190496,M,1991-08-14,2025-12-21 03:11:56,Melbourne,VIC,Australia,Gold,False,2026-05-29 03:11:56.000000
+CUST00062,David,Clark,David.Clark62@gmail.com,9314.9190,Unknown,1977-05-18,2024-03-25 21:38:30,Wellington,WGN,New Zealand,Gold,True,2024-05-02 21:38:30.000000
+CUST00063,Emily,Lee,Emily.Lee63@gmail.com,+61-7-1850-6716,Unknown,1974-01-05,2025-08-27 09:33:14,Adelaide,SA,Australia,Bronze,True,2025-10-27 09:33:14.000000
+CUST00064,Daniel,Taylor,DANIEL.TAYLOR64@GMAIL.COM,+61.3.6284.9877,M,1975-01-13,2026-02-03 03:42:06,Aucklan,AUK,New Zealand,Silver,True,2026-10-11 03:42:06.000000
+CUST00065,Olivia,Nguyen,Olivia.Nguyen65@gmail.com,(07) 3147 3799,Female,1980-01-11,2025-11-28 04:25:35,Adelaide,SA,Australia,Silver,True,2026-08-02 04:25:35.000000
+CUST00066,Sophia,Wilson,Sophia.Wilson66@gmail.com,(02).7527.3545,F,1995-11-09,2024-12-31 13:07:01,Perth,WA,Australia,Silver,True,2025-08-18 13:07:01.000000
+CUST00067,Daniel,Taylor,DANIEL.TAYLOR67@GMAIL.COM,(02) 8313 6783,Male,1969-06-01,2025-12-03 21:38:28,Auckland,AUK,New Zealand,Silver,True,2026-04-14 21:38:28.000000
+CUST00068,David,Harris,DAVID.HARRIS68@GMAIL.COM,+61-477-014-363,Unknown,1997-05-20,2025-05-31 09:24:33,Perth,WA,Australia,Bronze,True,2026-02-05 09:24:33.000000
+CUST00069,Olivia,Walker,Olivia.Walker69@gmail.com,0457.885.685,Male,1971-03-23,2026-03-19 05:35:43,Melbourne,VIC,Australia,Gold,True,2026-07-21 05:35:43.000000
+CUST00070,Olivia,Harris,Olivia.Harris70@gmail.com,+61.7.4431.3518,Female,1974-04-30,2026-05-18 15:42:11,Wellington,WGN,New Zealand,Silver,True,2026-11-14 15:42:11.000000
+CUST00071,Emily,Lee,Emily.Lee71@gmail.com,03-3749-8941,F,2002-04-03,2026-04-28 22:32:02,Auckland,AUK,New Zealand,Bronze,True,2027-04-16 22:32:02.000000
+CUST00072,Olivia,Wilson,Olivia.Wilson72@gmail.com,(03)-5240-8240,F,2007-01-18,2024-03-19 08:35:58,Adelaide,SA,Australia,Silver,True,2024-08-17 08:35:58.000000
+CUST00073,John,Harris,JOHN.HARRIS73@GMAIL.COM,(03)-7109-4777,F,1954-02-05,2025-09-28 10:05:21,Sydney,NSW,Australia,Gold,True,2026-09-20 10:05:21.000000
+CUST00074,Olivia,Lee,Olivia.Lee74@gmail.com,4711-6719,M,1973-07-28,2024-03-04 04:56:50,Adelaide,SA,Australia,Silver,True,2024-06-06 04:56:50.000000
+CUST00075,Olivia,Lee,Olivia.Lee75@gmail.com,2294-1318,M,1993-03-21,2026-04-23 04:07:14,Wellington,WGN,New Zealand,Bronze,True,2027-04-09 04:07:14.000000
+CUST00076,Sophia,Wilson,SOPHIA.WILSON76@GMAIL.COM,+61 499 386 774,Unknown,2002-05-29,2025-02-27 07:27:49,Perth,WA,Australia,Gold,True,2026-01-03 07:27:49.000000
+CUST00077,James,Martin,James.Martin77@gmail.com,(02)-9133-4123,Male,1990-06-08,2025-03-18 23:18:24,Singapore,SG,Singapore,Gold,True,2025-10-23 23:18:24.000000
+CUST00078,Sophia,Lee,Sophia.Lee78@gmail.com,2067.9740,F,1962-03-20,2025-09-26 07:08:03,Perth,WA,Australia,Bronze,True,2025-11-06 07:08:03.000000
+CUST00079,Sarah,Nguyen,SARAH.NGUYEN79@GMAIL.COM,(08)-1349-3618,F,1966-02-20,2024-08-12 08:42:01,Singapore,SG,Singapore,Silver,True,2024-08-28 08:42:01.000000
+CUST00080,Olivia,Lee,Olivia.Lee80@gmail.com,07 2102 4994,F,1965-09-07,2026-02-21 20:56:39,Adelaide,SA,Australia,Silver,True,2027-01-25 20:56:39.000000
+CUST00081,Emily,Nguyen,Emily.Nguyen81@gmail.com,+61.7.6488.7719,Unknown,1980-04-09,2023-12-01 23:36:43,Brisbane,QLD,Australia,Gold,True,2024-05-06 23:36:43.000000
+CUST00082,David,Walker,DAVID.WALKER82@GMAIL.COM,(07).0139.9049,Unknown,1953-02-05,2025-03-23 22:34:03,Adelaide,SA,Australia,Silver,True,2025-12-04 22:34:03.000000
+CUST00083,Sophia,Smith,Sophia.Smith83@gmail.com,+61842967175,Unknown,,2024-02-18 22:57:19,Auckland,AUK,New Zealand,Gold,True,2024-06-14 22:57:19.000000
+CUST00084,David,Clark,DAVID.CLARK84@GMAIL.COM,(02).2567.4680,F,1978-03-05,2024-10-21 14:00:33,Brisbane,QLD,Australia,Gold,True,2025-03-12 14:00:33.000000
+CUST00085,Olivia,Lee,Olivia.Lee85@gmail.com,(07).5168.0876,Male,1981-05-03,2023-10-06 14:28:43,Wellington,WGN,New Zealand,Silver,True,2023-12-27 14:28:43.000000
+CUST00086,David,Martin,David.Martin86@gmail.com,0459 770 348,M,1954-01-28,2024-03-09 04:57:20,Sydney,NSW,Australia,Silver,True,2024-08-21 04:57:20.000000
+CUST00087,John,Harris,John.Harris87@gmail.com,+61.8.1093.2480,Female,1959-04-21,2024-08-12 05:52:35,Sydney,NSW,Australia,Bronze,True,2025-04-24 05:52:35.000000
+CUST00088,James,Nguyen,James.Nguyen88@gmail.com,3171.2748,Unknown,1987-12-20,2025-02-14 14:22:01,Singapore,SG,Singapore,Bronze,True,2025-02-28 14:22:01.000000
+CUST00089,David,Harris,DAVID.HARRIS89@GMAIL.COM,+61-8-7378-2639,Female,1998-05-23,2024-07-20 13:23:26,Wellington,WGN,New Zealand,Bronze,True,2024-09-16 13:23:26.000000
+CUST00090,Michael,Walker,Michael.Walker90@gmail.com,4658.4044,Female,1984-12-21,2023-12-20 20:46:17,Adelaide,SA,Australia,Bronze,True,2024-08-23 20:46:17.000000
+CUST00091,Michael,Martin,Michael.Martin91@gmail.com,0472.787.558,Male,2007-05-18,2025-11-19 13:59:45,Brisbane,QLD,Australia,Gold,True,2026-06-19 13:59:45.000000
+CUST00092,John,Wilson,John.Wilson92@gmail.com,+61 8 5339 6360,Male,2002-04-20,2025-09-12 23:54:46,Singapore,SG,Singapore,Silver,True,2026-05-17 23:54:46.000000
+CUST00093,James,Martin,James.Martin93@gmail.com,+61 8 2702 8951,Unknown,1972-01-15,2025-05-26 13:12:15,Auckland,AUK,New Zealand,Silver,True,2025-09-25 13:12:15.000000
+CUST00094,Daniel,Smith,Daniel.Smith94@gmail.com,87026217,F,2007-11-22,2025-04-05 19:10:37,Singapore,SG,Singapore,Silver,True,2025-10-19 19:10:37.000000
+CUST00095,Michael,Harris,Michael.Harris95@gmail.com,(08).1586.5780,M,2003-07-27,2024-07-07 12:08:13,Auckland,AUK,New Zealand,Gold,True,2025-02-17 12:08:13.000000
+CUST00096,John,Nguyen,John.Nguyen96@gmail.com,0731611724,Male,1992-05-28,2023-09-06 02:16:55,Brisbane,QLD,Australia,Gold,True,2024-01-19 02:16:55.000000
+CUST00097,Sarah,Taylor,Sarah.Taylor97@gmail.com,(02).4556.2386,Unknown,1952-05-10,2023-08-02 06:02:21,Wellington,WGN,New Zealand,Bronze,True,2024-04-07 06:02:21.000000
+CUST00098,Emily,Wilson,Emily.Wilson98@gmail.com,03-2196-9379,M,1988-11-24,2026-04-15 22:43:54,Melbourne,VIC,Australia,Silver,True,2027-03-05 22:43:54.000000
+CUST00099,David,Smith,DAVID.SMITH99@GMAIL.COM,+61.7.7407.4821,F,1960-02-16,2024-05-17 11:59:03,Sydney,NSW,Australia,Gold,True,2024-07-30 11:59:03.000000
+CUST00100,Michael,Nguyen,Michael.Nguyen100@gmail.com,0446.474.367,F,1980-06-12,2024-11-09 14:59:30,Wellington,WGN,New Zealand,Bronze,True,2025-09-03 14:59:30.000000
+CUST00101,David,Walker,David.Walker101@gmail.com,+61 7 9440 6409,Unknown,1957-08-23,2024-05-25 07:02:28,Sydney,NSW,Australia,Bronze,False,2024-10-19 07:02:28.000000
+CUST00102,Jessica,Clark,Jessica.Clark102@gmail.com,+61 474 395 339,F,1997-01-20,2023-08-06 23:52:25,Wellington,WGN,New Zealand,Silver,True,2024-01-07 23:52:25.000000
+CUST00103,Sarah,Brown,Sarah.Brown103@gmail.com,+61.421.047.095,M,1967-06-11,2026-04-09 16:15:43,Auckland,AUK,New Zealand,Gold,True,2026-09-07 16:15:43.000000
+CUST00104,John,Clark,John.Clark104@gmail.com,4562.3285,F,2000-03-22,2023-12-12 22:45:32,Sydney,NSW,Australia,Gold,True,2024-05-06 22:45:32.000000
+CUST00105,Emily,Brown,Emily.Brown105@gmail.com,(03) 4745 1712,M,1986-07-06,2025-07-10 07:38:10,Brisbane,QLD,Australia,Silver,True,2026-06-05 07:38:10.000000
+CUST00106,John,Clark,John.Clark106@gmail.com,+61.468.516.048,F,2001-09-15,2024-05-07 06:53:49,Brisbane,QLD,Australia,Bronze,True,2024-12-05 06:53:49.000000
+CUST00107,James,Taylor,James.Taylor107@gmail.com,(07)96513709,Male,1958-10-18,2025-04-28 07:01:25,Adelaide,SA,Australia,Gold,True,2025-12-30 07:01:25.000000
+CUST00108,Sarah,Walker,Sarah.Walker108@gmail.com,+61 431 746 120,Female,1988-08-03,2024-10-13 08:19:55,Brisbane,QLD,Australia,Gold,True,2025-09-24 08:19:55.000000
+CUST00109,Daniel,Smith,Daniel.Smith109@gmail.com,+61213826758,Male,1952-12-01,2024-09-06 14:54:20,Melbourne,VIC,Australia,Gold,True,2025-08-16 14:54:20.000000
+CUST00110,Jessica,Lee,Jessica.Lee110@gmail.com,08 1796 4053,Male,1978-11-28,2025-11-20 05:00:24,Singapor,SG,Singapore,Gold,True,2026-09-03 05:00:24.000000
+CUST00111,Sarah,Walker,Sarah.Walker111@gmail.com,0715850643,M,1980-07-23,2025-04-12 14:50:05,Adelaide,SA,Australia,Silver,True,2025-05-05 14:50:05.000000
+CUST00112,Sarah,Lee,Sarah.Lee112@gmail.com,3900.5329,Unknown,1958-09-13,2025-04-28 04:27:50,Brisbane,QLD,Australia,Silver,True,2026-04-19 04:27:50.000000
+CUST00113,Michael,Martin,Michael.Martin113@gmail.com,0439-335-290,M,1964-05-08,2023-09-06 09:20:36,Singapore,SG,Singapore,Gold,True,2024-01-27 09:20:36.000000
+CUST00114,Olivia,Walker,Olivia.Walker114@gmail.com,07 2102 0539,Male,1969-04-03,2024-01-02 13:43:49,Auckland,AUK,N/A,Bronze,True,2024-10-06 13:43:49.000000
+CUST00115,Emily,Lee,Emily.Lee115@gmail.com,07-0268-1177,Unknown,1972-06-02,2023-06-16 07:43:59,Singapore,SG,Singapore,Bronze,False,2024-05-08 07:43:59.000000
+CUST00116,Jessica,Brown,Jessica.Brown116@gmail.com,0491 783 908,Unknown,2003-05-01,2024-12-05 05:09:46,Perth,WA,Australia,Bronze,True,2025-03-21 05:09:46.000000
+CUST00117,Emily,Taylor,Emily.Taylor117@gmail.com,+61-400-766-177,Unknown,1970-11-30,2025-05-03 08:26:04,Sydney,NSW,Australia,Silver,True,2025-07-08 08:26:04.000000
+CUST00118,Sarah,Smith,SARAH.SMITH118@GMAIL.COM,(03).1249.9856,M,1955-05-22,2023-09-25 07:27:32,Auckland,AUK,New Zealand,Bronze,True,2024-03-08 07:27:32.000000
+CUST00119,Michael,Martin,Michael.Martin119@gmail.com,(08)-8961-1836,Unknown,1991-01-15,2025-08-23 23:57:51,Melbourne,VIC,Australia,Bronze,True,2026-05-12 23:57:51.000000
+CUST00120,Emily,Clark,EMILY.CLARK120@GMAIL.COM,+61-7-7661-5654,Female,1981-02-11,2024-05-11 18:13:46,Adelaide,SA,Australia,Silver,True,2024-06-11 18:13:46.000000
+CUST00121,Sarah,Walker,Sarah.Walker121@gmail.com,+61.471.111.615,F,1975-11-10,2024-01-14 22:09:47,Singapore,SG,Singapore,Bronze,True,2024-11-20 22:09:47.000000
+CUST00122,Sophia,Clark,Sophia.Clark122@gmail.com,0409-885-165,Female,2005-08-17,2023-12-10 22:25:38,Auckland,AUK,New Zealand,Gold,True,2024-05-08 22:25:38.000000
+CUST00123,Sarah,Lee,Sarah.Lee123@gmail.com,4945-1983,Male,1995-08-31,2025-03-09 19:36:01,Perth,WA,Australia,Silver,True,2025-10-06 19:36:01.000000
+CUST00124,Sarah,Taylor,Sarah.Taylor124@gmail.com,+61315851493,M,1960-11-30,2026-03-08 00:16:32,Adelaide,SA,Australia,Bronze,True,2026-11-05 00:16:32.000000
+CUST00125,Sarah,Martin,SARAH.MARTIN125@GMAIL.COM,0499-809-402,Unknown,2005-04-26,2025-03-19 09:50:30,Auckland,AUK,New Zealand,Gold,True,2026-01-13 09:50:30.000000
+CUST00126,Sarah,Martin,Sarah.Martin126@gmail.com,(07)-5022-9612,Unknown,1968-12-25,2026-05-18 09:52:50,Wellington,WGN,New Zealand,Silver,True,2026-10-12 09:52:50.000000
+CUST00127,Sophia,Harris,Sophia.Harris127@gmail.com,1836 6752,Male,2000-10-22,2026-01-30 09:44:06,Singapore,SG,Singapore,Bronze,True,2026-11-10 09:44:06.000000
+CUST00128,Sophia,Brown,Sophia.Brown128@gmail.com,(02).0229.0147,Male,1975-07-27,2024-09-17 22:03:17,Sydney,NSW,Australia,Bronze,True,2025-09-07 22:03:17.000000
+CUST00129,David,Taylor,David.Taylor129@gmail.com,+61864381561,M,1995-06-07,2025-03-11 11:47:17,Brisbane,QLD,Australia,Bronze,True,2025-10-02 11:47:17.000000
+CUST00130,John,Lee,John.Lee130@gmail.com,+61.497.840.369,Male,1969-08-30,2026-04-10 09:10:02,Perth,WA,Australia,Silver,True,2026-06-29 09:10:02.000000
+CUST00131,Sophia,Clark,SOPHIA.CLARK131@GMAIL.COM,07.3244.5107,M,1954-02-11,2023-06-03 17:58:01,Sydney,NSW,Australia,Silver,True,2023-06-28 17:58:01.000000
+CUST00132,Daniel,Walker,Daniel.Walker132@gmail.com,03-6838-8516,Male,2001-03-22,2025-03-21 19:21:15,Wellington,WGN,New Zealand,Silver,True,2025-05-18 19:21:15.000000
+CUST00133,Sophia,Walker,Sophia.Walker133@gmail.com,+61-2-7159-6966,M,2000-11-18,2023-07-27 12:30:51,Adelaide,SA,Australia,Bronze,True,2024-05-28 12:30:51.000000
+CUST00134,Emily,Nguyen,Emily.Nguyen134@gmail.com,+61 2 5297 5161,F,,2023-11-17 17:20:46,Adelaide,SA,Australia,Bronze,True,2024-06-24 17:20:46.000000
+CUST00135,Emily,Harris,Emily.Harris135@gmail.com,0468.164.535,Female,1966-12-11,2025-03-29 14:34:11,Auckland,AUK,New Zealand,Bronze,True,2025-04-19 14:34:11.000000
+CUST00136,Sarah,Taylor,Sarah.Taylor136@gmail.com,8188.3552,Female,2003-05-29,2024-02-07 23:48:48,Wellington,WGN,New Zealand,Bronze,True,2024-04-05 23:48:48.000000
+CUST00137,Michael,Clark,Michael.Clark137@gmail.com,07 3292 1277,Female,1966-06-19,2023-10-29 12:12:08,Auckland,AUK,New Zealand,Gold,True,2024-03-01 12:12:08.000000
+CUST00138,Sarah,Martin,Sarah.Martin138@gmail.com,0479.955.271,Unknown,2001-09-22,2025-10-14 12:57:13,Auckland,AUK,New Zealand,Gold,True,2025-11-22 12:57:13.000000
+CUST00139,James,Brown,James.Brown139@gmail.com,+61-444-905-814,F,1982-04-19,2025-04-08 18:04:59,Auckland,AUK,New Zealand,Bronze,True,2026-03-04 18:04:59.000000
+CUST00140,David,Brown,David.Brown140@gmail.com,0541-1998,Female,1981-10-22,2025-04-23 19:56:30, Sydney ,QLD,au,Silver,True,2025-07-22 19:56:30.000000
+CUST00141,Sophia,Walker,Sophia.Walker141@gmail.com,0480.793.597,Female,1976-07-20,2025-05-10 14:30:45,Auckland,AUK,New Zealand,Bronze,True,2025-07-26 14:30:45.000000
+CUST00142,David,Wilson,David.Wilson142@gmail.com,7151-8203,M,1984-07-03,2024-01-12 03:52:48,Auckland,AUK,New Zealand,Bronze,True,2024-08-30 03:52:48.000000
+CUST00143,David,Lee,David.Lee143@gmail.com,+61.3.5546.6590,Unknown,1998-07-17,2025-04-01 20:10:58,Melbourne,VIC,Australia,Gold,True,2025-11-23 20:10:58.000000
+CUST00144,John,Walker,John.Walker144@gmail.com,+61-451-518-644,M,2004-02-04,2026-01-26 20:31:40,Perth,WA,Australia,Silver,True,2026-04-13 20:31:40.000000
+CUST00145,Jessica,Lee,Jessica.Lee145@gmail.com,+61 425 192 546,Unknown,1999-08-21,2026-03-07 17:51:17,Brisbane,QLD,Australia,Gold,True,2026-10-17 17:51:17.000000
+CUST00146,Jessica,Taylor,Jessica.Taylor146@gmail.com,4865.2816,M,1959-03-01,2025-12-02 04:06:59,Wellington,WGN,New Zealand,Gold,True,2026-10-04 04:06:59.000000
+CUST00147,Sarah,Taylor,SARAH.TAYLOR147@GMAIL.COM,5423 5733,Unknown,1984-12-27,2024-12-04 21:18:03,Wellington,WGN,New Zealand,Bronze,True,2025-11-05 21:18:03.000000
+CUST00148,Sophia,Nguyen,Sophia.Nguyen148@gmail.com,4188.8059,F,1959-10-01,2024-01-18 12:08:47,Adelaide,SA,Australia,Gold,True,2024-08-05 12:08:47.000000
+CUST00149,Sarah,Wilson,Sarah.Wilson149@gmail.com,+61 3 2292 7065,Unknown,1959-04-22,2025-12-05 14:19:58,Auckland,AUK,New Zealand,Bronze,True,2026-11-20 14:19:58.000000
+CUST00150,Daniel,Harris,Daniel.Harris150@gmail.com,+61.7.7383.4735,Female,1996-05-31,2024-05-25 19:08:21,Auckland,AUK,New Zealand,Bronze,True,2024-11-15 19:08:21.000000
+CUST00151,Michael,Nguyen,MICHAEL.NGUYEN151@GMAIL.COM,+61.8.4688.6239,M,1996-07-18,2025-10-24 22:08:52,Melbourne,VIC,Australia,Gold,True,2026-07-20 22:08:52.000000
+CUST00152,Sophia,Nguyen,Sophia.Nguyen152@gmail.com,7581-8141,F,1959-10-21,2024-06-14 04:10:01,Brisbane,QLD,Australia,Gold,True,2025-04-29 04:10:01.000000
+CUST00153,Daniel,Taylor,Daniel.Taylor153@gmail.com,(08) 8261 3750,F,2002-04-26,2024-01-26 20:14:55,Perth,WA,Australia,Gold,True,2024-09-11 20:14:55.000000
+CUST00154,Olivia,Brown,Olivia.Brown154@gmail.com,+61 7 3615 3051,Unknown,1978-08-15,2023-08-13 12:55:56,Singapore,SG,Singapore,Gold,True,2024-02-24 12:55:56.000000
+CUST00155,Michael,Brown,Michael.Brown155@gmail.com,(03).2047.2779,Male,2007-06-29,2026-02-25 11:39:44,Brisbane,QLD,Australia,Gold,True,2026-10-29 11:39:44.000000
+CUST00156,James,Lee,James.Lee156@gmail.com,4328 9861,Female,1950-09-29,2023-09-22 21:07:21,Brisbane,QLD,Australia,Bronze,True,2023-12-06 21:07:21.000000
+CUST00157,Emily,Walker,Emily.Walker157@gmail.com,0710369711,F,2003-03-16,2024-08-12 08:34:37,Sydney,NSW,Australia,Silver,True,2025-02-19 08:34:37.000000
+CUST00158,Jessica,Brown,JESSICA.BROWN158@GMAIL.COM,+61 480 893 246,F,2007-04-28,2025-07-07 06:21:20,Melbourne,VIC,Australia,Bronze,True,2025-09-19 06:21:20.000000
+CUST00159,Olivia,Nguyen,Olivia.Nguyen159@gmail.com,(03)96218518,M,,2026-01-01 21:08:03,Singapore,SG,Singapore,Silver,True,2026-02-10 21:08:03.000000
+CUST00160,Michael,Harris,Michael.Harris160@gmail.com,0480 670 654,M,1987-05-31,2025-07-18 21:55:08,Wellington,WGN,New Zealand,Bronze,True,2025-12-19 21:55:08.000000
+CUST00161,Sophia,Walker,SOPHIA.WALKER161@GMAIL.COM,(02)53195205,Unknown,,2023-06-17 00:55:33,Singapore,SG,Singapore,Bronze,True,2024-03-06 00:55:33.000000
+CUST00162,David,Martin,DAVID.MARTIN162@GMAIL.COM,+61-427-722-170,M,1987-07-18,2024-10-29 17:19:41,Auckland,AUK,New Zealand,Gold,True,2025-10-04 17:19:41.000000
+CUST00163,Sarah,Harris,Sarah.Harris163@gmail.com,3054-8687,Female,1970-05-10,2024-03-30 23:13:43,Sydney,NSW,Australia,Silver,True,2025-02-18 23:13:43.000000
+CUST00164,John,Taylor,John.Taylor164@gmail.com,+61-434-505-415,Unknown,1967-08-17,2023-07-18 16:41:34,Auckland,AUK,New Zealand,Gold,True,2023-09-09 16:41:34.000000
+CUST00165,Michael,Smith,Michael.Smith165@gmail.com,+61.8.5277.5841,Female,1980-02-14,2025-02-02 05:15:51,Auckland,AUK,New Zealand,Gold,True,2026-01-18 05:15:51.000000
+CUST00166,Michael,Nguyen,MICHAEL.NGUYEN166@GMAIL.COM,6928.4511,M,1999-11-12,2025-03-12 05:51:58,Singapore,SG,Singapore,Silver,True,2025-06-22 05:51:58.000000
+CUST00167,James,Martin,James.Martin167@gmail.com,(07)-7962-7570,Male,1972-09-13,2026-03-14 12:13:34,Singapore,SG,Singapore,Silver,True,2026-06-19 12:13:34.000000
+CUST00168,John,Taylor,John.Taylor168@gmail.com,+61 464 016 582,Female,1999-11-06,2024-11-20 11:44:07,Auckland,AUK,New Zealand,Silver,True,2025-07-03 11:44:07.000000
+CUST00169,Olivia,Walker,Olivia.Walker169@gmail.com,+61 470 213 556,Female,1952-07-04,2023-12-30 14:34:33,Adelaide,SA,Australia,Gold,True,2024-02-08 14:34:33.000000
+CUST00170,Michael,Harris,Michael.Harris170@gmail.com,+61 427 557 192,Female,1988-12-26,2023-07-12 02:47:02,Melbourne,VIC,Australia,Gold,True,2023-12-15 02:47:02.000000
+CUST00171,Michael,Walker,Michael.Walker171@gmail.com,+61 7 4310 2786,Female,1986-06-01,2024-12-12 20:15:26,Sydney,NSW,Australia,Silver,True,2025-10-22 20:15:26.000000
+CUST00172,John,Lee,John.Lee172@gmail.com,(07) 7394 7312,F,1988-08-10,2023-11-21 17:49:11,Wellington,WGN,New Zealand,Bronze,True,2024-11-02 17:49:11.000000
+CUST00173,Sophia,Walker,SOPHIA.WALKER173@GMAIL.COM,08-1551-8844,Female,1955-06-05,2025-04-24 00:44:40,Melbourne,VIC,Australia,Gold,False,2025-10-26 00:44:40.000000
+CUST00174,Michael,Walker,Michael.Walker174@gmail.com,+61-425-831-323,Unknown,2008-04-27,2024-01-22 11:35:34,Auckland,AUK,New Zealand,Silver,True,2024-04-01 11:35:34.000000
+CUST00175,David,Brown,David.Brown175@gmail.com,5895 7829,Unknown,2004-03-03,2025-06-28 05:50:40,Sydney,NSW,Australia,Bronze,True,2026-01-12 05:50:40.000000
+CUST00176,David,Walker,David.Walker176@gmail.com,(08)-7866-9125,M,1956-04-02,2023-09-01 22:38:19,Adelaide,SA,Australia,Bronze,True,2023-12-12 22:38:19.000000
+CUST00177,Olivia,Nguyen,Olivia.Nguyen177@gmail.com,+61.8.8528.9226,Male,1994-02-05,2023-09-15 00:26:38,Singapore,SG,Singapore,Gold,False,2024-02-25 00:26:38.000000
+CUST00178,James,Wilson,James.Wilson178@gmail.com,82422535,F,1984-08-09,2023-08-16 21:18:44,Brisbane,QLD,Australia,Silver,True,2024-07-07 21:18:44.000000
+CUST00179,Sarah,Brown,Sarah.Brown179@gmail.com,4384.2498,Unknown,,2024-08-06 01:27:36,Perth,WA,Australia,Silver,True,2025-05-16 01:27:36.000000
+CUST00180,James,Nguyen,James.Nguyen180@gmail.com,+61-429-922-995,Unknown,1956-09-29,2025-07-11 12:39:23,Melbourne,VIC,Australia,Silver,True,2026-03-13 12:39:23.000000
+CUST00181,Sophia,Lee,SOPHIA.LEE181@GMAIL.COM,0109-4396,Unknown,2007-09-21,2025-10-14 08:34:30,Auckland,AUK,New Zealand,Silver,True,2026-09-27 08:34:30.000000
+CUST00182,James,Clark,James.Clark182@gmail.com,7844 7364,M,1992-06-13,2026-02-08 10:41:24,Brisbane,QLD,Australia,Gold,True,2026-03-08 10:41:24.000000
+CUST00183,Michael,Nguyen,Michael.Nguyen183@gmail.com,2767-7359,M,1981-04-01,2023-09-13 04:00:11,Perth,WA,Australia,Silver,True,2024-02-05 04:00:11.000000
+CUST00184,James,Wilson,JAMES.WILSON184@GMAIL.COM,(07).6258.8153,F,1960-02-29,2024-09-19 09:17:30,Adelaide,SA,Australia,Gold,True,2025-08-13 09:17:30.000000
+CUST00185,Michael,Nguyen,Michael.Nguyen185@gmail.com,(08) 3210 4696,M,1982-02-17,2023-11-29 03:19:10,Auckland,AUK,New Zealand,Bronze,True,2023-12-13 03:19:10.000000
+CUST00186,Sophia,Wilson,Sophia.Wilson186@gmail.com,(07).3278.7747,Unknown,,2024-01-25 21:24:23,Wellington,WGN,New Zealand,Silver,True,2024-12-11 21:24:23.000000
+CUST00187,David,Walker,David.Walker187@gmail.com,+61 8 3395 0047,F,1951-12-19,2023-10-09 16:38:42,Wellington,WGN,New Zealand,Silver,True,2023-11-08 16:38:42.000000
+CUST00188,Olivia,Brown,Olivia.Brown188@gmail.com,+61.474.801.624,Female,1991-01-18,2026-03-04 03:57:13,Brisbane,QLD,Australia,Bronze,True,2026-08-27 03:57:13.000000
+CUST00189,James,Harris,JAMES.HARRIS189@GMAIL.COM,+61 7 0609 8358,F,1999-11-23,2024-12-11 00:33:01,Perth,WA,Australia,Bronze,False,2025-04-16 00:33:01.000000
+CUST00190,Daniel,Clark,Daniel.Clark190@gmail.com,+61 8 8499 1216,F,1970-01-10,2023-09-14 00:50:02,Brisbane,QLD,Australia,Bronze,True,2024-02-21 00:50:02.000000
+CUST00191,James,Walker,James.Walker191@gmail.com,0452-398-680,Unknown,1975-10-13,2024-10-30 13:23:16,Adelaide,SA,Australia,Silver,True,2025-05-19 13:23:16.000000
+CUST00192,Emily,Clark,Emily.Clark192@gmail.com,07 7872 9825,Female,1953-06-21,2023-07-22 06:11:22,Sydney,NSW,Australia,Silver,True,2024-06-20 06:11:22.000000
+CUST00193,Sarah,Martin,SARAH.MARTIN193@GMAIL.COM,08-9495-8887,M,1992-02-08,2024-09-28 15:01:55,Adelaide,SA,Australia,Silver,False,2025-04-03 15:01:55.000000
+CUST00194,James,Brown,James.Brown194@gmail.com,(08)-0551-6940,Male,1998-08-13,2025-10-13 06:42:33,Adelaide,SA,Australia,Gold,True,2026-07-21 06:42:33.000000
+CUST00195,Sarah,Nguyen,Sarah.Nguyen195@gmail.com,(03) 0972 8962,Male,1991-01-03,2025-05-29 01:22:38,Wellington,WGN,New Zealand,Bronze,True,2026-03-10 01:22:38.000000
+CUST00196,James,Martin,James.Martin196@gmail.com,0291307562,Unknown,2006-04-20,2026-04-14 06:42:35,Sydney,NSW,Australia,Silver,True,2026-12-12 06:42:35.000000
+CUST00197,James,Nguyen,James.Nguyen197@gmail.com,08.8970.2838,Unknown,1978-06-28,2026-04-29 11:05:14,Auckland,AUK,New Zealand,Silver,True,2026-09-29 11:05:14.000000
+CUST00198,James,Harris,James.Harris198@gmail.com,+61852785854,M,,2026-03-16 12:58:34,Adelaide,SA,Australia,Silver,True,2026-09-01 12:58:34.000000
+CUST00199,John,Clark,John.Clark199@gmail.com,03.4843.4437,Unknown,1991-11-26,2025-06-12 22:54:51,Perth,WA,Australia,Gold,True,2025-09-07 22:54:51.000000
+CUST00200,Daniel​,Nguyen,Daniel.Nguyen200@gmail.com,(07)41986652,F,1971-12-18,2025-06-06 03:44:23, Sydney ,WA,Australia,Bronze,True,2025-08-01 03:44:23.000000
+CUST00201,Daniel,Nguyen,Daniel.Nguyen201@gmail.com,(02)-5747-3384,M,1970-02-25,2023-07-27 03:43:26,Perth,WA,Australia,Gold,True,2024-03-24 03:43:26.000000
+CUST00202,Emily,Harris,Emily.Harris202@gmail.com,(03) 1993 3083,Female,1988-08-19,2026-05-08 06:31:08,Singapore,SG,Singapore,Gold,True,2026-08-04 06:31:08.000000
+CUST00203,Jessica,Wilson,Jessica.Wilson203@gmail.com,1657-1208,F,1993-10-19,2024-05-18 12:08:52,Perth,WA,Australia,Silver,True,2024-10-17 12:08:52.000000
+CUST00204,Emily,Walker,Emily.Walker204@gmail.com,+61-477-345-401,Male,1961-02-18,2025-02-12 21:58:51,Auckland,AUK,New Zealand,Bronze,True,2025-07-02 21:58:51.000000
+CUST00205,James,Martin,James.Martin205@gmail.com,0226206724,Male,1994-10-10,2025-10-30 16:36:52,Wellington,WGN,New Zealand,Bronze,True,2026-01-12 16:36:52.000000
+CUST00206,Sarah,Taylor,Sarah.Taylor206@gmail.com,(02)-5478-8728,Male,1952-12-08,2023-06-06 04:52:36,Adelaide,SA,Australia,Gold,True,2024-03-07 04:52:36.000000
+CUST00207,Michael,Lee,Michael.Lee207@gmail.com,02.5274.2054,F,1982-03-27,2024-07-19 15:28:31,Perth,WA,Australia,Gold,True,2025-04-16 15:28:31.000000
+CUST00208,Sarah,Martin,Sarah.Martin208@gmail.com,03.9668.5161,Unknown,1989-01-09,2026-04-04 10:52:06,Singapore,SG,Singapore,Bronze,True,2026-04-06 10:52:06.000000
+CUST00209,Olivia,Walker,Olivia.Walker209@gmail.com,+61730463745,Unknown,1962-12-17,2023-12-27 05:45:44,Adelaide,SA,Australia,Bronze,True,2024-02-10 05:45:44.000000
+CUST00210,John,Nguyen,John.Nguyen210@gmail.com,0404.530.174,Female,,2025-11-12 15:04:56,Brisbane,QLD,Australia,Bronze,True,2026-06-03 15:04:56.000000
+CUST00211,David​,Smith,@gmail.com,+61.484.145.933,Unknown,2026-08-30,2025-02-10 14:23:54, Sydney ,VIC,AUS,Gold,True,2025-09-30 14:23:54.000000
+CUST00212,Michael,Harris,Michael.Harris212@gmail.com,08 9568 7833,Male,1959-06-23,2025-06-03 15:17:06,Perth,WA,Australia,Gold,True,2026-01-23 15:17:06.000000
+CUST00213,Jessica,Wilson,Jessica.Wilson213@gmail.com,8785.1910,Female,1996-09-06,2025-12-03 08:56:41,Perth,WA,Australia,Gold,True,2026-06-28 08:56:41.000000
+CUST00214,Daniel,Lee,Daniel.Lee214@gmail.com,0439 822 587,Male,2006-10-14,2025-09-19 13:12:55,Brisbane,QLD,Australia,Silver,True,2025-09-22 13:12:55.000000
+CUST00215,David,Taylor,David.Taylor215@gmail.com,08.1870.7286,M,1958-04-19,2026-04-13 14:36:59,Sydney,NSW,Australia,Gold,True,2026-08-11 14:36:59.000000
+CUST00216,David​,Nguyen,David.Nguyen216@gmail.com,8740-6403,Male,1981-06-21,2025-10-14 19:30:16, Sydney ,SA,Australia,Gold,True,2026-03-14 19:30:16.000000
+CUST00217,Michael,Walker,Michael.Walker217@gmail.com,6518-0170,Unknown,1989-09-28,2023-09-13 06:06:35,Auckland,AUK,New Zealand,Gold,True,2024-05-11 06:06:35.000000
+CUST00218,Emily,Clark,Emily.Clark218@gmail.com,03-6567-6618,M,1969-12-03,2025-02-15 23:02:09,Melbourne,VIC,Australia,Gold,True,2025-08-19 23:02:09.000000
+CUST00219,James,Harris,James.Harris219@gmail.com,(02)28682300,M,1959-06-09,2026-03-03 00:53:19,Brisbane,QLD,Australia,Gold,True,2026-10-15 00:53:19.000000
+CUST00220,Sophia,Walker,SOPHIA.WALKER220@GMAIL.COM,+61.486.863.375,Female,1970-09-09,2025-05-11 01:24:29,Singapore,SG,Singapore,Silver,True,2026-01-28 01:24:29.000000
+CUST00221,James,Walker,James.Walker221@gmail.com,02.0690.3311,F,1960-12-10,2024-07-24 00:20:18,Adelaide,SA,Australia,Gold,False,2024-07-25 00:20:18.000000
+CUST00222,Daniel,Taylor,Daniel.Taylor222@gmail.com,+61.2.3067.3830,M,1990-10-21,2023-07-13 23:11:09,Sydney,NSW,Australia,Silver,True,2024-03-10 23:11:09.000000
+CUST00223,Michael,Martin,Michael.Martin223@gmail.com,(03)-9599-5342,Female,1959-12-04,2025-07-13 13:58:13,Wellington,WGN,New Zealand,Bronze,True,2026-01-22 13:58:13.000000
+CUST00224,James,Nguyen,James.Nguyen224@gmail.com,0844089268,Unknown,1995-04-25,2025-08-09 13:01:10,Auckland,AUK,New Zealand,Bronze,True,2026-02-26 13:01:10.000000
+CUST00225,Emily,Smith,Emily.Smith225@gmail.com,(08)85662462,Unknown,1984-02-11,2023-08-03 15:20:14,Adelaide,SA,Australia,Silver,True,2024-03-07 15:20:14.000000
+CUST00226,Emily,Walker,Emily.Walker226@gmail.com,+61334270866,M,2001-09-22,2025-09-04 10:47:27,Adelaide,SA,Australia,Gold,True,2025-10-31 10:47:27.000000
+CUST00227,John,Brown,John.Brown227@gmail.com,08 3435 1751,M,1988-04-23,2025-08-23 02:53:55,Melbourne,VIC,Australia,Bronze,True,2026-08-02 02:53:55.000000
+CUST00228,Daniel,Walker,Daniel.Walker228@gmail.com,4699-0139,Unknown,1986-11-02,2024-03-13 17:02:28,Perth,WA,Australia,Silver,True,2024-05-23 17:02:28.000000
+CUST00229,Sophia,Taylor,Sophia.Taylor229@gmail.com,0437-354-033,Unknown,1999-09-04,2026-03-30 20:51:41,Auckland,AUK,New Zealand,Bronze,True,2027-03-03 20:51:41.000000
+CUST00230,David,Smith,David.Smith230@gmail.com,+61393638546,M,2000-11-04,2023-11-21 01:14:11,Brisbane,QLD,Australia,Silver,True,2024-07-31 01:14:11.000000
+CUST00231,Daniel,Harris,Daniel.Harris231@gmail.com,+61-454-458-771,Unknown,1982-02-11,2025-08-28 19:17:25,Wellington,WGN,New Zealand,Silver,True,2025-11-30 19:17:25.000000
+CUST00232,Emily,Wilson,Emily.Wilson232@gmail.com,(03).5560.9320,Female,2005-01-07,2025-05-21 03:14:35,Brisbane,QLD,N/A,Silver,True,2026-03-04 03:14:35.000000
+CUST00233,Michael,Martin,Michael.Martin233@gmail.com,0496.423.536,Male,1968-02-18,2025-09-28 08:19:18,Perth,WA,Australia,Bronze,True,2026-05-16 08:19:18.000000
+CUST00234,Emily,Smith,Emily.Smith234@gmail.com,+61747772522,Unknown,1989-02-28,2024-06-07 12:51:02,Sydney,NSW,Australia,Bronze,True,2025-04-03 12:51:02.000000
+CUST00235,Jessica,Wilson,Jessica.Wilson235@gmail.com,+61380801006,Female,1999-05-28,2025-09-17 20:05:44,Sydney,NSW,Australia,Bronze,True,2025-11-16 20:05:44.000000
+CUST00236,Emily,Martin,Emily.Martin236@gmail.com,0220387509,Male,1959-09-29,2026-01-26 13:38:00,Auckland,AUK,New Zealand,Silver,True,2026-10-26 13:38:00.000000
+CUST00237,James,Walker,James.Walker237@gmail.com,+61 477 008 860,Male,1993-10-13,2026-03-23 13:47:22,Singapore,SG,Singapore,Silver,True,2026-07-05 13:47:22.000000
+CUST00238,Sophia,Brown,Sophia.Brown238@gmail.com,(07) 0862 1182,Female,1951-07-11,2025-08-22 05:29:31,Sydney,NSW,AUSTRALIA,Silver,True,2026-06-14 05:29:31.000000
+CUST00239,Jessica,Brown,Jessica.Brown239@gmail.com,+61 484 546 156,Male,1966-10-14,2024-03-15 23:07:02,Perth,WA,Australia,Silver,True,2025-02-28 23:07:02.000000
+CUST00240,Olivia,Walker,Olivia.Walker240@gmail.com,0341016668,F,1981-08-15,2025-10-16 12:10:47,Auckland,AUK,New Zealand,Gold,True,2026-06-23 12:10:47.000000
+CUST00241,John,Harris,JOHN.HARRIS241@GMAIL.COM,+61-402-176-591,Female,1982-10-12,2023-08-17 23:29:17,Melbourne,VIC,Australia,Bronze,True,2023-08-20 23:29:17.000000
+CUST00242,Emily,Lee,Emily.Lee242@gmail.com,0397401489,Unknown,1986-04-30,2023-07-27 21:48:58,Sydney,NSW,Australia,Gold,True,2023-08-26 21:48:58.000000
+CUST00243,Sophia,Walker,Sophia.Walker243@gmail.com,07-0392-6142,M,1995-03-04,2023-07-12 22:02:20,Sydne,NSW,Australia,Gold,True,2023-07-18 22:02:20.000000
+CUST00244,James,Wilson,JAMES.WILSON244@GMAIL.COM,0468.562.185,M,1988-10-06,2024-05-30 08:49:29,Wellington,WGN,New Zealand,Gold,True,2024-07-23 08:49:29.000000
+CUST00245,Emily,Clark,Emily.Clark245@gmail.com,+61-3-1599-9650,Female,1954-01-15,2023-10-21 13:21:42,Auckland,AUK,New Zealand,Silver,True,2024-04-29 13:21:42.000000
+CUST00246,Emily,Wilson,Emily.Wilson246@gmail.com,+61.8.3586.6296,M,1993-07-16,2024-07-20 09:44:30,Melbourne,VIC,Australia,Silver,True,2024-08-05 09:44:30.000000
+CUST00247,James,Walker,JAMES.WALKER247@GMAIL.COM,(03)-1142-6265,Male,1956-03-20,2026-01-07 19:02:37,Sydney,NSW,Australia,Gold,True,2026-08-17 19:02:37.000000
+CUST00248,Sarah,Harris,Sarah.Harris248@gmail.com,0475.4121,Female,1974-12-07,2023-11-04 07:52:40,Perth,WA,Australia,Silver,False,2024-08-20 07:52:40.000000
+CUST00249,Sarah,Wilson,Sarah.Wilson249@gmail.com,+61.8.1015.8199,F,1963-02-20,2025-03-22 07:27:09,Sydney,NSW,Australia,Gold,True,2025-03-30 07:27:09.000000
+CUST00250,Daniel,Lee,Daniel.Lee250@gmail.com,+61 2 4661 8398,Unknown,2003-10-08,2024-10-07 19:00:39,Perth,WA,Australia,Silver,True,2025-09-18 19:00:39.000000
+CUST00251,Michael,Lee,Michael.Lee251@gmail.com,+61 3 2444 7212,Male,1961-12-05,2026-04-21 09:48:13,Auckland,AUK,New Zealand,Gold,True,2026-05-29 09:48:13.000000
+CUST00252,Sophia,Martin,Sophia.Martin252@gmail.com,+61-7-7154-3799,Female,1979-12-19,2024-07-24 11:58:33,Aucklan,AUK,New Zealand,Bronze,True,2025-03-11 11:58:33.000000
+CUST00253,Daniel,Martin,Daniel.Martin253@gmail.com,24065965,M,1963-09-11,2025-05-03 01:41:26,Wellington,WGN,New Zealand,Bronze,True,2025-09-06 01:41:26.000000
+CUST00254,Daniel,Nguyen,Daniel.Nguyen254@gmail.com,+61-3-4593-7526,Female,1980-05-05,2024-10-23 19:14:33,Auckland,AUK,New Zealand,Silver,True,2025-03-29 19:14:33.000000
+CUST00255,Sarah,Nguyen,SARAH.NGUYEN255@GMAIL.COM,+61-479-356-465,M,1972-02-08,2024-08-17 13:20:46,Wellington,WGN,New Zealand,Bronze,False,2025-03-13 13:20:46.000000
+CUST00256,James,Lee,James.Lee256@gmail.com,03.8073.7416,Female,,2025-10-14 17:14:32,Auckland,AUK,New Zealand,Bronze,True,2026-05-13 17:14:32.000000
+CUST00257,James,Brown,James.Brown257@gmail.com,07 3426 6179,Male,1996-03-07,2025-07-06 10:44:41, Sydney ,QLD,Australia,Silver,True,2025-11-20 10:44:41.000000
+CUST00258,Sarah,Nguyen,Sarah.Nguyen258@gmail.com,+61 8 8058 9113,Male,1982-12-31,2025-11-12 07:00:07,Wellington,WGN,New Zealand,Bronze,True,2026-05-15 07:00:07.000000
+CUST00259,Olivia,Clark,Olivia.Clark259@gmail.com,(03)90965610,Male,1995-02-19,2026-03-20 08:57:21,Singapore,SG,Singapore,Gold,True,2026-10-08 08:57:21.000000
+CUST00260,Jessica,Walker,Jessica.Walker260@gmail.com,0375679825,F,1957-02-04,2024-06-27 17:50:14,Brisbane,QLD,Australia,Silver,True,2025-06-17 17:50:14.000000
+CUST00261,Daniel,Taylor,Daniel.Taylor261@gmail.com,46112545,Female,1952-01-22,2025-06-10 18:22:56,Singapore,SG,Singapore,Silver,True,2025-11-23 18:22:56.000000
+CUST00262,Daniel,Taylor,DANIEL.TAYLOR262@GMAIL.COM,0475 717 751,Unknown,1981-05-16,2024-04-08 03:56:40,Perth,WA,Australia,Bronze,True,2025-03-23 03:56:40.000000
+CUST00263,Olivia,Brown,Olivia.Brown263@gmail.com,05123828,Female,1970-10-27,2023-07-31 05:16:35,Adelaide,SA,Australia,Bronze,True,2024-02-25 05:16:35.000000
+CUST00264,Emily,Wilson,Emily.Wilson264@gmail.com,0467-362-266,Female,1961-04-14,2024-10-17 23:33:37,Wellington,WGN,New Zealand,Gold,True,2025-08-19 23:33:37.000000
+CUST00265,James,Martin,James.Martin265@gmail.com,08.9660.3341,M,1952-05-16,2025-12-31 18:56:15,Auckland,AUK,New Zealand,Bronze,True,2026-10-31 18:56:15.000000
+CUST00266,Jessica,Nguyen,Jessica.Nguyen266@gmail.com,0425-537-147,Female,1989-09-04,2023-10-27 20:57:46,Sydney,NSW,Australia,Silver,True,2024-09-22 20:57:46.000000
+CUST00267,Daniel,Lee,DANIEL.LEE267@GMAIL.COM,(08).9691.5579,Unknown,1986-04-19,2026-02-08 15:04:00,Adelaide,SA,Australia,Gold,True,2026-11-20 15:04:00.000000
+CUST00268,Olivia,Taylor,Olivia.Taylor268@gmail.com,(02)-2513-4125,Male,,2026-04-03 04:35:04,Brisbane,QLD,Australia,Silver,True,2026-05-26 04:35:04.000000
+CUST00269,Sarah,Lee,Sarah.Lee269@gmail.com,0466 929 662,Unknown,1997-07-29,2023-12-28 09:36:00,Brisbane,QLD,Australia,Silver,True,2024-04-11 09:36:00.000000
+CUST00270,Sarah,Walker,Sarah.Walker270@gmail.com,0428-274-225,M,1983-07-04,2026-02-03 00:35:24,Singapore,SG,Singapore,Bronze,True,2027-02-01 00:35:24.000000
+CUST00271,Sarah,Nguyen,Sarah.Nguyen271@gmail.com,+61 405 072 368,Unknown,2007-09-07,2025-04-22 09:54:23,Perth,WA,Australia,Silver,True,2025-10-08 09:54:23.000000
+CUST00272,Emily,Martin,Emily.Martin272@gmail.com,+61876772190,Unknown,1984-10-12,2026-03-02 07:34:37,Brisbane,QLD,Australia,Bronze,True,2026-03-16 07:34:37.000000
+CUST00273,Daniel,Martin,DANIEL.MARTIN273@GMAIL.COM,(02)-4384-2797,Unknown,2004-07-18,2024-04-29 09:18:27,Perth,WA,Australia,Bronze,True,2024-05-31 09:18:27.000000
+CUST00274,James,Nguyen,James.Nguyen274@gmail.com,91485807,Unknown,1987-10-18,2025-07-24 07:35:56,Perth,WA,Australia,Gold,True,2026-03-31 07:35:56.000000
+CUST00275,Daniel,Clark,Daniel.Clark275@gmail.com,+61-2-3407-4517,F,1987-07-26,2024-04-26 07:12:19,Melbourne,VIC,Australia,Gold,True,2025-03-08 07:12:19.000000
+CUST00276,David,Clark,David.Clark276@gmail.com,07.9629.2330,F,1958-05-17,2024-05-24 21:21:39,Brisbane,QLD,Australia,Silver,True,2024-07-22 21:21:39.000000
+CUST00277,James,Martin,James.Martin277@gmail.com,0449-825-449,Unknown,1989-03-07,2024-11-17 18:43:14,Brisbane,QLD,Australia,Gold,True,2025-07-24 18:43:14.000000
+CUST00278,Michael,Harris,Michael.Harris278@gmail.com,+61.412.604.223,Unknown,1968-07-30,2025-07-29 22:09:08,Adelaide,SA,Australia,Bronze,True,2026-03-16 22:09:08.000000
+CUST00279,John,Walker,JOHN.WALKER279@GMAIL.COM,0872946671,Female,1960-05-03,2024-10-04 04:00:26,Wellington,WGN,New Zealand,Gold,True,2025-06-14 04:00:26.000000
+CUST00280,Olivia,Walker,Olivia.Walker280@gmail.com,+61 7 5775 9017,Male,1993-07-03,2023-10-14 10:11:48,Sydney,NSW,Australia,Bronze,True,2023-10-30 10:11:48.000000
+CUST00281,Michael,Walker,Michael.Walker281@gmail.com,(02)86363745,Male,1993-08-03,2026-03-19 12:26:52,Singapore,SG,Singapore,Gold,True,2026-05-16 12:26:52.000000
+CUST00282,Jessica,Harris,Jessica.Harris282@gmail.com,(03).9750.0170,Female,2006-10-03,2024-08-05 08:29:16,Sydney,NSW,Australia,Bronze,True,2024-11-24 08:29:16.000000
+CUST00283,Emily,Wilson,Emily.Wilson283@gmail.com,+61.8.0632.4241,Female,1958-11-03,2024-01-23 05:25:26,Sydney,NSW,Australia,Bronze,True,2024-03-07 05:25:26.000000
+CUST00284,Emily,Brown,Emily.Brown284@gmail.com,(02) 5206 4361,F,1994-12-06,2024-12-02 17:22:36,Auckland,AUK,New Zealand,Gold,True,2025-07-09 17:22:36.000000
+CUST00285,Emily,Brown,Emily.Brown285@gmail.com,3712 9387,Male,1998-04-10,2023-10-17 16:04:35,Auckland,AUK,New Zealand,Gold,True,2024-01-11 16:04:35.000000
+CUST00286,Sophia,Wilson,Sophia.Wilson286@gmail.com,(02).6271.3611,M,1951-01-07,2023-06-04 07:57:57,Melbourne,VIC,Australia,Silver,True,2023-12-31 07:57:57.000000
+CUST00287,Michael,Nguyen,Michael.Nguyen287@gmail.com,(07)26221890,Female,1957-05-30,2024-09-20 13:57:41,Auckland,AUK,New Zealand,Silver,True,2025-09-01 13:57:41.000000
+CUST00288,David,Martin,David.Martin288@gmail.com,08-5326-9731,Female,1991-12-02,2026-02-25 13:52:54,Melbourne,VIC,Australia,Gold,True,2026-04-13 13:52:54.000000
+CUST00289,Jessica,Walker,Jessica.Walker289@gmail.com,96565234,Female,1957-03-23,2023-12-26 07:26:23,Auckland,AUK,New Zealand,Gold,True,2024-02-11 07:26:23.000000
+CUST00290,Jessica,Lee,Jessica.Lee290@gmail.com,0704389836,Female,1994-04-03,2023-09-30 16:23:29,Wellington,WGN,New Zealand,Silver,True,2024-01-16 16:23:29.000000
+CUST00291,David,Taylor,David.Taylor291@gmail.com,3761-3791,M,1970-07-01,2026-02-19 14:19:37,Brisbane,QLD,Australia,Bronze,False,2026-08-13 14:19:37.000000
+CUST00292,Olivia,Smith,OLIVIA.SMITH292@GMAIL.COM,(07)26965827,F,,2023-06-10 13:15:44,Brisbane,QLD,Australia,Gold,True,2024-01-15 13:15:44.000000
+CUST00293,David,Nguyen,David.Nguyen293@gmail.com,9104 3006,Male,2002-10-23,2023-09-13 04:42:17,Adelaide,SA,Australia,Gold,True,2023-10-25 04:42:17.000000
+CUST00294,Michael,Smith,Michael.Smith294@gmail.com,+61-486-661-889,M,1984-11-10,2024-08-09 20:24:39,Adelaide,SA,Australia,Gold,False,2025-03-16 20:24:39.000000
+CUST00295,Emily,Walker,EMILY.WALKER295@GMAIL.COM,4183.2856,Male,1960-10-10,2024-07-26 20:07:07,Perth,WA,AUS,Bronze,True,2024-07-30 20:07:07.000000
+CUST00296,Daniel,Nguyen,Daniel.Nguyen296@gmail.com,+61-414-630-316,M,1990-04-17,2026-02-01 03:34:30,Perth,WA,Australia,Silver,True,2026-03-25 03:34:30.000000
+CUST00297,David,Nguyen,David.Nguyen297@gmail.com,+61 490 421 020,Unknown,1958-04-12,2025-04-26 02:17:56,Brisbane,QLD,Australia,Gold,False,2025-05-31 02:17:56.000000
+CUST00298,Michael,Walker,Michael.Walker298@gmail.com,(07)25241056,Unknown,1961-07-15,2025-07-01 22:59:13,Perth,WA,Australia,Gold,True,2026-01-27 22:59:13.000000
+CUST00299,Emily,Lee,Emily.Lee299@gmail.com,4917.7850,Male,1968-11-23,2025-08-13 14:04:20,Brisbane,QLD,Australia,Silver,True,2026-02-25 14:04:20.000000
+CUST00300,Michael,Brown,Michael.Brown300@gmail.com,07-2419-1380,Male,1984-05-20,2025-10-19 10:25:06,Melbourne,VIC,Australia,Gold,False,2026-08-26 10:25:06.000000
+CUST00301,David,Brown,David.Brown301@gmail.com,0275622086,F,1953-05-20,2023-06-10 21:30:15,Perth,WA,Australia,Silver,True,2023-07-07 21:30:15.000000
+CUST00302,Emily,Walker,Emily.Walker302@gmail.com,0854195180,Male,1965-08-31,2024-10-03 17:01:13,Melbourne,VIC,Australia,Bronze,True,2025-04-05 17:01:13.000000
+CUST00303,Sophia,Martin,Sophia.Martin303@gmail.com,0406 174 451,M,1962-08-04,2024-05-03 12:18:49,Brisbane,QLD,Australia,Gold,False,2024-06-09 12:18:49.000000
+CUST00304,David,Brown,DAVID.BROWN304@GMAIL.COM,5349 4937,Unknown,1988-01-10,2025-05-01 08:06:12,Sydney,NSW,Australia,Silver,True,2025-09-24 08:06:12.000000
+CUST00305,Daniel,Lee,Daniel.Lee305@gmail.com,+61383206038,F,1975-06-13,2025-11-26 23:12:30,Brisbane,QLD,Australia,Bronze,True,2026-08-14 23:12:30.000000
+CUST00306,Daniel,Clark,Daniel.Clark306@gmail.com,5064 1383,M,1973-12-17,2026-02-03 17:00:06,Melbourne,VIC,Australia,Bronze,False,2026-06-05 17:00:06.000000
+CUST00307,Daniel,Lee,Daniel.Lee307@gmail.com,2410-3865,M,1978-12-15,2025-06-25 03:32:15,Sydney,NSW,Australia,Bronze,True,2025-09-22 03:32:15.000000
+CUST00308,John,Nguyen,John.Nguyen308@gmail.com,0418.261.990,F,1981-08-02,2023-10-01 16:45:47,Auckland,AUK,New Zealand,Silver,True,2024-02-10 16:45:47.000000
+CUST00309,David,Lee,David.Lee309@gmail.com,03 4456 5574,M,1979-12-27,2026-03-16 21:04:16,Sydney,NSW,Australia,Silver,True,2026-12-09 21:04:16.000000
+CUST00310,Sophia,Lee,Sophia.Lee310@gmail.com,03.9121.2775,Male,1966-04-14,2023-09-15 19:55:15,Auckland,AUK,New Zealand,Bronze,True,2023-12-09 19:55:15.000000
+CUST00311,Sarah,Clark,Sarah.Clark311@gmail.com,0453-747-411,M,1978-01-18,2023-11-26 08:45:48,Melbourne,VIC,Australia,Bronze,False,2023-12-18 08:45:48.000000
+CUST00312,Jessica,Martin,Jessica.Martin312@gmail.com,(02)-3521-3568,Female,1961-02-10,2026-04-22 13:21:00,Brisbane,QLD,Australia,Bronze,True,2027-01-30 13:21:00.000000
+CUST00313,Daniel,Taylor,Daniel.Taylor313@gmail.com,(07)-2067-8831,M,1953-09-19,2026-04-08 18:35:52,Melbourne,VIC,Australia,Bronze,True,2027-03-18 18:35:52.000000
+CUST00314,James,Smith,James.Smith314@gmail.com,02 0032 3651,Male,1981-10-30,2023-10-28 02:45:10,Melbourne,VIC,Australia,Bronze,True,2024-04-04 02:45:10.000000
+CUST00315,John,Taylor,John.Taylor315@gmail.com,(02) 0137 2151,Unknown,1990-01-05,2025-11-18 07:27:45,Adelaide,SA,Australia,Silver,True,2026-05-25 07:27:45.000000
+CUST00316,Emily,Harris,Emily.Harris316@gmail.com,2966-7066,F,1953-04-17,2025-05-07 22:30:29,Perth,WA,Australia,Gold,True,2025-05-19 22:30:29.000000
+CUST00317,John,Taylor,JOHN.TAYLOR317@GMAIL.COM,03.4472.0999,F,1962-02-23,2024-11-22 15:19:57,Wellington,WGN,New Zealand,Gold,True,2025-01-14 15:19:57.000000
+CUST00318,Daniel,Walker,Daniel.Walker318@gmail.com,(08)-6870-1462,Unknown,1967-02-11,2026-02-21 07:39:34,Brisbane,QLD,Australia,Silver,True,2026-06-19 07:39:34.000000
+CUST00319,Jessica,Walker,Jessica.Walker319@gmail.com,+61-483-806-578,Female,1978-12-01,2024-03-27 15:41:51,Melbourne,VIC,Australia,Bronze,True,2025-02-16 15:41:51.000000
+CUST00320,John,Martin,John.Martin320@gmail.com,(07)64205930,Female,2003-07-25,2025-06-13 17:31:57,Brisbane,QLD,au,Gold,True,2025-11-21 17:31:57.000000
+CUST00321,Jessica,Taylor,Jessica.Taylor321@gmail.com,7859-3213,M,2005-07-21,2024-08-01 05:18:02,Perth,WA,Australia,Bronze,True,2025-05-27 05:18:02.000000
+CUST00322,Olivia,Walker,Olivia.Walker322@gmail.com,(02) 3965 2239,Female,1995-02-01,2024-05-31 10:11:58,Melbourne,VIC,Australia,Silver,True,2024-09-14 10:11:58.000000
+CUST00323,Sarah,Lee,Sarah.Lee323@gmail.com,(02)59929378,F,1972-01-11,2026-05-10 12:46:30,Adelaide,SA,Australia,Silver,True,2026-05-30 12:46:30.000000
+CUST00324,Emily,Taylor,Emily.Taylor324@gmail.com,+61210393087,M,1971-06-02,2024-02-19 12:36:08,Sydney,NSW,Australia,Silver,True,2024-05-18 12:36:08.000000
+CUST00325,James,Harris,James.Harris325@gmail.com,+61 432 525 002,M,1950-06-07,2024-10-19 03:18:40,Singapore,SG,Singapore,Bronze,True,2024-12-20 03:18:40.000000
+CUST00326,Emily,Nguyen,Emily.Nguyen326@gmail.com,02 8515 6915,M,1990-04-22,2026-05-21 12:21:19,Wellington,WGN,New Zealand,Gold,True,2027-04-16 12:21:19.000000
+CUST00327,Sarah,Smith,Sarah.Smith327@gmail.com,03 6752 8953,M,1970-12-03,2024-10-04 22:53:27,Perth,WA,Australia,Silver,True,2024-12-08 22:53:27.000000
+CUST00328,Olivia,Smith,Olivia.Smith328@gmail.com,08-4422-0969,Female,1995-09-04,2025-11-22 17:01:29,Wellington,WGN,New Zealand,Gold,True,2025-12-07 17:01:29.000000
+CUST00329,Jessica,Brown,Jessica.Brown329@gmail.com,+61 459 391 725,Unknown,1952-08-03,2024-02-29 15:52:17,Adelaide,SA,Australia,Gold,True,2024-03-17 15:52:17.000000
+CUST00330,David,Walker,David.Walker330@gmail.com,0752157043,Female,2001-02-08,2023-09-20 16:12:48,Singapore,SG,Singapore,Bronze,True,2023-11-29 16:12:48.000000
+CUST00331,James,Brown,James.Brown331@gmail.com,5410.0676,Female,1967-05-15,2026-05-03 14:50:56,Sydney,NSW,Australia,Gold,True,2026-11-02 14:50:56.000000
+CUST00332,Jessica,Clark,Jessica.Clark332@gmail.com,+61858617932,F,,2025-02-23 23:07:29,Wellington,WGN,New Zealand,Bronze,True,2025-12-25 23:07:29.000000
+CUST00333,David,Smith,David.Smith333@gmail.com,4054-1152,F,1981-02-04,2023-09-14 07:27:24,Singapore,SG,Singapore,Bronze,True,2024-01-11 07:27:24.000000
+CUST00334,Emily,Wilson,Emily.Wilson334@gmail.com,8159.9706,Female,1975-12-09,2024-01-27 18:19:33,Sydney,NSW,Australia,Silver,True,2024-11-16 18:19:33.000000
+CUST00335,Michael,Nguyen,Michael.Nguyen335@gmail.com,+61 462 015 336,M,1994-11-13,2024-02-03 02:54:46,Auckland,AUK,New Zealand,Gold,True,2024-12-01 02:54:46.000000
+CUST00336,Sophia,Clark,SOPHIA.CLARK336@GMAIL.COM,0444-431-069,Unknown,1997-10-30,2025-09-29 14:10:49,Perth,WA,Australia,Silver,True,2026-06-08 14:10:49.000000
+CUST00337,John,Lee,JOHN.LEE337@GMAIL.COM,02 5061 4973,Unknown,1987-10-16,2025-06-23 11:15:00,Pert,WA,Australia,Bronze,True,2025-12-09 11:15:00.000000
+CUST00338,Jessica,Nguyen,Jessica.Nguyen338@gmail.com,03.4171.4677,F,1956-12-26,2023-07-01 18:52:04,Auckland,AUK,New Zealand,Bronze,True,2024-06-25 18:52:04.000000
+CUST00339,Jessica,Lee,Jessica.Lee339@gmail.com,8625.6527,F,1995-05-16,2024-07-07 11:27:06,Wellington,WGN,New Zealand,Bronze,True,2024-12-19 11:27:06.000000
+CUST00340,Daniel,Walker,Daniel.Walker340@gmail.com,+61.8.4349.0211,Male,1953-06-03,2024-07-04 19:45:24,Brisbane,QLD,Australia,Bronze,True,2025-05-14 19:45:24.000000
+CUST00341,Michael,Martin,Michael.Martin341@gmail.com,0469-380-686,Unknown,1995-11-08,2024-11-06 20:50:36,Adelaide,SA,Australia,Silver,True,2025-10-31 20:50:36.000000
+CUST00342,Sophia,Smith,Sophia.Smith342@gmail.com,+61374160898,Unknown,1986-10-30,2026-04-24 03:07:14,Auckland,AUK,New Zealand,Bronze,True,2026-08-15 03:07:14.000000
+CUST00343,Michael,Taylor,Michael.Taylor343@gmail.com,+61.492.172.233,M,2004-11-09,2025-10-26 13:53:30,Perth,WA,Australia,Gold,True,2026-09-16 13:53:30.000000
+CUST00344,Jessica,Walker,JESSICA.WALKER344@GMAIL.COM,+61-2-6329-4511,M,1958-12-22,2023-07-28 02:26:40,Perth,WA,Australia,Gold,False,2023-12-06 02:26:40.000000
+CUST00345,Daniel,Walker,Daniel.Walker345@gmail.com,+61 7 4870 9986,Male,1976-10-18,2025-10-03 02:07:57,Brisbane,QLD,Australia,Gold,True,2026-04-14 02:07:57.000000
+CUST00346,Olivia,Clark,Olivia.Clark346@gmail.com,03 9991 1914,Male,1958-01-16,2025-02-24 14:54:15,Perth,WA,Australia,Bronze,True,2025-03-13 14:54:15.000000
+CUST00347,Sarah,Lee,Sarah.Lee347@gmail.com,+61-7-6799-7024,Male,1986-11-02,2024-11-06 23:44:37,Wellington,WGN,New Zealand,Gold,True,2024-12-23 23:44:37.000000
+CUST00348,Olivia,Smith,Olivia.Smith348@gmail.com,+61 496 065 307,M,1977-10-22,2024-01-01 06:35:16,Brisbane,QLD,Australia,Silver,True,2024-01-28 06:35:16.000000
+CUST00349,Emily,Martin,Emily.Martin349@gmail.com,5444 7132,M,1968-08-30,2024-12-21 08:58:02,Adelaide,SA,Australia,Silver,True,2025-02-08 08:58:02.000000
+CUST00350,Olivia,Nguyen,OLIVIA.NGUYEN350@GMAIL.COM,(07).6913.7367,Unknown,1970-11-01,2025-04-10 03:43:57,Sydney,NSW,Australia,Silver,True,2026-03-14 03:43:57.000000
+CUST00351,John,Brown,John.Brown351@gmail.com,(02)82148628,Male,2002-01-26,2025-08-02 03:56:24,Adelaide,SA,Australia,Silver,True,2025-09-30 03:56:24.000000
+CUST00352,David,Lee,David.Lee352@gmail.com,03-3030-7053,F,1989-01-31,2023-07-06 18:38:14,Wellington,WGN,New Zealand,Silver,False,2024-01-11 18:38:14.000000
+CUST00353,Olivia,Walker,Olivia.Walker353@gmail.com,+61.8.1035.7972,M,1969-01-11,2024-12-15 00:31:36,Adelaide,SA,Australia,Bronze,True,2025-12-06 00:31:36.000000
+CUST00354,James,Martin,James.Martin354@gmail.com,0455-241-406,Female,1982-09-06,2025-11-19 11:51:11,Perth,WA,Australia,Gold,True,2026-08-13 11:51:11.000000
+CUST00355,Olivia,Clark,Olivia.Clark355@gmail.com,0433.334.680,M,1953-10-07,2024-01-30 20:59:59,Singapore,SG,Singapore,Gold,True,2025-01-29 20:59:59.000000
+CUST00356,James,Clark,James.Clark356@gmail.com,7229 0349,F,2003-06-27,2026-04-16 13:37:16, Sydney ,QLD,Australia,Bronze,True,2026-07-13 13:37:16.000000
+CUST00357,Michael,Smith,Michael.Smith357@gmail.com,+61-446-657-437,Unknown,2005-03-04,2024-09-08 07:44:04,Wellington,WGN,New Zealand,Silver,True,2024-11-22 07:44:04.000000
+CUST00358,Sarah,Lee,Sarah.Lee358@gmail.com,0496 910 858,Female,1970-12-12,2026-04-08 19:04:27,Wellington,WGN,New Zealand,Bronze,True,2026-12-30 19:04:27.000000
+CUST00359,Sophia,Clark,Sophia.Clark359@gmail.com,+61 444 171 545,Unknown,1994-06-09,2025-11-30 04:48:59,Wellington,WGN,New Zealand,Gold,True,2026-09-16 04:48:59.000000
+CUST00360,Sarah,Lee,Sarah.Lee360@gmail.com,+61-443-283-096,Female,1969-03-25,2024-07-01 11:38:02,Melbourne,VIC,Australia,Silver,True,2024-12-24 11:38:02.000000
+CUST00361,Olivia,Clark,Olivia.Clark361@gmail.com,+61.420.744.666,Unknown,1995-05-03,2024-09-30 06:23:29,Sydney,NSW,Australia,Gold,True,2025-08-12 06:23:29.000000
+CUST00362,John,Martin,John.Martin362@gmail.com,0493.538.758,Male,,2023-07-16 16:09:34,Auckland,AUK,New Zealand,Silver,False,2024-03-15 16:09:34.000000
+CUST00363,David,Wilson,David.Wilson363@gmail.com,+61.482.417.248,F,1970-10-25,2024-02-10 20:56:01,Singapore,SG,Singapore,Silver,True,2024-06-05 20:56:01.000000
+CUST00364,Olivia,Taylor,Olivia.Taylor364@gmail.com,+61.451.353.465,F,2002-04-21,2024-03-02 04:39:16,Wellington,WGN,New Zealand,Silver,True,2024-10-14 04:39:16.000000
+CUST00365,James,Taylor,James.Taylor365@gmail.com,0447.170.999,F,1975-09-06,2024-06-30 13:43:26,Brisbane,QLD,Australia,Gold,True,2025-01-22 13:43:26.000000
+CUST00366,John,Nguyen,John.Nguyen366@gmail.com,02.6846.0223,M,1955-03-27,2025-05-25 08:59:50,Perth,WA,au,Silver,True,2026-01-13 08:59:50.000000
+CUST00367,David,Taylor,David.Taylor367@gmail.com,0472.521.752,F,1973-09-15,2025-02-16 11:08:57,Wellington,WGN,New Zealand,Silver,True,2025-03-03 11:08:57.000000
+CUST00368,Olivia,Nguyen,Olivia.Nguyen368@gmail.com,0743-2927,Male,1971-09-18,2026-02-01 11:12:28,Singapore,SG,Singapore,Gold,True,2026-04-25 11:12:28.000000
+CUST00369,Sarah,Wilson,SARAH.WILSON369@GMAIL.COM,08 6667 6008,F,2003-10-27,2023-10-06 13:47:27,Sydney,NSW,Australia,Gold,True,2024-01-23 13:47:27.000000
+CUST00370,Emily,Wilson,Emily.Wilson370@gmail.com,5830 0335,M,1963-12-16,2024-12-22 09:36:00,Sydney,NSW,Australia,Silver,True,2025-12-06 09:36:00.000000
+CUST00371,Michael,Clark,Michael.Clark371@gmail.com,68942104,Male,1971-08-17,2023-12-09 02:15:37,Perth,WA,Australia,Silver,True,2024-05-13 02:15:37.000000
+CUST00372,Jessica,Walker,Jessica.Walker372@gmail.com,0498 562 575,Female,1970-03-06,2025-04-30 01:32:11,Singapore,SG,Singapore,Gold,True,2026-03-15 01:32:11.000000
+CUST00373,James,Taylor,James.Taylor373@gmail.com,08-0332-3098,Male,2001-06-07,2024-03-10 12:24:12,Adelaide,SA,Australia,Silver,True,2024-04-11 12:24:12.000000
+CUST00374,David,Wilson,David.Wilson374@gmail.com,(02)64890901,M,1961-11-20,2023-11-30 03:10:59,Adelaide,SA,Australia,Gold,True,2024-04-01 03:10:59.000000
+CUST00375,Jessica,Nguyen,Jessica.Nguyen375@gmail.com,1676-1847,Female,1994-11-11,2023-06-22 11:23:53,Singapore,SG,Singapore,Silver,True,2024-01-22 11:23:53.000000
+CUST00376,Sophia,Clark,Sophia.Clark376@gmail.com,02.4618.4992,Female,1998-02-24,2024-01-15 16:21:49,Auckland,AUK,New Zealand,Gold,True,2024-10-14 16:21:49.000000
+CUST00377,David,Nguyen,David.Nguyen377@gmail.com,0491 411 739,Unknown,1978-11-20,2023-11-01 18:51:28,Brisbane,QLD,Australia,Bronze,True,2024-03-12 18:51:28.000000
+CUST00378,Jessica,Lee,Jessica.Lee378@gmail.com,0435 642 087,Male,1963-12-24,2024-07-04 08:29:43,Perth,WA,Australia,Silver,True,2024-12-20 08:29:43.000000
+CUST00379,Olivia,Lee,Olivia.Lee379@gmail.com,+61730011972,Female,1964-07-09,2026-04-25 21:28:23,Melbourne,VIC,Australia,Gold,True,2026-06-25 21:28:23.000000
+CUST00380,John,Nguyen,JOHN.NGUYEN380@GMAIL.COM,1437.4470,F,1956-07-08,2025-07-25 17:07:47,Perth,WA,Australia,Silver,True,2026-03-16 17:07:47.000000
+CUST00381,Michael,Lee,Michael.Lee381@gmail.com,4556-1100,Male,1957-03-06,2024-02-18 04:43:37,Brisbane,QLD,Australia,Bronze,True,2024-10-06 04:43:37.000000
+CUST00382,Michael,Clark,Michael.Clark382@gmail.com,+61.425.579.415,Unknown,2008-05-13,2023-12-23 19:05:25,Singapore,SG,Singapore,Silver,True,2024-02-27 19:05:25.000000
+CUST00383,Daniel,Martin,Daniel.Martin383@gmail.com,02-6674-6762,M,2005-11-05,2024-11-05 05:00:03,Wellingto,WGN,New Zealand,Silver,True,2025-05-15 05:00:03.000000
+CUST00384,James,Brown,JAMES.BROWN384@GMAIL.COM,2169-7972,Male,1958-01-30,2023-12-14 15:45:40,Sydney,NSW,Australia,Silver,True,2024-12-03 15:45:40.000000
+CUST00385,Daniel,Harris,Daniel.Harris385@gmail.com,(02)27716701,Female,,2025-01-01 17:30:24,Brisbane,QLD,Australia,Gold,True,2025-05-29 17:30:24.000000
+CUST00386,James,Taylor,James.Taylor386@gmail.com,(02).8993.5889,F,1968-03-10,2026-03-05 06:33:22,Brisbane,QLD,Australia,Bronze,True,2026-09-04 06:33:22.000000
+CUST00387,Daniel,Smith,Daniel.Smith387@gmail.com,+61.437.562.890,F,,2025-03-25 05:06:40,Brisbane,QLD,Australia,Bronze,True,2025-12-08 05:06:40.000000
+CUST00388,John,Martin,John.Martin388@gmail.com,08-7217-5354,M,1951-03-07,2026-02-15 07:00:51,Adelaide,SA,Australia,Gold,True,2026-12-16 07:00:51.000000
+CUST00389,John,Smith,John.Smith389@gmail.com,0863177971,Female,1953-10-24,2025-07-18 07:04:01,Wellington,WGN,New Zealand,Gold,True,2025-11-24 07:04:01.000000
+CUST00390,John,Wilson,John.Wilson390@gmail.com,(02).7016.6088,F,1984-04-22,2025-04-16 07:16:45,Melbourne,VIC,Australia,Silver,True,2026-02-20 07:16:45.000000
+CUST00391,Sarah,Harris,Sarah.Harris391@gmail.com,+61 494 883 755,F,1950-05-26,2023-10-11 00:12:11,Melbourne,VIC,Australia,Gold,True,2024-06-21 00:12:11.000000
+CUST00392,David,Harris,David.Harris392@gmail.com,0858997571,Unknown,2006-07-20,2023-08-15 02:53:53,Auckland,AUK,New Zealand,Silver,True,2023-09-04 02:53:53.000000
+CUST00393,Olivia,Taylor,Olivia.Taylor393@gmail.com,0255488510,Female,1957-01-06,2026-03-11 09:19:35,Sydney,NSW,Australia,Bronze,True,2026-12-29 09:19:35.000000
+CUST00394,James,Lee,James.Lee394@gmail.com,08 1493 3163,Male,1961-07-23,2025-06-25 18:11:59,Melbourne,VIC,Australia,Silver,True,2026-02-13 18:11:59.000000
+CUST00395,Sarah,Nguyen,Sarah.Nguyen395@gmail.com,(02).6091.7798,M,1981-06-27,2024-03-13 20:39:46,Adelaide,SA,Australia,Bronze,True,2024-10-17 20:39:46.000000
+CUST00396,John,Smith,John.Smith396@gmail.com,8086 9782,Male,1959-07-20,2025-07-05 17:03:05,Brisbane,QLD,Australia,Gold,False,2026-05-19 17:03:05.000000
+CUST00397,Jessica,Nguyen,JESSICA.NGUYEN397@GMAIL.COM,03-1699-5866,Female,1997-06-19,2025-11-06 13:26:33,Wellington,WGN,New Zealand,Silver,True,2026-05-22 13:26:33.000000
+CUST00398,Michael,Lee,MICHAEL.LEE398@GMAIL.COM,0765472269,Female,1991-10-30,2026-05-02 14:13:19,Sydney,NSW,Australia,Gold,True,2026-06-24 14:13:19.000000
+CUST00399,Sophia,Walker,Sophia.Walker399@gmail.com,(07)-8333-9452,F,1998-01-08,2025-07-26 15:05:58,Wellington,WGN,New Zealand,Silver,True,2026-07-11 15:05:58.000000
+CUST00400,Sarah,Martin,Sarah.Martin400@gmail.com,07-1587-9968,Unknown,1998-09-23,2026-02-25 16:20:55,Melbourne,VIC,Australia,Gold,True,2027-02-20 16:20:55.000000
+CUST00401,Sophia,Brown,Sophia.Brown401@gmail.com,8106 2003,M,1969-11-04,2025-03-08 23:04:36,Auckland,AUK,New Zealand,Silver,True,2026-01-18 23:04:36.000000
+CUST00402,Emily,Walker,Emily.Walker402@gmail.com,(07)-2043-8057,M,1968-07-21,2024-01-27 19:28:40,Wellington,WGN,New Zealand,Bronze,True,2024-12-05 19:28:40.000000
+CUST00403,Michael,Harris,Michael.Harris403@gmail.com,+61.483.863.840,Male,1957-05-12,2026-01-03 21:34:25,Singapore,SG,Singapore,Bronze,True,2026-09-11 21:34:25.000000
+CUST00404,David,Smith,David.Smith404@gmail.com,+61-7-8004-3973,Female,1976-05-09,2025-01-13 20:27:22,Wellington,WGN,New Zealand,Gold,True,2025-09-05 20:27:22.000000
+CUST00405,Olivia,Walker,Olivia.Walker405@gmail.com,+61-459-893-347,Female,,2026-05-21 09:50:50,Singapore,SG,Singapore,Bronze,True,2026-12-13 09:50:50.000000
+CUST00406,John,Lee,John.Lee406@gmail.com,2281.6064,Female,1962-06-17,2026-04-17 06:44:18, Sydney ,SA,Australia,Silver,True,2027-03-18 06:44:18.000000
+CUST00407,John,Brown,John.Brown407@gmail.com,03 9405 7202,Male,1988-04-06,2024-07-06 06:56:16,Auckland,AUK,New Zealand,Gold,True,2025-03-05 06:56:16.000000
+CUST00408,Sarah,Brown,SARAH.BROWN408@GMAIL.COM,9479-8515,Unknown,1972-05-05,2025-12-05 00:41:00,Auckland,AUK,New Zealand,Gold,True,2026-05-03 00:41:00.000000
+CUST00409,Sarah,Smith,Sarah.Smith409@gmail.com,02-8268-8615,M,1986-02-20,2024-04-28 12:08:59,Singapore,SG,Singapore,Silver,True,2024-11-23 12:08:59.000000
+CUST00410,Emily,Lee,Emily.Lee410@gmail.com,+61.455.543.987,Male,1965-06-09,2024-04-18 05:46:41,Wellington,WGN,New Zealand,Bronze,True,2024-07-24 05:46:41.000000
+CUST00411,John,Clark,JOHN.CLARK411@GMAIL.COM,1573 9930,F,1988-08-02,2026-02-24 11:02:04,Singapore,SG,Singapore,Silver,False,2026-11-09 11:02:04.000000
+CUST00412,John,Harris,John.Harris412@gmail.com,+61 2 6484 0858,Unknown,1996-10-31,2024-10-02 08:46:14,Singapore,SG,Singapore,Bronze,True,2024-12-31 08:46:14.000000
+CUST00413,Michael,Lee,Michael.Lee413@gmail.com,+61.8.0435.8112,F,2005-01-07,2025-07-21 02:24:33,Auckland,AUK,New Zealand,Silver,True,2026-05-28 02:24:33.000000
+CUST00414,Jessica,Wilson,Jessica.Wilson414@gmail.com,0401-336-138,Male,2003-01-04,2025-09-04 12:31:37,Brisbane,QLD,Australia,Gold,True,2026-05-24 12:31:37.000000
+CUST00415,Jessica,Harris,Jessica.Harris415@gmail.com,+61-2-2075-0110,Male,2006-10-13,2026-05-18 11:31:28,Perth,WA,Australia,Gold,True,2027-05-04 11:31:28.000000
+CUST00416,Michael,Harris,Michael.Harris416@gmail.com,0419-346-676,Female,1962-07-02,2024-06-17 03:10:57,Auckland,AUK,New Zealand,Gold,True,2025-03-31 03:10:57.000000
+CUST00417,Daniel,Harris,Daniel.Harris417@gmail.com,6180 9190,Female,1979-11-08,2024-09-25 07:46:37,Wellington,WGN,New Zealand,Bronze,False,2024-10-07 07:46:37.000000
+CUST00418,John,Brown,John.Brown418@gmail.com,(02)44914766,M,1998-01-30,2023-09-12 13:42:08,Brisbane,QLD,Australia,Gold,True,2023-11-25 13:42:08.000000
+CUST00419,Emily,Harris,EMILY.HARRIS419@GMAIL.COM,7283 2684,F,2006-05-01,2026-03-14 04:55:00,Singapore,SG,Singapore,Gold,True,2026-12-26 04:55:00.000000
+CUST00420,Daniel,Brown,Daniel.Brown420@gmail.com,(07)-0882-1009,Female,,2024-01-01 14:53:49,Adelaide,SA,Australia,Silver,True,2024-07-14 14:53:49.000000
+CUST00421,Jessica,Harris,JESSICA.HARRIS421@GMAIL.COM,0481-435-368,F,1990-12-27,2025-01-23 23:48:08,Adelaide,SA,Australia,Gold,True,2025-09-06 23:48:08.000000
+CUST00422,Jessica,Clark,Jessica.Clark422@gmail.com,03-9431-2908,Female,1960-01-30,2024-01-27 20:11:06,Perth,WA,Australia,Bronze,True,2024-06-25 20:11:06.000000
+CUST00423,Sarah,Nguyen,Sarah.Nguyen423@gmail.com,0414-141-397,Male,1981-10-10,2026-02-17 06:34:46,Melbourne,VIC,Australia,Bronze,True,2026-11-28 06:34:46.000000
+CUST00424,David,Smith,David.Smith424@gmail.com,03 1491 3577,M,1972-11-25,2024-11-27 14:27:17,Brisbane,QLD,Australia,Gold,True,2025-09-28 14:27:17.000000
+CUST00425,David,Walker,David.Walker425@gmail.com,+61.449.299.556,F,1972-09-24,2026-01-04 06:16:58,Auckland,AUK,New Zealand,Bronze,True,2026-09-30 06:16:58.000000
+CUST00426,James,Nguyen,James.Nguyen426@gmail.com,(03).3645.2577,Male,1961-11-11,2023-05-30 07:31:02,Wellington,WGN,New Zealand,Silver,True,2023-09-16 07:31:02.000000
+CUST00427,Emily,Clark,Emily.Clark427@gmail.com,(08)-8129-1428,Unknown,1980-09-10,2024-11-30 02:13:40,Sydney,NSW,Australia,Gold,True,2025-04-02 02:13:40.000000
+CUST00428,John,Taylor,John.Taylor428@gmail.com,+61-411-080-996,M,1963-10-03,2024-07-04 17:28:14,Melbourne,VIC,Australia,Gold,True,2024-11-25 17:28:14.000000
+CUST00429,Jessica,Harris,Jessica.Harris429@gmail.com,02.8488.7256,F,2002-09-24,2025-11-24 09:31:11,Singapore,SG,Singapore,Silver,True,2026-10-23 09:31:11.000000
+CUST00430,Sarah,Nguyen,Sarah.Nguyen430@gmail.com,(03)-7881-6580,F,1965-08-01,2025-11-23 17:16:51, Sydney ,NSW,Australia,Gold,True,2026-10-11 17:16:51.000000
+CUST00431,Sarah,Brown,Sarah.Brown431@gmail.com,+61 428 272 299,F,1995-06-25,2024-05-27 21:29:36,Wellington,WGN,New Zealand,Bronze,True,2025-05-13 21:29:36.000000
+CUST00432,Jessica,Smith,JESSICA.SMITH432@GMAIL.COM,+61703731453,Unknown,1995-04-05,2024-01-04 22:04:02,Sydney,NSW,Australia,Bronze,True,2024-02-09 22:04:02.000000
+CUST00433,Daniel,Martin,Daniel.Martin433@gmail.com,07.6770.0518,M,,2026-03-26 10:02:58,Wellington,WGN,New Zealand,Gold,False,2027-03-05 10:02:58.000000
+CUST00434,Sophia,Lee,Sophia.Lee434@gmail.com,(03) 6659 1846,M,1993-07-02,2024-07-20 16:00:57,Sydney,NSW,Australia,Silver,True,2025-04-03 16:00:57.000000
+CUST00435,David,Clark,DAVID.CLARK435@GMAIL.COM,+61 7 5779 0827,Female,1965-07-22,2025-08-01 23:06:25,Singapore,SG,Singapore,Bronze,True,2025-08-16 23:06:25.000000
+CUST00436,Michael,Martin,Michael.Martin436@gmail.com,8432.2259,Male,1961-08-28,2024-05-14 02:02:56,Adelaide,SA,Australia,Bronze,True,2025-04-25 02:02:56.000000
+CUST00437,James,Nguyen,JAMES.NGUYEN437@GMAIL.COM,+61.436.517.773,M,1999-03-14,2023-11-22 15:02:31,Sydney,NSW,Australia,Silver,True,2024-08-28 15:02:31.000000
+CUST00438,Jessica,Brown,Jessica.Brown438@gmail.com,+61-460-302-992,F,1990-08-04,2024-01-28 07:04:04,Brisbane,QLD,Australia,Bronze,True,2024-06-05 07:04:04.000000
+CUST00439,Sophia,Smith,Sophia.Smith439@gmail.com,0409 202 428,M,1959-07-22,2026-01-24 18:20:23,Singapore,SG,Singapore,Silver,False,2027-01-02 18:20:23.000000
+CUST00440,Sophia,Walker,Sophia.Walker440@gmail.com,0404.137.977,Male,1977-12-23,2025-12-08 21:02:22,Auckland,AUK,New Zealand,Gold,False,2026-01-28 21:02:22.000000
+CUST00441,Emily,Taylor,Emily.Taylor441@gmail.com,+61-3-9298-4257,F,1961-12-29,2024-04-27 13:50:50,Auckland,AUK,New Zealand,Gold,True,2025-02-20 13:50:50.000000
+CUST00442,Jessica,Martin,Jessica.Martin442@gmail.com,3662.1038,Female,1990-12-24,2025-11-25 06:23:10,Auckland,AUK,New Zealand,Silver,True,2026-10-19 06:23:10.000000
+CUST00443,Michael,Taylor,Michael.Taylor443@gmail.com,+61-3-9127-9908,Unknown,1984-09-15,2026-04-19 22:27:13,Singapore,SG,Singapore,Bronze,True,2026-12-24 22:27:13.000000
+CUST00444,Sophia,Lee,Sophia.Lee444@gmail.com,7298.0686,M,1984-08-21,2023-11-21 08:42:03,Brisbane,QLD,Australia,Gold,False,2024-10-06 08:42:03.000000
+CUST00445,John,Harris,John.Harris445@gmail.com,0463 765 991,Unknown,1975-08-04,2023-07-29 06:52:05,Wellington,WGN,New Zealand,Silver,True,2023-08-16 06:52:05.000000
+CUST00446,James,Walker,James.Walker446@gmail.com,(08) 3149 8643,Male,1979-05-05,2023-12-16 18:53:44,Brisbane,QLD,Australia,Bronze,True,2024-10-12 18:53:44.000000
+CUST00447,James,Lee,James.Lee447@gmail.com,0481.806.356,F,1950-10-04,2023-06-02 20:36:13,Sydney,NSW,Australia,Gold,True,2024-04-11 20:36:13.000000
+CUST00448,Michael,Nguyen,Michael.Nguyen448@gmail.com,08 9448 6959,M,1975-01-15,2023-11-04 09:04:55,Brisbane,QLD,Australia,Bronze,True,2024-05-05 09:04:55.000000
+CUST00449,Emily,Lee,Emily.Lee449@gmail.com,+61 3 6887 2588,Female,1969-02-20,2026-04-14 02:11:29,Perth,WA,Australia,Silver,True,2026-10-15 02:11:29.000000
+CUST00450,John,Smith,John.Smith450@gmail.com,(07)-6213-7213,Male,1983-04-22,2024-06-20 00:53:16,Auckland,AUK,New Zealand,Gold,True,2025-05-10 00:53:16.000000
+CUST00451,James,Clark,James.Clark451@gmail.com,(02).2601.2796,Unknown,1984-12-23,2025-02-03 01:21:52,Wellington,WGN,New Zealand,Silver,True,2025-03-14 01:21:52.000000
+CUST00452,Emily,Harris,Emily.Harris452@gmail.com,(03) 5190 6698,M,1956-05-20,2023-08-30 08:27:51,Auckland,AUK,New Zealand,Gold,True,2024-07-04 08:27:51.000000
+CUST00453,Olivia,Nguyen,Olivia.Nguyen453@gmail.com,2770-3843,Unknown,1969-11-18,2025-12-05 22:45:48,Adelaide,SA,Australia,Gold,True,2026-06-08 22:45:48.000000
+CUST00454,Emily,Martin,Emily.Martin454@gmail.com,0483 920 530,Unknown,1952-09-03,2025-12-09 02:54:27,Melbourne,VIC,AUSTRALIA,Bronze,True,2026-03-26 02:54:27.000000
+CUST00455,Daniel,Smith,Daniel.Smith455@gmail.com,(08) 5669 3801,Unknown,1961-02-06,2023-10-04 17:06:22,Brisbane,QLD,Australia,Bronze,True,2024-08-21 17:06:22.000000
+CUST00456,Michael,Smith,Michael.Smith456@gmail.com,(07)-5439-3769,M,1956-07-10,2025-09-22 13:40:15,Brisbane,QLD,Australia,Gold,True,2026-07-07 13:40:15.000000
+CUST00457,David,Lee,David.Lee457@gmail.com,08-8181-8451,Unknown,1950-09-14,2024-07-01 10:09:54,Singapore,SG,Singapore,Bronze,True,2025-01-27 10:09:54.000000
+CUST00458,Michael,Clark,Michael.Clark458@gmail.com,(07) 7697 3577,Unknown,2005-01-10,2025-07-28 04:05:10,Adelaide,SA,Australia,Gold,False,2026-03-17 04:05:10.000000
+CUST00459,Daniel,Martin,DANIEL.MARTIN459@GMAIL.COM,+61241633565,Female,1990-04-27,2023-07-04 07:04:46,Sydney,NSW,Australia,Bronze,True,2024-03-18 07:04:46.000000
+CUST00460,Michael,Walker,Michael.Walker460@gmail.com,4341 6518,M,1985-07-14,2025-08-31 21:55:20,Sydney,NSW,Australia,Silver,True,2025-10-30 21:55:20.000000
+CUST00461,Sophia,Harris,Sophia.Harris461@gmail.com,(07).3942.3733,Unknown,1962-07-14,2025-06-01 02:38:48,Wellington,WGN,New Zealand,Silver,True,2025-06-23 02:38:48.000000
+CUST00462,Olivia,Martin,Olivia.Martin462@gmail.com,(03) 3339 5211,M,2000-06-07,2024-06-01 19:53:33,Melbourne,VIC,Australia,Silver,True,2024-09-28 19:53:33.000000
+CUST00463,James,Martin,James.Martin463@gmail.com,+61.479.080.759,Unknown,1955-09-23,2026-04-06 15:28:25,Sydney,NSW,Australia,Bronze,True,2027-01-26 15:28:25.000000
+CUST00464,Daniel,Brown,Daniel.Brown464@gmail.com,0447.284.639,Unknown,1971-11-07,2025-06-25 15:09:04,Auckland,AUK,New Zealand,Silver,True,2026-01-29 15:09:04.000000
+CUST00465,James,Martin,James.Martin465@gmail.com,0467 808 562,Female,1959-02-11,2023-08-14 22:09:42,Adelaide,SA,Australia,Gold,True,2023-11-26 22:09:42.000000
+CUST00466,Olivia,Nguyen,Olivia.Nguyen466@gmail.com,0475 003 691,Female,1981-07-01,2023-11-25 19:01:21,Singapore,SG,Singapore,Gold,True,2024-05-19 19:01:21.000000
+CUST00467,Sarah,Brown,Sarah.Brown467@gmail.com,+61 442 843 479,Unknown,1972-07-13,2024-12-04 12:53:00,Brisbane,QLD,Australia,Gold,True,2025-05-26 12:53:00.000000
+CUST00468,John,Nguyen,John.Nguyen468@gmail.com,08-6365-5647,Unknown,1973-09-25,2024-12-11 06:00:46,Sydney,NSW,Australia,Silver,False,2025-08-09 06:00:46.000000
+CUST00469,David,Brown,David.Brown469@gmail.com,03 1438 6632,Unknown,1962-08-18,2025-10-26 11:04:12,Sydney,NSW,Australia,Gold,True,2026-05-19 11:04:12.000000
+CUST00470,Sophia,Smith,Sophia.Smith470@gmail.com,+61226728857,Unknown,2004-10-30,2024-01-10 02:55:38,Brisbane,QLD,Australia,Silver,True,2024-04-22 02:55:38.000000
+CUST00471,Sophia,Harris,Sophia.Harris471@gmail.com,0490-612-034,F,1970-10-21,2024-06-15 16:21:42,Perth,WA,Australia,Gold,False,2024-12-16 16:21:42.000000
+CUST00472,Michael,Lee,Michael.Lee472@gmail.com,75455884,F,1982-10-25,2026-01-25 06:20:13,Wellington,WGN,New Zealand,Gold,False,2026-11-21 06:20:13.000000
+CUST00473,Sarah,Lee,Sarah.Lee473@gmail.com,+61-2-5939-9824,Unknown,1973-10-21,2023-06-22 14:53:11,Auckland,AUK,New Zealand,Bronze,True,2023-10-15 14:53:11.000000
+CUST00474,Daniel,Clark,DANIEL.CLARK474@GMAIL.COM,+61.487.716.947,Unknown,1974-07-21,2024-10-08 19:36:57,Brisbane,QLD,Australia,Silver,True,2024-11-14 19:36:57.000000
+CUST00475,Sarah,Harris,Sarah.Harris475@gmail.com,07-6996-1125,Female,1993-05-17,2024-01-02 19:42:32,Adelaide,SA,Australia,Bronze,True,2024-10-16 19:42:32.000000
+CUST00476,Olivia,Walker,Olivia.Walker476@gmail.com,(07).4964.7598,F,1965-12-01,2024-09-20 18:49:48,Sydney,NSW,Australia,Gold,True,2025-04-03 18:49:48.000000
+CUST00477,Jessica,Martin,Jessica.Martin477@gmail.com,03-0234-1326,M,1981-01-10,2025-02-23 22:00:09,Sydney,NSW,Australia,Silver,True,2025-07-20 22:00:09.000000
+CUST00478,Jessica,Lee,Jessica.Lee478@gmail.com,7800.6811,Male,1957-05-25,2023-10-18 05:52:21,Brisbane,QLD,Australia,Bronze,True,2024-08-06 05:52:21.000000
+CUST00479,Emily,Walker,Emily.Walker479@gmail.com,02 6433 4722,F,1968-03-31,2026-01-06 23:53:27,Perth,WA,Australia,Bronze,True,2026-04-21 23:53:27.000000
+CUST00480,Sophia,Taylor,Sophia.Taylor480@gmail.com,0557 7848,Female,1986-03-26,2024-02-11 20:05:54,Melbourne,VIC,Australia,Gold,False,2025-01-15 20:05:54.000000
+CUST00481,James,Smith,James.Smith481@gmail.com,0429-979-688,Male,1980-08-28,2023-12-18 16:49:13,Auckland,AUK,New Zealand,Silver,True,2024-10-07 16:49:13.000000
+CUST00482,James,Wilson,James.Wilson482@gmail.com,+61317456424,Unknown,1971-06-17,2024-11-12 02:44:38,Brisbane,QLD,Australia,Bronze,True,2025-07-14 02:44:38.000000
+CUST00483,Daniel,Nguyen,Daniel.Nguyen483@gmail.com,0425 478 077,M,1951-02-08,2023-05-22 22:48:52,Melbourne,VIC,Australia,Bronze,True,2024-05-08 22:48:52.000000
+CUST00484,Daniel,Clark,DANIEL.CLARK484@GMAIL.COM,+61-7-9308-5368,Male,1970-10-10,2023-06-05 23:51:34,Auckland,AUK,New Zealand,Bronze,True,2024-03-11 23:51:34.000000
+CUST00485,Sophia,Taylor,Sophia.Taylor485@gmail.com,0366341638,Male,1980-02-18,2025-01-25 00:47:45,Singapore,SG,Singapore,Silver,True,2025-08-03 00:47:45.000000
+CUST00486,Michael,Clark,MICHAEL.CLARK486@GMAIL.COM,+61.444.846.312,Unknown,2002-05-31,2025-12-30 09:43:45,Perth,WA,Australia,Silver,True,2026-04-29 09:43:45.000000
+CUST00487,Emily,Nguyen,Emily.Nguyen487@gmail.com,79749735,Female,,2024-08-14 16:16:01,Brisbane,QLD,Australia,Bronze,True,2025-03-17 16:16:01.000000
+CUST00488,James,Harris,James.Harris488@gmail.com,8021-4427,M,1951-09-16,2024-01-14 03:54:32,Singapore,SG,Singapore,Silver,False,2024-10-30 03:54:32.000000
+CUST00489,Michael,Smith,Michael.Smith489@gmail.com,0220735647,Male,1999-11-13,2023-06-04 13:14:32,Adelaide,SA,Australia,Silver,True,2024-01-20 13:14:32.000000
+CUST00490,James,Harris,James.Harris490@gmail.com,5120-4618,Unknown,1975-08-30,2025-05-12 02:46:53,Adelaide,SA,Australia,Bronze,True,2025-11-07 02:46:53.000000
+CUST00491,James,Nguyen,James.Nguyen491@gmail.com,07.6013.6730,Female,1982-05-19,2024-02-28 22:02:59,Adelaide,SA,Australia,Bronze,True,2024-11-03 22:02:59.000000
+CUST00492,David,Walker,David.Walker492@gmail.com,83764520,Female,1963-12-10,2025-05-07 16:31:55,Brisbane,QLD,Australia,Gold,True,2025-10-26 16:31:55.000000
+CUST00493,Daniel,Lee,DANIEL.LEE493@GMAIL.COM,0414 743 503,Male,2001-01-24,2025-09-22 13:11:49,Auckland,AUK,New Zealand,Gold,True,2026-02-18 13:11:49.000000
+CUST00494,David,Walker,David.Walker494@gmail.com,+61-465-024-916,Female,1958-01-26,2024-05-23 08:48:56,Auckland,AUK,New Zealand,Bronze,True,2025-01-08 08:48:56.000000
+CUST00495,John,Nguyen,John.Nguyen495@gmail.com,0979 2513,F,2004-02-02,2024-06-03 10:23:56,Adelaide,SA,Australia,Bronze,True,2024-07-13 10:23:56.000000
+CUST00496,Sarah,Lee,Sarah.Lee496@gmail.com,9500.5281,Unknown,,2025-07-07 09:42:38,Singapore,SG,Singapore,Bronze,True,2026-01-26 09:42:38.000000
+CUST00497,Sophia,Nguyen,SOPHIA.NGUYEN497@GMAIL.COM,0785730652,Female,1958-12-13,2025-06-18 15:28:21,Wellington,WGN,New Zealand,Gold,True,2025-11-10 15:28:21.000000
+CUST00498,James,Nguyen,JAMES.NGUYEN498@GMAIL.COM,+61884873928,Female,1967-06-13,2023-07-23 03:36:40,Auckland,AUK,New Zealand,Gold,True,2024-03-22 03:36:40.000000
+CUST00499,James,Walker,JAMES.WALKER499@GMAIL.COM,+61.7.9821.8274,Unknown,1974-01-17,2024-10-06 15:04:09,Brisbane,QLD,Australia,Silver,True,2025-08-27 15:04:09.000000
+CUST00500,James,Wilson,James.Wilson500@gmail.com,0457-086-209,Male,2006-02-23,2024-07-04 21:44:38,Singapore,SG,Singapore,Silver,True,2025-02-15 21:44:38.000000
+CUST00501,Michael,Wilson,MICHAEL.WILSON501@GMAIL.COM,0718638782,Female,1975-03-01,2026-01-10 06:00:12,Brisbane,QLD,Australia,Silver,True,2026-01-14 06:00:12.000000
+CUST00502,Daniel,Wilson,Daniel.Wilson502@gmail.com,(08).5118.1022,Female,1992-02-08,2024-08-04 15:11:20,Sydney,NSW,Australia,Silver,True,2025-05-18 15:11:20.000000
+CUST00503,Daniel,Martin,Daniel.Martin503@gmail.com,73109678,Male,1952-07-07,2024-03-31 17:25:26,Melbourne,VIC,Australia,Silver,True,2025-02-07 17:25:26.000000
+CUST00504,James,Wilson,James.Wilson504@gmail.com,0440.539.103,Female,1992-11-05,2026-05-16 06:15:12,Melbourne,VIC,Australia,Gold,True,2027-04-07 06:15:12.000000
+CUST00505,Sophia,Walker,Sophia.Walker505@gmail.com,7058.6509,F,1995-01-04,2025-06-24 04:17:47,Sydney,NSW,Australia,Bronze,True,2025-07-05 04:17:47.000000
+CUST00506,Michael,Walker,Michael.Walker506@gmail.com,1413-8113,Male,,2025-08-21 14:41:52,Perth,WA,Australia,Silver,True,2025-12-10 14:41:52.000000
+CUST00507,Olivia,Taylor,Olivia.Taylor507@gmail.com,03.8392.8861,M,1986-07-26,2025-01-10 09:33:21,Sydney,NSW,Australia,Silver,True,2025-03-25 09:33:21.000000
+CUST00508,Sarah,Harris,Sarah.Harris508@gmail.com,0457.612.286,M,2002-07-14,2026-02-07 21:00:40,Perth,WA,Australia,Bronze,True,2026-08-21 21:00:40.000000
+CUST00509,Emily,Martin,Emily.Martin509@gmail.com,+61.428.975.585,Female,1984-09-24,2024-10-28 02:45:48,Singapore,SG,Singapore,Gold,True,2025-02-06 02:45:48.000000
+CUST00510,James,Brown,James.Brown510@gmail.com,+61-8-5939-8368,Unknown,2007-11-17,2024-12-20 06:04:46,Adelaide,SA,Australia,Gold,True,2025-01-10 06:04:46.000000
+CUST00511,Olivia,Wilson,Olivia.Wilson511@gmail.com,(08)76004908,F,2001-01-20,2024-06-20 12:30:03,Sydney,NSW,Australia,Gold,True,2024-08-16 12:30:03.000000
+CUST00512,John,Nguyen,John.Nguyen512@gmail.com,4335 0488,Unknown,1959-07-31,2024-09-02 16:50:39,Melbourne,VIC,Australia,Gold,True,2024-09-23 16:50:39.000000
+CUST00513,Sophia,Nguyen,Sophia.Nguyen513@gmail.com,0421.075.224,Unknown,1988-03-30,2025-10-25 07:25:27,Melbourne,VIC,Australia,Silver,True,2026-10-11 07:25:27.000000
+CUST00514,John,Smith,John.Smith514@gmail.com,0344196931,Female,1975-05-14,2025-11-12 03:42:34,Brisbane,QLD,AUSTRALIA,Bronze,True,2026-01-15 03:42:34.000000
+CUST00515,James,Taylor,James.Taylor515@gmail.com,+61379194096,Male,,2024-10-08 04:46:07,Singapore,SG,Singapore,Gold,True,2025-04-19 04:46:07.000000
+CUST00516,John,Walker,John.Walker516@gmail.com,(07).6613.9060,F,1955-09-23,2023-08-17 16:19:16,Adelaide,SA,Australia,Gold,True,2024-06-02 16:19:16.000000
+CUST00517,Olivia,Wilson,Olivia.Wilson517@gmail.com,5892-5832,Male,1971-02-16,2025-08-14 09:48:00,Brisbane,QLD,Australia,Gold,True,2026-01-12 09:48:00.000000
+CUST00518,John,Harris,John.Harris518@gmail.com,+61 8 9981 3646,Unknown,1953-10-28,2026-04-03 06:18:49,Brisbane,QLD,Australia,Bronze,True,2026-10-06 06:18:49.000000
+CUST00519,Sarah,Harris,Sarah.Harris519@gmail.com,(02).7908.6416,F,1960-06-16,2023-12-14 03:44:11,Perth,WA,Australia,Gold,True,2024-09-21 03:44:11.000000
+CUST00520,Daniel​,Taylor,missingatsign.com,03 7837 6938,M,2026-08-30,2025-03-27 18:22:27, Sydney ,VIC,Australia,Bronze,True,2025-06-26 18:22:27.000000
+CUST00521,Emily,Lee,EMILY.LEE521@GMAIL.COM,0314659116,Unknown,1992-04-21,2025-08-14 04:44:44,Wellington,WGN,New Zealand,Silver,False,2026-08-08 04:44:44.000000
+CUST00522,Emily,Clark,Emily.Clark522@gmail.com,(03)55904259,M,1979-03-18,2024-12-10 05:32:11,Sydney,NSW,Australia,Silver,True,2025-08-18 05:32:11.000000
+CUST00523,John,Taylor,John.Taylor523@gmail.com,+61 427 033 521,Unknown,2006-04-18,2025-04-08 18:09:33,Wellington,WGN,New Zealand,Silver,True,2025-05-07 18:09:33.000000
+CUST00524,Sarah,Wilson,SARAH.WILSON524@GMAIL.COM,0340514770,Unknown,1958-01-13,2023-08-15 12:41:46,Perth,WA,Australia,Silver,True,2023-12-11 12:41:46.000000
+CUST00525,James,Brown,James.Brown525@gmail.com,0433-884-879,Unknown,1972-12-20,2024-04-11 11:48:43,Brisbane,QLD,Australia,Silver,True,2024-06-04 11:48:43.000000
+CUST00526,Daniel,Lee,Daniel.Lee526@gmail.com,+61.406.980.420,F,2000-01-22,2023-12-28 09:11:07,Brisbane,QLD,Australia,Gold,True,2024-11-28 09:11:07.000000
+CUST00527,Olivia,Taylor,Olivia.Taylor527@gmail.com,+61 440 701 645,Female,1969-09-18,2024-03-29 13:51:46,Auckland,AUK,New Zealand,Gold,True,2025-02-16 13:51:46.000000
+CUST00528,Emily,Clark,Emily.Clark528@gmail.com,(08)-3681-5798,Male,1957-09-23,2023-06-21 10:39:47,Wellington,WGN,New Zealand,Silver,True,2023-10-29 10:39:47.000000
+CUST00529,Daniel,Smith,Daniel.Smith529@gmail.com,08.8003.8457,M,1956-05-17,2024-03-07 09:30:56,Adelaide,SA,Australia,Silver,True,2024-08-08 09:30:56.000000
+CUST00530,Emily,Taylor,EMILY.TAYLOR530@GMAIL.COM,5554 3840,Unknown,1977-02-27,2024-01-21 16:57:06,Adelaide,SA,Australia,Bronze,False,2024-11-08 16:57:06.000000
+CUST00531,Olivia,Taylor,Olivia.Taylor531@gmail.com,+61 2 8432 5621,Male,1992-12-21,2024-06-26 02:21:16,Adelaide,SA,Australia,Silver,False,2024-10-23 02:21:16.000000
+CUST00532,Daniel,Clark,Daniel.Clark532@gmail.com,0493 639 264,Female,2000-01-21,2025-01-05 13:05:09,Melbourne,VIC,Australia,Gold,True,2025-04-03 13:05:09.000000
+CUST00533,Sarah,Clark,Sarah.Clark533@gmail.com,+61.3.3298.3248,M,1991-08-01,2024-10-15 07:59:47,Sydney,NSW,Australia,Silver,True,2024-11-24 07:59:47.000000
+CUST00534,Daniel,Martin,Daniel.Martin534@gmail.com,03 5188 1252,Unknown,1959-08-04,2025-03-20 21:19:50,Melbourne,VIC,Australia,Bronze,True,2026-02-17 21:19:50.000000
+CUST00535,Daniel​,Smith,Daniel.Smith535@gmail.com,(08).6474.2312,Unknown,1999-11-12,2023-07-07 14:35:25, Sydney ,NSW,N/A,Gold,True,2023-12-21 14:35:25.000000
+CUST00536,John,Martin,John.Martin536@gmail.com,+61 494 999 393,F,1962-12-16,2023-07-02 12:06:43,Melbourne,VIC,Australia,Bronze,True,2024-01-19 12:06:43.000000
+CUST00537,Olivia,Clark,Olivia.Clark537@gmail.com,5172 8975,F,1966-02-06,2026-04-24 14:40:36,Wellington,WGN,New Zealand,Bronze,True,2026-12-02 14:40:36.000000
+CUST00538,Emily,Walker,Emily.Walker538@gmail.com,+61822330604,F,1962-11-27,2025-01-13 16:56:17,Perth,WA,Australia,Bronze,False,2025-10-08 16:56:17.000000
+CUST00539,Daniel,Taylor,Daniel.Taylor539@gmail.com,+61.433.127.975,Male,1978-06-30,2024-05-02 12:47:38,Melbourne,VIC,Australia,Bronze,True,2024-11-05 12:47:38.000000
+CUST00540,Sophia,Smith,Sophia.Smith540@gmail.com,+61-8-0965-6999,Unknown,1981-07-10,2024-06-09 04:08:24,Brisbane,QLD,au,Bronze,True,2025-01-21 04:08:24.000000
+CUST00541,Emily,Brown,Emily.Brown541@gmail.com,+61-408-177-038,M,1986-11-15,2025-08-15 17:23:06,Brisbane,QLD,Australia,Bronze,True,2025-10-11 17:23:06.000000
+CUST00542,Michael,Wilson,MICHAEL.WILSON542@GMAIL.COM,8680-3476,F,1986-12-27,2025-01-26 08:49:33,Melbourne,VIC,Australia,Gold,True,2025-07-14 08:49:33.000000
+CUST00543,Emily,Harris,Emily.Harris543@gmail.com,+61.3.6490.8277,M,1971-02-10,2024-08-08 23:02:24,Adelaide,SA,Australia,Silver,True,2024-10-19 23:02:24.000000
+CUST00544,James,Smith,James.Smith544@gmail.com,29826657,Male,1956-07-16,2025-07-08 13:14:49,Sydney,NSW,Australia,Bronze,True,2026-05-20 13:14:49.000000
+CUST00545,John,Lee,John.Lee545@gmail.com,+61.3.7145.2111,M,1952-01-31,2024-02-24 16:26:54,Adelaide,SA,Australia,Bronze,True,2024-08-26 16:26:54.000000
+CUST00546,Daniel,Brown,Daniel.Brown546@gmail.com,+61-451-868-926,Unknown,1998-06-12,2025-04-19 22:09:32,Melbourne,VIC,Australia,Bronze,True,2026-02-18 22:09:32.000000
+CUST00547,James,Walker,James.Walker547@gmail.com,2592-2220,Male,1987-11-02,2025-01-03 01:25:46,Sydney,NSW,Australia,Silver,True,2025-06-08 01:25:46.000000
+CUST00548,Michael,Smith,Michael.Smith548@gmail.com,(08)-4212-3094,Male,1978-12-09,2024-09-12 08:45:47, Sydney ,AUK,New Zealand,Bronze,True,2025-05-26 08:45:47.000000
+CUST00549,Daniel,Smith,Daniel.Smith549@gmail.com,+61880973397,F,1951-03-21,2025-05-04 06:48:33,Adelaide,SA,Australia,Bronze,True,2025-11-21 06:48:33.000000
+CUST00550,James,Clark,James.Clark550@gmail.com,+61.2.9903.8498,Male,1981-04-06,2025-02-17 22:55:22,Perth,WA,Australia,Gold,True,2025-09-23 22:55:22.000000
+CUST00551,James,Nguyen,James.Nguyen551@gmail.com,2205-0209,F,2006-03-13,2024-04-09 08:39:45,Brisbane,QLD,Australia,Silver,True,2024-07-21 08:39:45.000000
+CUST00552,James,Nguyen,James.Nguyen552@gmail.com,(07)-1016-2249,Male,2007-05-31,2025-12-14 23:29:02,Brisbane,QLD,Australia,Bronze,True,2026-03-04 23:29:02.000000
+CUST00553,Sarah,Nguyen,Sarah.Nguyen553@gmail.com,+61 498 279 501,Female,1995-05-13,2026-05-01 00:52:04,Brisbane,QLD,Australia,Silver,True,2026-11-28 00:52:04.000000
+CUST00554,David,Nguyen,David.Nguyen554@gmail.com,(07).6168.1472,Unknown,,2024-08-29 17:52:43,Melbourne,VIC,Australia,Silver,True,2025-07-08 17:52:43.000000
+CUST00555,Sophia,Brown,Sophia.Brown555@gmail.com,(07) 8683 3901,Female,1958-09-09,2026-05-05 20:39:40,Perth,WA,Australia,Bronze,True,2027-04-22 20:39:40.000000
+CUST00556,Sophia,Walker,Sophia.Walker556@gmail.com,0417 946 954,F,1989-04-08,2026-01-23 21:23:36,Auckland,AUK,New Zealand,Bronze,True,2026-09-22 21:23:36.000000
+CUST00557,John,Martin,John.Martin557@gmail.com,+61 452 997 877,F,1986-02-20,2025-11-01 06:14:42,Sydney,NSW,Australia,Bronze,False,2026-02-22 06:14:42.000000
+CUST00558,Olivia,Clark,Olivia.Clark558@gmail.com,+61 434 301 071,Female,2005-05-15,2024-02-26 06:47:57,Auckland,AUK,New Zealand,Bronze,True,2024-10-01 06:47:57.000000
+CUST00559,Daniel,Taylor,Daniel.Taylor559@gmail.com,+61 466 055 830,F,2000-07-27,2024-04-08 21:13:31,Sydney,NSW,Australia,Gold,True,2024-04-29 21:13:31.000000
+CUST00560,John,Harris,John.Harris560@gmail.com,(07)-1448-8501,Male,1993-12-24,2024-03-30 08:10:18,Sydney,NSW,Australia,Silver,True,2024-09-01 08:10:18.000000
+CUST00561,David,Clark,David.Clark561@gmail.com,(08).9902.3557,Unknown,1997-01-21,2024-10-21 13:03:30,Brisbane,QLD,Australia,Bronze,True,2024-12-06 13:03:30.000000
+CUST00562,Sophia,Harris,SOPHIA.HARRIS562@GMAIL.COM,+61-427-278-576,Unknown,,2023-07-17 01:04:45,Wellington,WGN,New Zealand,Gold,True,2024-03-05 01:04:45.000000
+CUST00563,Olivia,Lee,Olivia.Lee563@gmail.com,0449 588 039,Female,2000-12-02,2023-08-17 20:02:01,Brisbane,QLD,Australia,Gold,True,2023-10-14 20:02:01.000000
+CUST00564,James,Martin,James.Martin564@gmail.com,(02)24056829,Male,1997-01-13,2024-10-19 02:45:47,Brisbane,QLD,Australia,Gold,True,2025-01-14 02:45:47.000000
+CUST00565,Michael,Nguyen,Michael.Nguyen565@gmail.com,02-4504-6173,Male,1991-08-09,2025-01-16 23:27:18,Brisbane,QLD,Australia,Gold,True,2025-06-22 23:27:18.000000
+CUST00566,Olivia,Wilson,Olivia.Wilson566@gmail.com,(03)-8421-5031,Unknown,1975-09-03,2025-04-23 19:39:38,Melbourne,VIC,Australia,Silver,False,2025-04-24 19:39:38.000000
+CUST00567,Olivia,Walker,Olivia.Walker567@gmail.com,7823 5784,Unknown,1980-08-02,2025-07-16 20:13:16,Sydney,NSW,Australia,Gold,True,2025-11-04 20:13:16.000000
+CUST00568,Daniel,Walker,DANIEL.WALKER568@GMAIL.COM,02 8230 7681,Unknown,2003-02-28,2024-10-12 07:24:54,Sydney,NSW,Australia,Bronze,False,2025-08-25 07:24:54.000000
+CUST00569,Michael,Smith,Michael.Smith569@gmail.com,9157-0184,Unknown,,2024-09-16 21:35:43,Sydney,NSW,Australia,Silver,True,2025-07-08 21:35:43.000000
+CUST00570,Sarah,Smith,SARAH.SMITH570@GMAIL.COM,(03)-5334-4857,Unknown,1951-12-01,2025-11-05 00:21:46,Brisbane,QLD,Australia,Gold,True,2026-10-09 00:21:46.000000
+CUST00571,Michael,Walker,Michael.Walker571@gmail.com,(03) 2410 9881,Male,1996-01-21,2023-11-21 13:42:46,Auckland,AUK,New Zealand,Silver,True,2024-04-22 13:42:46.000000
+CUST00572,Sarah,Martin,Sarah.Martin572@gmail.com,(07)42493214,Male,1964-06-11,2025-09-11 14:18:29,Melbourne,VIC,Australia,Silver,True,2026-09-01 14:18:29.000000
+CUST00573,James,Brown,James.Brown573@gmail.com,0470-207-016,Unknown,1992-02-13,2024-10-30 00:28:22,Sydney,NSW,Australia,Bronze,True,2025-09-17 00:28:22.000000
+CUST00574,Sophia,Wilson,Sophia.Wilson574@gmail.com,+61-8-2997-9545,Male,1954-01-18,2023-10-03 14:08:32,Auckland,AUK,New Zealand,Bronze,True,2024-08-17 14:08:32.000000
+CUST00575,Olivia,Harris,Olivia.Harris575@gmail.com,+61.481.792.171,F,2006-01-05,2024-03-25 14:49:56,Singapore,SG,Singapore,Gold,True,2025-01-31 14:49:56.000000
+CUST00576,Emily,Smith,EMILY.SMITH576@GMAIL.COM,+61.477.332.945,Unknown,1981-05-22,2024-09-15 23:36:44,Singapore,SG,Singapore,Silver,True,2024-12-30 23:36:44.000000
+CUST00577,Jessica,Taylor,Jessica.Taylor577@gmail.com,+61.455.770.171,Male,1977-01-25,2024-03-02 15:16:10,Pert,WA,Australia,Bronze,True,2024-07-24 15:16:10.000000
+CUST00578,James,Harris,James.Harris578@gmail.com,+61.3.4599.2816,Unknown,1974-04-21,2025-06-04 08:48:53,Sydney,NSW,Australia,Gold,True,2025-12-23 08:48:53.000000
+CUST00579,Michael,Brown,Michael.Brown579@gmail.com,(02).4876.9639,M,2006-01-08,2023-11-04 23:55:24,Auckland,AUK,New Zealand,Gold,True,2024-07-03 23:55:24.000000
+CUST00580,Michael,Walker,Michael.Walker580@gmail.com,08-6153-9669,Unknown,1966-12-20,2025-09-20 00:23:30,Auckland,AUK,New Zealand,Silver,True,2025-10-18 00:23:30.000000
+CUST00581,Jessica,Harris,Jessica.Harris581@gmail.com,0432-197-199,M,2003-12-19,2024-11-04 09:32:36,Perth,WA,Australia,Bronze,True,2025-05-04 09:32:36.000000
+CUST00582,John,Taylor,John.Taylor582@gmail.com,0417-246-191,M,1981-11-20,2024-10-09 06:20:46,Brisbane,QLD,Australia,Silver,True,2025-08-09 06:20:46.000000
+CUST00583,Jessica,Smith,Jessica.Smith583@gmail.com,+61 7 7013 2902,Male,1997-01-13,2025-12-04 06:58:37,Melbourne,VIC,Australia,Bronze,True,2026-07-23 06:58:37.000000
+CUST00584,Michael,Lee,Michael.Lee584@gmail.com,+61.7.6997.3354,Unknown,1995-05-12,2024-01-09 14:33:48,Sydney,NSW,Australia,Bronze,True,2024-08-23 14:33:48.000000
+CUST00585,James,Nguyen,James.Nguyen585@gmail.com,(08)-5190-9862,F,1989-03-12,2026-04-12 11:09:53,Singapore,SG,N/A,Bronze,True,2026-09-26 11:09:53.000000
+CUST00586,James,Nguyen,James.Nguyen586@gmail.com,(02)08514036,M,1970-05-28,2023-08-27 18:12:21,Sydney,NSW,Australia,Bronze,True,2024-05-20 18:12:21.000000
+CUST00587,John,Clark,John.Clark587@gmail.com,+61 7 6666 8327,Male,,2025-11-24 14:16:32,Auckland,AUK,New Zealand,Bronze,True,2026-08-17 14:16:32.000000
+CUST00588,David,Brown,David.Brown588@gmail.com,0465-624-220,M,1959-11-07,2024-03-10 04:58:36,Perth,WA,Australia,Silver,True,2024-10-21 04:58:36.000000
+CUST00589,David​,Lee,DAVID.LEE589@GMAIL.COM,2762 1267,Male,1955-04-09,2026-02-23 01:04:29, Sydney ,VIC,Australia,Bronze,True,2026-08-05 01:04:29.000000
+CUST00590,David,Clark,David.Clark590@gmail.com,+61 469 278 687,Female,2004-01-27,2026-05-07 01:24:33,Melbourne,VIC,Australia,Bronze,True,2027-02-07 01:24:33.000000
+CUST00591,Olivia,Smith,OLIVIA.SMITH591@GMAIL.COM,0369097384,Unknown,1976-07-26,2024-11-24 18:11:07,Sydney,NSW,Australia,Gold,True,2025-11-19 18:11:07.000000
+CUST00592,Olivia,Clark,Olivia.Clark592@gmail.com,0450.097.519,Unknown,1978-05-06,2025-09-17 05:55:32,Auckland,AUK,New Zealand,Bronze,True,2026-08-26 05:55:32.000000
+CUST00593,Olivia,Clark,OLIVIA.CLARK593@GMAIL.COM,2847.8189,Female,1983-02-26,2026-04-29 10:58:32,Singapore,SG,Singapore,Silver,True,2027-03-24 10:58:32.000000
+CUST00594,Emily,Nguyen,Emily.Nguyen594@gmail.com,+61289490580,Male,1956-05-28,2024-06-06 18:15:26,Adelaide,SA,Australia,Silver,True,2025-05-30 18:15:26.000000
+CUST00595,John,Lee,John.Lee595@gmail.com,0479 565 442,Male,1982-04-17,2025-04-27 03:00:53, Sydney ,AUK,New Zealand,Gold,True,2025-09-18 03:00:53.000000
+CUST00596,James,Lee,James.Lee596@gmail.com,+61 449 407 929,Unknown,1952-10-16,2026-05-06 12:45:25,Melbourne,VIC,Australia,Silver,True,2026-10-07 12:45:25.000000
+CUST00597,Daniel,Brown,Daniel.Brown597@gmail.com,(02)-4712-8144,F,1953-11-25,2026-03-07 08:45:01,Brisbane,QLD,Australia,Gold,True,2026-08-28 08:45:01.000000
+CUST00598,Daniel,Clark,Daniel.Clark598@gmail.com,(07) 4019 2927,Unknown,1959-05-29,2026-01-03 09:58:34, Sydney ,WA,Australia,Silver,True,2027-01-02 09:58:34.000000
+CUST00599,Sophia,Walker,Sophia.Walker599@gmail.com,(03) 7280 5129,M,1975-07-20,2024-02-19 06:44:02,Melbourne,VIC,Australia,Gold,True,2024-09-13 06:44:02.000000
+CUST00600,Sophia,Martin,Sophia.Martin600@gmail.com,+61863723950,M,2006-04-22,2024-01-17 06:30:40,Sydney,NSW,Australia,Bronze,True,2024-11-09 06:30:40.000000
+CUST00601,Olivia,Harris,Olivia.Harris601@gmail.com,02767478,Male,1994-02-03,2024-07-06 12:45:00,Singapore,SG,Singapore,Gold,True,2024-12-15 12:45:00.000000
+CUST00602,David,Martin,David.Martin602@gmail.com,+61.467.428.604,Unknown,1966-04-15,2025-01-01 19:22:17,Auckland,AUK,New Zealand,Silver,True,2025-11-10 19:22:17.000000
+CUST00603,David,Smith,David.Smith603@gmail.com,+61 7 8018 5694,M,2004-08-23,2025-04-19 00:37:02,Sydne,NSW,Australia,Silver,True,2025-10-19 00:37:02.000000
+CUST00604,Emily,Martin,Emily.Martin604@gmail.com,(02) 4967 3938,Female,1973-03-07,2024-07-15 17:51:35,Wellington,WGN,New Zealand,Silver,True,2025-02-07 17:51:35.000000
+CUST00605,Michael,Walker,MICHAEL.WALKER605@GMAIL.COM,07-8001-0618,F,1973-05-07,2026-04-09 14:32:09,Wellington,WGN,New Zealand,Silver,True,2026-11-08 14:32:09.000000
+CUST00606,Michael,Nguyen,MICHAEL.NGUYEN606@GMAIL.COM,+61.7.3443.0091,Female,1957-06-16,2026-04-21 16:38:50,Sydney,NSW,Australia,Bronze,False,2027-03-23 16:38:50.000000
+CUST00607,Daniel,Walker,Daniel.Walker607@gmail.com,+61.439.111.926,Unknown,1954-04-04,2025-11-30 18:27:48,Wellington,WGN,New Zealand,Silver,True,2026-07-05 18:27:48.000000
+CUST00608,Emily,Nguyen,Emily.Nguyen608@gmail.com,0421.244.717,Unknown,1995-01-20,2026-02-22 07:03:07,Sydney,NSW,Australia,Silver,True,2026-06-23 07:03:07.000000
+CUST00609,James,Clark,James.Clark609@gmail.com,+61.454.214.066,Unknown,1969-03-12,2025-03-16 02:27:59,Sydney,NSW,Australia,Silver,True,2025-05-12 02:27:59.000000
+CUST00610,Sarah,Nguyen,Sarah.Nguyen610@gmail.com,(07) 2717 3962,M,1973-01-09,2023-08-24 02:31:13,Adelaide,SA,Australia,Bronze,True,2024-07-01 02:31:13.000000
+CUST00611,Sarah,Harris,Sarah.Harris611@gmail.com,28639174,M,1994-04-24,2025-06-25 04:35:50,Adelaide,SA,Australia,Silver,True,2026-03-25 04:35:50.000000
+CUST00612,Olivia​,Clark,test@,1947.0720,Male,2026-08-30,2023-07-15 23:04:48, Sydney ,WGN,New Zealand,Bronze,False,2023-12-12 23:04:48.000000
+CUST00613,Sophia,Wilson,Sophia.Wilson613@gmail.com,+61 7 2569 0877,Unknown,1952-12-17,2026-03-20 05:40:23,Adelaide,SA,Australia,Bronze,True,2026-06-14 05:40:23.000000
+CUST00614,David,Clark,DAVID.CLARK614@GMAIL.COM,8306.7198,Male,1980-01-23,2025-02-08 06:19:49,Singapore,SG,Singapore,Bronze,True,2025-06-30 06:19:49.000000
+CUST00615,David,Wilson,DAVID.WILSON615@GMAIL.COM,+61.446.015.851,Female,1974-10-23,2024-10-21 18:54:18,Melbourne,VIC,Australia,Silver,True,2025-01-06 18:54:18.000000
+CUST00616,David,Brown,David.Brown616@gmail.com,(03)-2806-3461,Unknown,2007-08-18,2025-05-05 19:58:07,Sydney,NSW,Australia,Bronze,True,2025-07-18 19:58:07.000000
+CUST00617,Daniel,Martin,Daniel.Martin617@gmail.com,(08)17320309,Male,1993-04-20,2026-04-26 21:17:04,Singapore,SG,Singapore,Bronze,True,2027-02-15 21:17:04.000000
+CUST00618,Sarah,Smith,Sarah.Smith618@gmail.com,+61 2 8478 7005,F,1966-08-13,2025-06-20 19:16:59,Wellington,WGN,New Zealand,Silver,True,2026-03-19 19:16:59.000000
+CUST00619,Daniel,Walker,Daniel.Walker619@gmail.com,6138-7829,Female,1954-03-15,2024-10-28 10:26:01,Wellingto,WGN,New Zealand,Gold,True,2025-06-14 10:26:01.000000
+CUST00620,James,Smith,JAMES.SMITH620@GMAIL.COM,2707-9032,Male,1966-03-29,2023-09-11 16:58:27,Auckland,AUK,New Zealand,Silver,True,2024-08-09 16:58:27.000000
+CUST00621,Sarah,Wilson,Sarah.Wilson621@gmail.com,+61-404-179-291,Unknown,1951-05-14,2024-02-14 09:16:48,Wellington,WGN,New Zealand,Bronze,True,2024-06-16 09:16:48.000000
+CUST00622,Michael,Taylor,Michael.Taylor622@gmail.com,79931365,Unknown,,2023-11-03 23:41:10,Sydney,NSW,Australia,Bronze,True,2023-12-23 23:41:10.000000
+CUST00623,Jessica,Brown,Jessica.Brown623@gmail.com,+61 7 1982 5309,M,,2026-04-10 15:52:34,Adelaide,SA,Australia,Gold,True,2026-05-27 15:52:34.000000
+CUST00624,Emily,Clark,Emily.Clark624@gmail.com,1426.2582,Unknown,1962-03-11,2024-10-24 23:51:26,Melbourne,VIC,Australia,Bronze,True,2025-05-04 23:51:26.000000
+CUST00625,Michael,Wilson,Michael.Wilson625@gmail.com,0402.196.207,Female,1980-03-27,2024-06-04 07:06:03,Melbourne,VIC,Australia,Gold,True,2024-10-23 07:06:03.000000
+CUST00626,Jessica,Wilson,Jessica.Wilson626@gmail.com,2194 6723,Male,1955-11-18,2023-06-01 16:06:04,Melbourne,VIC,Australia,Bronze,True,2023-12-16 16:06:04.000000
+CUST00627,David,Nguyen,David.Nguyen627@gmail.com,(08) 6329 0927,F,1960-02-15,2026-02-09 17:48:10,Singapore,SG,Singapore,Gold,True,2026-08-29 17:48:10.000000
+CUST00628,Michael,Harris,Michael.Harris628@gmail.com,+61-445-608-331,Male,1992-01-14,2023-10-06 13:02:22,Perth,WA,Australia,Bronze,False,2024-05-19 13:02:22.000000
+CUST00629,Sarah,Clark,Sarah.Clark629@gmail.com,+61 458 837 340,M,1986-06-20,2023-10-18 10:43:27,Singapor,SG,Singapore,Bronze,True,2024-09-16 10:43:27.000000
+CUST00630,David,Nguyen,David.Nguyen630@gmail.com,08 7220 0543,Female,1963-07-27,2023-11-13 20:21:13,Wellington,WGN,New Zealand,Silver,True,2024-07-21 20:21:13.000000
+CUST00631,Sarah,Harris,Sarah.Harris631@gmail.com,(08).0108.2207,M,1979-12-19,2024-06-16 07:33:49,Wellington,WGN,New Zealand,Gold,True,2025-02-17 07:33:49.000000
+CUST00632,Jessica,Taylor,Jessica.Taylor632@gmail.com,3799.5635,M,1985-06-05,2023-11-19 02:35:30,Wellington,WGN,New Zealand,Silver,True,2024-10-15 02:35:30.000000
+CUST00633,Jessica,Lee,Jessica.Lee633@gmail.com,(03).1363.6317,Female,1966-01-16,2023-11-09 21:25:21,Adelaide,SA,Australia,Gold,True,2023-11-29 21:25:21.000000
+CUST00634,Daniel,Lee,Daniel.Lee634@gmail.com,6239-7265,F,1990-03-15,2025-06-13 07:24:01,Auckland,AUK,New Zealand,Bronze,False,2026-01-23 07:24:01.000000
+CUST00635,John,Clark,John.Clark635@gmail.com,07.4352.0904,Female,1959-09-02,2025-05-02 21:09:46,Wellington,WGN,New Zealand,Gold,True,2025-10-06 21:09:46.000000
+CUST00636,Olivia,Smith,OLIVIA.SMITH636@GMAIL.COM,+61.8.6253.4929,M,1959-09-04,2023-11-11 09:49:31,Sydney,NSW,AUSTRALIA,Bronze,True,2024-06-05 09:49:31.000000
+CUST00637,James,Walker,James.Walker637@gmail.com,0431-687-397,M,1961-12-13,2025-11-05 21:18:04,Brisbane,QLD,Australia,Gold,True,2025-12-11 21:18:04.000000
+CUST00638,John,Walker,John.Walker638@gmail.com,(02) 6335 6939,F,2007-05-06,2025-05-10 16:25:25,Sydney,NSW,Australia,Gold,False,2025-05-17 16:25:25.000000
+CUST00639,David,Lee,David.Lee639@gmail.com,6007 8068,M,1960-07-10,2025-10-30 00:29:13,Brisbane,QLD,N/A,Silver,True,2025-12-23 00:29:13.000000
+CUST00640,Sophia,Brown,SOPHIA.BROWN640@GMAIL.COM,77318063,Female,1977-03-21,2025-06-05 07:49:39,Perth,WA,Australia,Silver,True,2026-05-18 07:49:39.000000
+CUST00641,Sophia,Harris,SOPHIA.HARRIS641@GMAIL.COM,(03)-1074-2799,M,1959-06-02,2024-11-29 13:42:14,Perth,WA,Australia,Bronze,True,2025-05-19 13:42:14.000000
+CUST00642,Daniel,Nguyen,Daniel.Nguyen642@gmail.com,+61.3.6257.0165,F,1952-01-18,2025-04-28 09:03:56,Brisbane,QLD,Australia,Bronze,True,2025-05-18 09:03:56.000000
+CUST00643,Sophia,Martin,Sophia.Martin643@gmail.com,(08)-4989-3195,F,1986-07-08,2023-07-12 15:02:40,Sydney,NSW,Australia,Bronze,True,2023-07-15 15:02:40.000000
+CUST00644,Sophia,Wilson,Sophia.Wilson644@gmail.com,0450 165 790,Male,2000-06-15,2023-08-15 22:53:56,Singapore,SG,Singapore,Gold,True,2024-07-07 22:53:56.000000
+CUST00645,Emily,Nguyen,Emily.Nguyen645@gmail.com,02-8325-3817,M,1975-04-07,2024-12-12 00:59:02,Sydney,NSW,Australia,Gold,True,2025-10-21 00:59:02.000000
+CUST00646,David,Taylor,David.Taylor646@gmail.com,03.5548.6401,Unknown,2000-07-25,2025-11-08 23:47:23,Perth,WA,Australia,Silver,True,2025-12-26 23:47:23.000000
+CUST00647,James,Harris,James.Harris647@gmail.com,+61.8.8817.8847,Female,1975-10-04,2024-11-09 02:21:05,Perth,WA,Australia,Silver,True,2025-01-24 02:21:05.000000
+CUST00648,John,Smith,John.Smith648@gmail.com,+61.413.711.624,Female,1992-08-22,2024-12-14 16:50:37,Adelaide,SA,Australia,Bronze,True,2025-10-25 16:50:37.000000
+CUST00649,John,Harris,John.Harris649@gmail.com,07-1272-3804,Female,1955-08-16,2023-11-08 16:47:29,Sydney,NSW,Australia,Gold,True,2024-03-07 16:47:29.000000
+CUST00650,Daniel,Brown,Daniel.Brown650@gmail.com,0427-567-043,M,1978-09-25,2026-04-16 21:12:48,Auckland,AUK,New Zealand,Bronze,True,2026-08-10 21:12:48.000000
+CUST00651,Emily,Martin,Emily.Martin651@gmail.com,0769557988,F,1954-09-02,2023-06-26 00:57:22,Melbourne,VIC,Australia,Bronze,True,2024-02-04 00:57:22.000000
+CUST00652,Olivia,Nguyen,Olivia.Nguyen652@gmail.com,(03)-4243-7540,Male,1980-09-07,2025-05-03 07:06:49,Brisbane,QLD,Australia,Bronze,True,2025-11-02 07:06:49.000000
+CUST00653,John,Clark,JOHN.CLARK653@GMAIL.COM,(08)-2928-4222,F,1960-06-24,2024-11-21 08:40:22,Brisbane,QLD,Australia,Silver,True,2025-06-23 08:40:22.000000
+CUST00654,David,Clark,David.Clark654@gmail.com,05927452,M,1961-05-12,2024-05-26 09:07:30,Brisbane,QLD,Australia,Silver,True,2024-09-20 09:07:30.000000
+CUST00655,Olivia,Brown,Olivia.Brown655@gmail.com,5525-7828,F,1964-05-07,2025-10-12 14:24:57,Singapore,SG,Singapore,Silver,True,2026-02-15 14:24:57.000000
+CUST00656,Emily,Clark,Emily.Clark656@gmail.com,6727 5208,Unknown,,2023-11-27 12:50:52,Sydney,NSW,Australia,Bronze,True,2024-07-24 12:50:52.000000
+CUST00657,Daniel,Walker,Daniel.Walker657@gmail.com,+61-447-492-975,M,1984-11-30,2024-10-18 10:24:33,Melbourne,VIC,Australia,Gold,True,2025-07-30 10:24:33.000000
+CUST00658,Emily,Nguyen,Emily.Nguyen658@gmail.com,+61228140693,Male,1997-04-13,2023-11-13 06:48:05,Perth,WA,Australia,Bronze,True,2024-07-15 06:48:05.000000
+CUST00659,Sophia,Clark,SOPHIA.CLARK659@GMAIL.COM,5093.9834,Female,1980-09-25,2024-11-27 23:58:08,Singapore,SG,Singapore,Bronze,True,2025-11-22 23:58:08.000000
+CUST00660,Jessica,Walker,Jessica.Walker660@gmail.com,8718.6375,Male,1963-09-15,2023-06-26 20:02:46,Sydney,NSW,Australia,Gold,False,2024-06-13 20:02:46.000000
+CUST00661,Daniel,Wilson,Daniel.Wilson661@gmail.com,0405 626 565,M,1991-06-07,2025-12-17 18:18:28,Perth,WA,Australia,Gold,True,2026-06-06 18:18:28.000000
+CUST00662,Jessica,Smith,JESSICA.SMITH662@GMAIL.COM,(07)47813767,F,,2024-08-06 23:54:23,Auckland,AUK,New Zealand,Gold,True,2025-02-09 23:54:23.000000
+CUST00663,Sarah,Harris,Sarah.Harris663@gmail.com,+61-8-2991-2347,M,1970-01-11,2024-02-01 05:55:05,Perth,WA,Australia,Gold,True,2024-11-03 05:55:05.000000
+CUST00664,Sophia,Brown,Sophia.Brown664@gmail.com,9610.6462,Female,1986-02-18,2024-10-24 20:36:51,Perth,WA,Australia,Silver,False,2025-07-08 20:36:51.000000
+CUST00665,Jessica,Taylor,Jessica.Taylor665@gmail.com,0423.264.870,Male,1988-03-17,2025-05-09 16:27:09,Melbourne,VIC,Australia,Silver,True,2026-02-05 16:27:09.000000
+CUST00666,Sarah,Brown,Sarah.Brown666@gmail.com,0447.873.002,Male,2006-05-18,2024-09-02 22:28:58,Singapore,SG,Singapore,Bronze,True,2024-12-02 22:28:58.000000
+CUST00667,David,Lee,David.Lee667@gmail.com,+61-471-462-730,M,1968-04-05,2024-08-31 02:29:53, Sydney ,SG,Singapore,Silver,True,2025-07-18 02:29:53.000000
+CUST00668,James,Nguyen,James.Nguyen668@gmail.com,+61295979647,F,1958-07-05,2024-07-26 10:46:18,Wellington,WGN,New Zealand,Bronze,False,2024-12-22 10:46:18.000000
+CUST00669,Emily,Harris,Emily.Harris669@gmail.com,(02)42902572,Female,1997-08-18,2023-11-24 13:46:28,Wellington,WGN,New Zealand,Gold,True,2024-05-09 13:46:28.000000
+CUST00670,James,Harris,James.Harris670@gmail.com,4565-0448,F,1974-09-15,2024-01-31 11:58:01,Adelaide,SA,Australia,Silver,True,2024-07-05 11:58:01.000000
+CUST00671,Jessica,Wilson,Jessica.Wilson671@gmail.com,0432 192 855,Unknown,1993-11-13,2023-09-19 03:40:40,Sydney,NSW,Australia,Bronze,True,2023-12-13 03:40:40.000000
+CUST00672,David,Nguyen,David.Nguyen672@gmail.com,(07)-5189-5202,Unknown,2006-08-26,2026-04-20 20:47:52,Brisbane,QLD,Australia,Bronze,True,2026-09-29 20:47:52.000000
+CUST00673,Jessica,Nguyen,Jessica.Nguyen673@gmail.com,(08)65213283,Male,1985-08-25,2024-08-01 23:23:10,Sydney,NSW,Australia,Silver,True,2024-10-15 23:23:10.000000
+CUST00674,Michael,Harris,Michael.Harris674@gmail.com,0498-881-671,Female,2006-12-22,2024-03-10 12:03:30,Sydney,NSW,Australia,Silver,True,2024-05-23 12:03:30.000000
+CUST00675,James,Harris,James.Harris675@gmail.com,7545 2798,F,1958-04-27,2023-12-12 16:03:39,Adelaide,SA,Australia,Gold,True,2024-09-30 16:03:39.000000
+CUST00676,Olivia,Taylor,Olivia.Taylor676@gmail.com,07-0132-2342,M,2002-05-08,2024-11-04 03:44:18,Singapore,SG,Singapore,Silver,False,2025-08-13 03:44:18.000000
+CUST00677,Sophia,Brown,Sophia.Brown677@gmail.com,6110.7603,Unknown,1964-08-31,2023-12-11 02:15:35,Melbourne,VIC,Australia,Gold,True,2024-03-19 02:15:35.000000
+CUST00678,David,Brown,DAVID.BROWN678@GMAIL.COM,+61.489.071.401,Female,1957-09-21,2023-07-12 17:58:21,Singapore,SG,Singapore,Bronze,True,2024-03-30 17:58:21.000000
+CUST00679,Sophia,Clark,Sophia.Clark679@gmail.com,1193 9325,Female,1970-11-30,2026-03-24 20:47:51,Sydney,NSW,Australia,Silver,True,2026-06-07 20:47:51.000000
+CUST00680,John,Wilson,John.Wilson680@gmail.com,07 9552 8938,F,1952-05-18,2023-10-10 19:52:11,Adelaide,SA,Australia,Gold,True,2023-11-23 19:52:11.000000
+CUST00681,Daniel,Walker,Daniel.Walker681@gmail.com,90833428,Unknown,1989-03-11,2023-09-05 23:09:40,Wellington,WGN,New Zealand,Bronze,True,2024-07-01 23:09:40.000000
+CUST00682,David,Walker,David.Walker682@gmail.com,08.5927.1256,M,1950-09-06,2023-10-23 02:38:30,Auckland,AUK,New Zealand,Bronze,True,2024-05-02 02:38:30.000000
+CUST00683,David,Martin,David.Martin683@gmail.com,0436 151 718,F,1979-03-31,2024-04-19 16:05:07,Singapore,SG,Singapore,Bronze,True,2024-06-28 16:05:07.000000
+CUST00684,David,Harris,David.Harris684@gmail.com,(07)80157164,Female,1959-08-21,2025-07-01 00:43:57,Adelaide,SA,Australia,Bronze,False,2026-04-13 00:43:57.000000
+CUST00685,John,Nguyen,John.Nguyen685@gmail.com,(08)-3864-6317,Female,1981-06-25,2025-12-10 11:30:53,Singapore,SG,Singapore,Bronze,True,2026-05-06 11:30:53.000000
+CUST00686,Emily,Smith,EMILY.SMITH686@GMAIL.COM,02-7167-8112,Male,1996-08-07,2024-12-13 14:34:47,Adelaide,SA,Australia,Gold,True,2025-10-15 14:34:47.000000
+CUST00687,Daniel,Wilson,Daniel.Wilson687@gmail.com,0412.153.539,Unknown,1977-04-03,2025-02-03 03:43:39,Singapore,SG,Singapore,Gold,True,2025-08-13 03:43:39.000000
+CUST00688,David,Nguyen,David.Nguyen688@gmail.com,36749946,Male,2007-10-28,2025-02-08 20:21:33,Brisbane,QLD,Australia,Bronze,False,2025-04-18 20:21:33.000000
+CUST00689,Jessica,Martin,Jessica.Martin689@gmail.com,+61.496.784.271,M,1974-08-14,2025-05-30 23:27:40,Auckland,AUK,New Zealand,Gold,True,2026-04-22 23:27:40.000000
+CUST00690,Michael,Lee,Michael.Lee690@gmail.com,+61832010170,Male,1958-09-14,2024-06-15 05:46:01,Brisbane,QLD,Australia,Silver,True,2025-05-31 05:46:01.000000
+CUST00691,Jessica,Lee,Jessica.Lee691@gmail.com,+61 452 499 118,Male,,2025-01-06 04:57:47,Auckland,AUK,New Zealand,Silver,True,2025-09-28 04:57:47.000000
+CUST00692,Daniel,Taylor,Daniel.Taylor692@gmail.com,+61.3.4778.4858,F,2002-08-15,2025-06-25 09:27:07,Brisbane,QLD,Australia,Gold,True,2025-10-16 09:27:07.000000
+CUST00693,James,Harris,James.Harris693@gmail.com,6167-5677,F,1987-08-02,2023-06-19 06:10:17,Melbourne,VIC,Australia,Bronze,True,2023-08-17 06:10:17.000000
+CUST00694,David,Taylor,DAVID.TAYLOR694@GMAIL.COM,07-2762-4671,F,1952-11-01,2023-07-12 20:28:25,Singapore,SG,Singapore,Gold,True,2024-01-03 20:28:25.000000
+CUST00695,Sarah,Brown,SARAH.BROWN695@GMAIL.COM,+61878280647,F,1989-02-04,2026-04-05 10:06:43,Brisbane,QLD,Australia,Bronze,True,2026-07-21 10:06:43.000000
+CUST00696,Sarah,Lee,SARAH.LEE696@GMAIL.COM,+61 454 500 902,M,,2024-12-29 16:41:27,Singapore,SG,Singapore,Gold,True,2025-02-22 16:41:27.000000
+CUST00697,John,Walker,JOHN.WALKER697@GMAIL.COM,(02)56165565,M,2007-05-05,2024-12-12 00:07:48,Adelaide,SA,Australia,Bronze,True,2024-12-17 00:07:48.000000
+CUST00698,Emily,Clark,Emily.Clark698@gmail.com,0334911415,Male,,2026-03-15 00:11:09,Brisbane,QLD,Australia,Gold,True,2026-05-28 00:11:09.000000
+CUST00699,Michael,Harris,Michael.Harris699@gmail.com,0450-769-864,M,1961-12-09,2023-06-22 10:17:16,Perth,WA,Australia,Gold,True,2024-04-13 10:17:16.000000
+CUST00700,Emily,Wilson,Emily.Wilson700@gmail.com,+61256965917,Unknown,1951-10-11,2026-05-07 22:35:03,Sydney,NSW,Australia,Gold,True,2026-08-24 22:35:03.000000
+CUST00701,Sophia,Nguyen,Sophia.Nguyen701@gmail.com,+61.435.785.294,Female,1957-03-12,2026-04-30 00:38:49,Melbourne,VIC,Australia,Bronze,True,2026-11-10 00:38:49.000000
+CUST00702,Daniel,Lee,Daniel.Lee702@gmail.com,08.1834.4049,Female,1975-02-10,2025-03-30 02:17:57,Auckland,AUK,New Zealand,Silver,True,2025-06-07 02:17:57.000000
+CUST00703,James,Smith,JAMES.SMITH703@GMAIL.COM,+61 419 195 419,Male,1977-09-29,2024-05-07 17:00:40,Singapore,SG,Singapore,Gold,True,2025-03-10 17:00:40.000000
+CUST00704,Olivia,Brown,Olivia.Brown704@gmail.com,+61835148468,Female,2004-11-27,2025-08-24 18:51:35,Adelaide,SA,Australia,Gold,True,2025-09-28 18:51:35.000000
+CUST00705,John,Walker,John.Walker705@gmail.com,+61-8-4987-8208,M,1971-09-17,2024-03-28 14:46:56,Wellington,WGN,New Zealand,Bronze,True,2024-05-10 14:46:56.000000
+CUST00706,Sophia,Lee,Sophia.Lee706@gmail.com,+61374896908,F,1963-01-30,2025-11-03 21:38:54,Brisbane,QLD,Australia,Gold,True,2026-04-25 21:38:54.000000
+CUST00707,Daniel,Lee,Daniel.Lee707@gmail.com,+61.3.3246.6513,Unknown,1964-01-16,2024-12-08 16:30:56,Wellington,WGN,New Zealand,Gold,True,2025-12-08 16:30:56.000000
+CUST00708,Daniel,Taylor,Daniel.Taylor708@gmail.com,(07) 2493 6312,Female,2007-12-15,2025-02-21 12:11:20,Wellington,WGN,New Zealand,Bronze,True,2025-05-07 12:11:20.000000
+CUST00709,Olivia,Walker,Olivia.Walker709@gmail.com,0777866032,Female,1963-06-13,2023-07-04 20:15:29,Brisban,QLD,Australia,Gold,False,2023-08-07 20:15:29.000000
+CUST00710,Michael,Martin,Michael.Martin710@gmail.com,4482 0700,M,1968-12-11,2023-12-20 17:52:27,Auckland,AUK,New Zealand,Gold,True,2024-02-07 17:52:27.000000
+CUST00711,Olivia,Walker,Olivia.Walker711@gmail.com,+61 441 651 623,Unknown,1956-02-06,2024-09-21 10:35:23,Singapore,SG,Singapore,Gold,False,2025-03-15 10:35:23.000000
+CUST00712,John,Martin,John.Martin712@gmail.com,0418 984 713,Female,1958-01-02,2025-10-25 18:48:07,Melbourne,VIC,Australia,Silver,False,2026-05-05 18:48:07.000000
+CUST00713,Michael,Harris,Michael.Harris713@gmail.com,(07).9636.3212,F,1991-03-16,2023-11-28 18:10:56,Adelaide,SA,Australia,Silver,True,2024-07-05 18:10:56.000000
+CUST00714,Olivia,Lee,Olivia.Lee714@gmail.com,+61.8.4907.8515,Female,1964-12-15,2024-07-22 07:14:17,Singapore,SG,Singapore,Silver,True,2025-05-10 07:14:17.000000
+CUST00715,Michael,Harris,MICHAEL.HARRIS715@GMAIL.COM,+61342575409,Male,1987-07-11,2025-03-11 03:05:03,Adelaide,SA,Australia,Silver,True,2026-01-20 03:05:03.000000
+CUST00716,John,Clark,JOHN.CLARK716@GMAIL.COM,3486-4518,Male,1952-10-03,2026-03-16 12:51:02,Auckland,AUK,New Zealand,Silver,False,2026-03-29 12:51:02.000000
+CUST00717,Jessica,Taylor,Jessica.Taylor717@gmail.com,+61 2 6441 3432,Male,1966-06-22,2025-04-09 01:20:36,Sydney,NSW,Australia,Gold,False,2026-03-06 01:20:36.000000
+CUST00718,Sarah,Wilson,SARAH.WILSON718@GMAIL.COM,(08).0417.7656,Female,1980-04-01,2026-01-27 13:54:23,Brisban,QLD,Australia,Gold,True,2026-09-19 13:54:23.000000
+CUST00719,Daniel,Wilson,DANIEL.WILSON719@GMAIL.COM,07-8156-9857,Unknown,2006-03-16,2023-10-25 18:23:22,Singapore,SG,Singapore,Silver,True,2024-05-05 18:23:22.000000
+CUST00720,Sarah,Walker,SARAH.WALKER720@GMAIL.COM,2720-6345,Male,1997-09-11,2023-07-04 07:05:12,Perth,WA,Australia,Bronze,True,2024-06-09 07:05:12.000000
+CUST00721,Jessica,Martin,Jessica.Martin721@gmail.com,23829657,Male,1989-07-27,2023-09-27 13:12:17,Melbourne,VIC,Australia,Bronze,True,2024-02-21 13:12:17.000000
+CUST00722,Sophia,Martin,Sophia.Martin722@gmail.com,(03) 9543 1652,Male,1982-12-09,2023-12-16 04:58:40,Melbourne,VIC,Australia,Silver,False,2024-10-14 04:58:40.000000
+CUST00723,James,Walker,James.Walker723@gmail.com,0430.089.317,Unknown,1977-03-01,2024-12-28 22:52:54,Auckland,AUK,New Zealand,Silver,True,2025-05-31 22:52:54.000000
+CUST00724,James,Taylor,James.Taylor724@gmail.com,02-6969-4215,Unknown,1963-11-17,2024-07-02 11:21:19,Wellington,WGN,New Zealand,Bronze,True,2025-06-10 11:21:19.000000
+CUST00725,James,Nguyen,James.Nguyen725@gmail.com,08677133,Male,1961-12-18,2025-10-19 23:43:11,Perth,WA,Australia,Gold,True,2026-06-15 23:43:11.000000
+CUST00726,Sophia,Martin,Sophia.Martin726@gmail.com,(08)-6263-9343,F,1963-05-10,2024-07-09 08:07:59,Sydney,NSW,Australia,Bronze,True,2024-09-22 08:07:59.000000
+CUST00727,David,Martin,David.Martin727@gmail.com,+61-3-0443-9735,Male,1978-11-08,2024-02-27 00:02:52,Melbourne,VIC,Australia,Gold,True,2024-07-12 00:02:52.000000
+CUST00728,Sophia,Brown,Sophia.Brown728@gmail.com,+61-471-072-563,Female,,2026-04-19 18:41:51,Melbourne,VIC,Australia,Silver,True,2026-09-24 18:41:51.000000
+CUST00729,Daniel,Martin,Daniel.Martin729@gmail.com,+61-7-1180-0537,Male,1998-12-06,2025-01-07 13:07:06,Sydney,NSW,Australia,Silver,True,2025-01-21 13:07:06.000000
+CUST00730,Michael,Smith,Michael.Smith730@gmail.com,+61.490.048.964,Male,1974-07-01,2025-12-19 18:39:00,Singapore,SG,Singapore,Gold,True,2026-01-30 18:39:00.000000
+CUST00731,Sarah,Martin,Sarah.Martin731@gmail.com,(03)80924287,F,1977-03-31,2026-03-30 13:50:01,Melbourne,VIC,Australia,Bronze,True,2026-06-09 13:50:01.000000
+CUST00732,James,Lee,James.Lee732@gmail.com,02 5862 4150,M,1973-06-20,2025-05-18 22:50:25,Adelaide,SA,Australia,Silver,True,2026-03-21 22:50:25.000000
+CUST00733,Sophia,Martin,Sophia.Martin733@gmail.com,(07) 6449 4856,F,1959-02-02,2025-07-06 07:17:32,Perth,WA,Australia,Bronze,True,2025-08-29 07:17:32.000000
+CUST00734,Olivia,Martin,Olivia.Martin734@gmail.com,+61387032032,Male,1961-08-12,2024-09-23 23:39:51,Sydney,NSW,Australia,Gold,True,2024-11-19 23:39:51.000000
+CUST00735,Emily,Wilson,Emily.Wilson735@gmail.com,(03) 7617 0758,M,1952-10-29,2025-05-22 07:28:13,Brisbane,QLD,Australia,Gold,True,2025-10-26 07:28:13.000000
+CUST00736,Sophia,Smith,Sophia.Smith736@gmail.com,+61221513422,Male,1983-05-28,2025-05-02 21:53:25,Sydney,NSW,Australia,Gold,True,2025-09-01 21:53:25.000000
+CUST00737,Jessica,Lee,Jessica.Lee737@gmail.com,(03) 9089 2613,Male,2001-06-02,2025-07-21 02:29:24,Perth,WA,Australia,Silver,False,2026-02-07 02:29:24.000000
+CUST00738,Emily,Wilson,Emily.Wilson738@gmail.com,+61.415.041.659,Female,2002-09-01,2025-07-04 14:17:14,Brisbane,QLD,Australia,Bronze,True,2026-05-29 14:17:14.000000
+CUST00739,Sarah,Walker,Sarah.Walker739@gmail.com,02 1777 4905,M,1957-08-09,2024-10-06 09:45:18,Wellington,WGN,New Zealand,Bronze,True,2025-05-10 09:45:18.000000
+CUST00740,James,Lee,James.Lee740@gmail.com,+61 475 923 045,F,,2026-03-07 03:15:54,Auckland,AUK,New Zealand,Gold,True,2026-04-02 03:15:54.000000
+CUST00741,Michael,Smith,Michael.Smith741@gmail.com,8961.6423,F,2004-09-13,2023-08-17 01:52:02, Sydney ,SA,Australia,Gold,True,2023-11-05 01:52:02.000000
+CUST00742,Michael,Clark,Michael.Clark742@gmail.com,0326.6421,Male,2002-11-05,2025-01-31 12:05:06,Auckland,AUK,New Zealand,Bronze,True,2025-04-09 12:05:06.000000
+CUST00743,Jessica,Wilson,Jessica.Wilson743@gmail.com,+61-7-9251-5837,Unknown,1970-09-14,2025-06-23 07:24:11,Wellington,WGN,New Zealand,Bronze,False,2026-01-02 07:24:11.000000
+CUST00744,John,Harris,John.Harris744@gmail.com,+61799616592,Male,1980-09-12,2025-01-14 16:23:52,Perth,WA,Australia,Gold,True,2025-04-25 16:23:52.000000
+CUST00745,John,Martin,John.Martin745@gmail.com,+61-2-0857-3278,Unknown,1979-12-05,2026-01-26 13:03:34,Adelaide,SA,Australia,Bronze,False,2026-04-23 13:03:34.000000
+CUST00746,James,Martin,James.Martin746@gmail.com,0414 761 742,F,1993-03-24,2026-02-21 05:40:59,Singapore,SG,Singapore,Bronze,True,2026-06-15 05:40:59.000000
+CUST00747,David,Wilson,David.Wilson747@gmail.com,(03)-8649-0810,F,1959-01-31,2026-04-19 20:26:39,Wellington,WGN,New Zealand,Silver,True,2027-02-20 20:26:39.000000
+CUST00748,Emily,Martin,Emily.Martin748@gmail.com,0466 179 454,Unknown,1985-04-28,2023-11-06 00:11:23,Brisban,QLD,Australia,Silver,True,2024-03-05 00:11:23.000000
+CUST00749,Jessica,Clark,Jessica.Clark749@gmail.com,0401 722 601,Female,1990-03-27,2023-09-26 19:57:42,Singapore,SG,Singapore,Gold,True,2024-03-09 19:57:42.000000
+CUST00750,Daniel,Martin,Daniel.Martin750@gmail.com,(07)-9779-4523,Male,1978-09-17,2026-05-21 00:30:27,Adelaide,SA,Australia,Bronze,True,2026-06-16 00:30:27.000000
+CUST00751,Jessica,Clark,Jessica.Clark751@gmail.com,+61 441 680 061,Male,1962-12-25,2023-09-21 07:38:39,Sydne,NSW,Australia,Silver,True,2024-04-03 07:38:39.000000
+CUST00752,Michael,Harris,MICHAEL.HARRIS752@GMAIL.COM,+61-477-697-499,Female,1951-04-17,2024-02-13 14:07:46,Brisbane,QLD,Australia,Bronze,False,2024-08-04 14:07:46.000000
+CUST00753,James​,Martin,bademail,+61.464.122.031,Male,2026-08-30,2026-04-29 17:07:41, Sydney ,VIC,Australia,Gold,True,2027-01-09 17:07:41.000000
+CUST00754,Daniel,Wilson,Daniel.Wilson754@gmail.com,02.3723.6831,Unknown,2005-11-30,2023-06-16 11:36:59, Sydney ,SA,Australia,Silver,True,2023-10-29 11:36:59.000000
+CUST00755,Michael,Taylor,Michael.Taylor755@gmail.com,08 6012 2777,Female,1970-11-12,2025-05-11 17:07:43,Singapore,SG,Singapore,Bronze,True,2026-04-12 17:07:43.000000
+CUST00756,John,Brown,John.Brown756@gmail.com,0433.496.050,M,1951-09-21,2025-04-20 02:33:11,Singapore,SG,Singapore,Silver,False,2025-11-29 02:33:11.000000
+CUST00757,Jessica,Harris,Jessica.Harris757@gmail.com,+61-8-7998-4076,M,1957-05-16,2026-01-26 02:45:19,Singapore,SG,Singapore,Silver,False,2026-04-11 02:45:19.000000
+CUST00758,David,Nguyen,David.Nguyen758@gmail.com,0497.308.069,Unknown,1983-06-20,2025-07-28 06:39:36,Adelaide,SA,Australia,Bronze,True,2025-11-13 06:39:36.000000
+CUST00759,Sophia,Nguyen,Sophia.Nguyen759@gmail.com,4671.7957,Male,1971-11-18,2025-09-28 06:14:19,Melbourne,VIC,Australia,Bronze,True,2025-11-15 06:14:19.000000
+CUST00760,Sarah,Martin,Sarah.Martin760@gmail.com,2437 5738,Female,1997-11-07,2025-03-30 11:12:18,Melbourne,VIC,Australia,Gold,True,2025-05-10 11:12:18.000000
+CUST00761,Olivia,Wilson,Olivia.Wilson761@gmail.com,+61.459.724.665,Female,,2025-11-20 16:52:34,Sydney,NSW,au,Silver,True,2026-10-04 16:52:34.000000
+CUST00762,Sophia,Nguyen,Sophia.Nguyen762@gmail.com,03-4172-2329,M,2004-07-21,2025-05-25 12:55:05,Sydney,NSW,Australia,Gold,True,2025-06-22 12:55:05.000000
+CUST00763,Daniel,Lee,Daniel.Lee763@gmail.com,+61-8-4338-0054,M,1983-11-18,2023-10-26 13:20:06,Brisbane,QLD,Australia,Bronze,True,2024-05-17 13:20:06.000000
+CUST00764,Michael,Martin,Michael.Martin764@gmail.com,03-8015-6193,M,1974-09-07,2026-04-08 09:04:17,Adelaide,SA,Australia,Silver,True,2026-06-25 09:04:17.000000
+CUST00765,Daniel,Wilson,Daniel.Wilson765@gmail.com,0845508428,Unknown,1958-08-07,2025-10-11 19:33:31,Brisbane,QLD,Australia,Bronze,True,2026-04-17 19:33:31.000000
+CUST00766,Daniel,Walker,Daniel.Walker766@gmail.com,07711991,Unknown,1991-07-05,2026-03-27 19:36:53,Wellington,WGN,New Zealand,Bronze,True,2026-10-01 19:36:53.000000
+CUST00767,Daniel,Lee,DANIEL.LEE767@GMAIL.COM,8121-3524,F,2006-06-07,2025-10-12 13:52:48,Auckland,AUK,New Zealand,Silver,True,2026-09-08 13:52:48.000000
+CUST00768,James,Lee,James.Lee768@gmail.com,0471 255 213,F,1998-07-30,2025-04-07 16:21:08,Wellington,WGN,New Zealand,Bronze,True,2025-09-07 16:21:08.000000
+CUST00769,David,Brown,David.Brown769@gmail.com,3754 8214,Unknown,1980-04-08,2025-02-26 15:38:56,Adelaide,SA,Australia,Bronze,True,2025-03-21 15:38:56.000000
+CUST00770,Daniel,Lee,Daniel.Lee770@gmail.com,(03)28632666,M,1975-09-24,2025-02-25 12:00:50,Adelaide,SA,Australia,Bronze,True,2025-11-09 12:00:50.000000
+CUST00771,Olivia,Nguyen,Olivia.Nguyen771@gmail.com,+61.450.720.811,Male,1981-08-09,2025-08-01 15:02:08,Wellington,WGN,New Zealand,Silver,True,2026-07-27 15:02:08.000000
+CUST00772,Olivia,Walker,Olivia.Walker772@gmail.com,+61 3 6060 2908,F,1973-05-29,2024-09-22 20:08:12,Adelaide,SA,Australia,Bronze,False,2024-12-26 20:08:12.000000
+CUST00773,Sophia,Wilson,Sophia.Wilson773@gmail.com,+61 7 5504 8926,M,,2025-03-04 04:12:22,Melbourne,VIC,Australia,Bronze,True,2025-09-22 04:12:22.000000
+CUST00774,Olivia,Walker,Olivia.Walker774@gmail.com,08.5634.1085,Male,1980-10-01,2026-02-16 00:56:01,Singapore,SG,Singapore,Gold,True,2026-12-28 00:56:01.000000
+CUST00775,Daniel,Wilson,DANIEL.WILSON775@GMAIL.COM,0484 318 848,F,1976-12-04,2023-12-04 13:12:09,Brisban,QLD,Australia,Bronze,True,2023-12-12 13:12:09.000000
+CUST00776,Michael,Brown,Michael.Brown776@gmail.com,02-0894-3468,Female,1973-07-28,2026-02-03 07:26:42,Perth,WA,Australia,Silver,False,2026-04-19 07:26:42.000000
+CUST00777,Michael,Nguyen,Michael.Nguyen777@gmail.com,(07)85101749,Unknown,1957-11-26,2023-08-23 22:18:38,Singapore,SG,Singapore,Bronze,True,2024-04-09 22:18:38.000000
+CUST00778,Sophia,Martin,SOPHIA.MARTIN778@GMAIL.COM,+61.7.3998.9354,Female,2000-07-12,2023-05-30 21:44:28,Sydney,NSW,Australia,Silver,True,2024-01-06 21:44:28.000000
+CUST00779,Sophia,Harris,Sophia.Harris779@gmail.com,0426.831.589,Unknown,1969-10-01,2026-03-23 20:02:23,Sydney,NSW,Australia,Gold,True,2027-01-19 20:02:23.000000
+CUST00780,Olivia,Brown,Olivia.Brown780@gmail.com,+61.2.2661.1062,Male,1963-06-28,2024-12-04 00:24:05,Sydney,NSW,Australia,Gold,True,2025-01-05 00:24:05.000000
+CUST00781,Olivia,Lee,Olivia.Lee781@gmail.com,+61.2.5869.8864,Male,1982-10-18,2024-04-20 11:06:52,Auckland,AUK,New Zealand,Gold,True,2024-07-11 11:06:52.000000
+CUST00782,Jessica,Walker,Jessica.Walker782@gmail.com,+61-467-762-282,Female,1990-02-23,2025-07-05 17:00:05,Perth,WA,Australia,Bronze,True,2026-05-09 17:00:05.000000
+CUST00783,Daniel,Martin,Daniel.Martin783@gmail.com,02 3770 2851,Unknown,1983-05-17,2025-05-02 20:08:30,Auckland,AUK,New Zealand,Bronze,True,2025-07-23 20:08:30.000000
+CUST00784,Sarah,Walker,SARAH.WALKER784@GMAIL.COM,15940821,Female,1991-04-29,2025-02-15 13:49:27,Perth,WA,Australia,Silver,True,2025-09-15 13:49:27.000000
+CUST00785,James,Smith,James.Smith785@gmail.com,(07)47022960,F,1975-08-31,2024-09-07 11:47:03,Auckland,AUK,New Zealand,Gold,False,2024-11-27 11:47:03.000000
+CUST00786,Sarah,Taylor,Sarah.Taylor786@gmail.com,03.7018.5106,Male,1971-02-25,2024-08-05 04:21:28,Perth,WA,Australia,Silver,True,2024-12-15 04:21:28.000000
+CUST00787,James,Wilson,James.Wilson787@gmail.com,(08)-5679-2287,Female,1983-02-17,2025-10-29 00:33:47,Melbourne,VIC,Australia,Bronze,True,2026-06-10 00:33:47.000000
+CUST00788,Sophia,Clark,Sophia.Clark788@gmail.com,+61.472.519.966,F,,2025-04-20 17:57:18,Melbourne,VIC,Australia,Gold,True,2025-06-12 17:57:18.000000
+CUST00789,Emily,Taylor,Emily.Taylor789@gmail.com,(02).7412.0948,M,1966-03-25,2025-01-26 00:50:42,Adelaide,SA,Australia,Bronze,True,2025-10-08 00:50:42.000000
+CUST00790,Jessica,Nguyen,JESSICA.NGUYEN790@GMAIL.COM,+61-481-398-909,F,1994-04-16,2023-12-01 02:17:04,Perth,WA,Australia,Silver,True,2023-12-04 02:17:04.000000
+CUST00791,James,Nguyen,JAMES.NGUYEN791@GMAIL.COM,+61218204339,F,1985-11-22,2024-03-12 00:33:41,Auckland,AUK,New Zealand,Bronze,True,2025-01-28 00:33:41.000000
+CUST00792,James,Martin,James.Martin792@gmail.com,0495-690-705,Female,1980-08-13,2023-10-01 07:16:32,Brisbane,QLD,Australia,Gold,True,2024-04-27 07:16:32.000000
+CUST00793,Jessica,Smith,Jessica.Smith793@gmail.com,+61-2-8564-1118,M,1980-02-16,2024-02-27 05:11:52,Sydney,NSW,Australia,Silver,True,2024-04-02 05:11:52.000000
+CUST00794,Michael,Martin,MICHAEL.MARTIN794@GMAIL.COM,03 4124 6209,M,1961-10-30,2024-08-08 02:03:18,Sydney,NSW,Australia,Gold,True,2025-05-29 02:03:18.000000
+CUST00795,James,Wilson,James.Wilson795@gmail.com,0461 5265,M,1972-07-10,2024-02-28 16:36:37,Adelaide,SA,Australia,Silver,True,2024-08-22 16:36:37.000000
+CUST00796,Sophia,Nguyen,Sophia.Nguyen796@gmail.com,03399378,Unknown,1967-12-09,2024-12-26 03:31:00,Singapore,SG,Singapore,Gold,True,2025-11-10 03:31:00.000000
+CUST00797,Jessica,Martin,Jessica.Martin797@gmail.com,+61 2 4057 8617,F,2001-08-02,2025-07-14 09:33:32,Adelaide,SA,Australia,Gold,True,2026-01-29 09:33:32.000000
+CUST00798,David,Brown,DAVID.BROWN798@GMAIL.COM,+61-430-489-138,M,1952-05-09,2025-02-13 19:50:28,Adelaide,SA,Australia,Bronze,True,2025-05-05 19:50:28.000000
+CUST00799,James,Clark,James.Clark799@gmail.com,(08)-7183-2582,M,1994-09-22,2023-12-03 21:00:38,Adelaide,SA,Australia,Silver,True,2024-01-28 21:00:38.000000
+CUST00800,James,Taylor,JAMES.TAYLOR800@GMAIL.COM,0468-700-794,Female,2003-08-09,2024-06-06 15:39:15,Melbourne,VIC,Australia,Silver,True,2024-06-08 15:39:15.000000
+CUST00801,Sophia,Clark,Sophia.Clark801@gmail.com,0749 4653,F,1994-10-29,2024-02-06 19:48:46,Perth,WA,Australia,Gold,True,2024-11-25 19:48:46.000000
+CUST00802,Emily,Lee,Emily.Lee802@gmail.com,(02)-2891-4161,F,1990-03-17,2025-07-23 13:47:39,Perth,WA,Australia,Gold,True,2025-09-11 13:47:39.000000
+CUST00803,Daniel,Lee,DANIEL.LEE803@GMAIL.COM,0446-398-554,M,2006-11-26,2023-12-25 17:54:39,Wellington,WGN,New Zealand,Silver,True,2024-08-09 17:54:39.000000
+CUST00804,Daniel,Clark,Daniel.Clark804@gmail.com,(03) 5537 9502,Female,2001-08-10,2025-04-25 01:55:30,Wellington,WGN,New Zealand,Silver,True,2026-03-16 01:55:30.000000
+CUST00805,Olivia,Martin,Olivia.Martin805@gmail.com,+61 470 026 876,F,1994-05-18,2023-05-25 23:42:30,Brisbane,QLD,Australia,Gold,True,2024-01-14 23:42:30.000000
+CUST00806,James,Lee,James.Lee806@gmail.com,+61-418-071-569,Male,1987-01-03,2023-09-25 20:49:03,Singapore,SG,Singapore,Bronze,True,2024-07-07 20:49:03.000000
+CUST00807,Daniel,Lee,DANIEL.LEE807@GMAIL.COM,02-1753-7030,Male,1974-09-30,2025-01-12 14:29:43,Adelaide,SA,Australia,Silver,True,2025-07-21 14:29:43.000000
+CUST00808,Olivia,Smith,Olivia.Smith808@gmail.com,+61.453.194.337,Male,2001-12-30,2024-08-01 12:49:29,Brisbane,QLD,Australia,Bronze,True,2025-01-04 12:49:29.000000
+CUST00809,Olivia,Smith,OLIVIA.SMITH809@GMAIL.COM,(08) 9303 6149,Unknown,,2023-07-18 23:13:39,Auckland,AUK,New Zealand,Silver,True,2024-03-20 23:13:39.000000
+CUST00810,Jessica,Martin,Jessica.Martin810@gmail.com,03-9992-1921,Female,1984-06-07,2025-06-28 05:26:55,Brisbane,QLD,Australia,Gold,True,2026-02-18 05:26:55.000000
+CUST00811,Jessica,Lee,Jessica.Lee811@gmail.com,0438.430.894,Unknown,1959-01-22,2024-06-29 02:52:25,Wellington,WGN,New Zealand,Bronze,True,2024-12-19 02:52:25.000000
+CUST00812,Olivia,Wilson,Olivia.Wilson812@gmail.com,+61.2.6056.6418,Male,1996-09-15,2025-10-08 22:00:31,Brisbane,QLD,AUSTRALIA,Gold,True,2026-10-05 22:00:31.000000
+CUST00813,James,Lee,James.Lee813@gmail.com,(02)30468750,Unknown,1982-02-20,2025-06-30 15:44:10,Sydney,NSW,Australia,Bronze,True,2026-02-28 15:44:10.000000
+CUST00814,James,Nguyen,James.Nguyen814@gmail.com,(02).9036.1332,Unknown,1977-01-19,2024-03-20 02:53:20,Adelaide,SA,Australia,Silver,False,2025-03-16 02:53:20.000000
+CUST00815,James,Clark,James.Clark815@gmail.com,1076.0954,Female,1972-10-15,2024-09-16 15:03:14,Sydney,NSW,Australia,Bronze,True,2025-03-09 15:03:14.000000
+CUST00816,James,Taylor,James.Taylor816@gmail.com,+61350583199,Male,1967-03-17,2023-11-06 07:57:45,Melbourne,VIC,Australia,Bronze,True,2024-01-31 07:57:45.000000
+CUST00817,Sarah,Nguyen,Sarah.Nguyen817@gmail.com,+61-479-110-065,F,1980-03-24,2023-10-18 10:14:08,Wellington,WGN,New Zealand,Bronze,True,2024-04-01 10:14:08.000000
+CUST00818,David,Martin,DAVID.MARTIN818@GMAIL.COM,2070.4961,M,2008-01-27,2026-05-03 21:50:34,Brisbane,QLD,Australia,Bronze,True,2026-11-11 21:50:34.000000
+CUST00819,Sophia,Clark,Sophia.Clark819@gmail.com,8046-6196,Female,1957-04-25,2026-04-09 08:48:20,Wellington,WGN,New Zealand,Gold,True,2026-09-18 08:48:20.000000
+CUST00820,Olivia,Smith,Olivia.Smith820@gmail.com,+61.490.767.699,Unknown,,2025-12-09 05:10:46,Perth,WA,Australia,Gold,True,2026-09-18 05:10:46.000000
+CUST00821,James,Nguyen,James.Nguyen821@gmail.com,+61-407-859-311,F,1957-04-12,2024-10-31 09:11:29,Wellington,WGN,New Zealand,Bronze,True,2025-07-14 09:11:29.000000
+CUST00822,Michael,Brown,Michael.Brown822@gmail.com,9392.8456,M,1951-03-23,2025-12-02 09:06:28,Wellington,WGN,New Zealand,Silver,True,2025-12-23 09:06:28.000000
+CUST00823,Sophia,Wilson,Sophia.Wilson823@gmail.com,+61.3.3200.2496,Male,1983-02-23,2026-01-11 06:22:13,Brisban,QLD,Australia,Gold,True,2026-09-14 06:22:13.000000
+CUST00824,Daniel,Taylor,Daniel.Taylor824@gmail.com,(07)98227495,F,1985-04-21,2026-02-28 04:41:39, Sydney ,WA,Australia,Gold,True,2026-03-23 04:41:39.000000
+CUST00825,Sarah,Wilson,SARAH.WILSON825@GMAIL.COM,8920 3880,Female,1970-03-12,2024-12-15 18:21:01,Melbourne,VIC,Australia,Bronze,True,2025-05-07 18:21:01.000000
+CUST00826,Jessica,Taylor,Jessica.Taylor826@gmail.com,03.3153.7795,Male,1979-02-09,2024-11-06 21:45:54,Singapore,SG,Singapore,Bronze,True,2025-04-19 21:45:54.000000
+CUST00827,Sophia,Taylor,SOPHIA.TAYLOR827@GMAIL.COM,0459.465.217,M,,2025-11-06 08:05:14,Brisbane,QLD,au,Bronze,True,2026-07-07 08:05:14.000000
+CUST00828,Daniel,Harris,Daniel.Harris828@gmail.com,+61303379337,M,2004-02-03,2023-07-27 08:24:32,Singapore,SG,Singapore,Gold,False,2024-06-23 08:24:32.000000
+CUST00829,Olivia,Lee,Olivia.Lee829@gmail.com,+61 3 6205 0150,M,2000-05-17,2024-10-18 19:09:02,Wellington,WGN,New Zealand,Bronze,True,2025-01-16 19:09:02.000000
+CUST00830,Emily,Walker,EMILY.WALKER830@GMAIL.COM,07 7395 0033,Male,1988-02-18,2023-11-17 17:56:23,Sydney,NSW,Australia,Bronze,False,2024-11-14 17:56:23.000000
+CUST00831,Sophia,Wilson,Sophia.Wilson831@gmail.com,0725832302,M,1969-09-20,2024-02-17 08:01:40,Perth,WA,Australia,Silver,True,2024-08-20 08:01:40.000000
+CUST00832,Sophia,Brown,SOPHIA.BROWN832@GMAIL.COM,02615347,Female,2007-09-29,2024-07-02 11:33:29,Wellington,WGN,New Zealand,Bronze,True,2025-03-15 11:33:29.000000
+CUST00833,Sophia,Clark,Sophia.Clark833@gmail.com,(03)89611223,Male,1966-09-23,2024-12-17 00:34:26,Melbourne,VIC,Australia,Gold,True,2025-02-20 00:34:26.000000
+CUST00834,James,Wilson,James.Wilson834@gmail.com,+61 7 5963 0993,Unknown,1963-06-07,2025-08-27 02:27:01,Sydney,NSW,Australia,Silver,True,2026-05-26 02:27:01.000000
+CUST00835,Olivia,Smith,Olivia.Smith835@gmail.com,07 3042 8973,Male,1986-10-29,2024-08-21 19:17:57,Sydney,NSW,Australia,Bronze,True,2025-03-17 19:17:57.000000
+CUST00836,Olivia,Walker,Olivia.Walker836@gmail.com,+61228685787,Female,1999-11-18,2023-09-26 06:28:14,Sydney,NSW,Australia,Gold,True,2024-02-15 06:28:14.000000
+CUST00837,John,Martin,John.Martin837@gmail.com,(08)77496903,Female,1962-07-27,2024-10-03 17:48:27,Melbourne,VIC,Australia,Bronze,True,2025-01-26 17:48:27.000000
+CUST00838,Emily,Nguyen,Emily.Nguyen838@gmail.com,+61.3.6346.6925,Female,1965-04-29,2024-04-02 03:46:43,Melbourne,VIC,Australia,Bronze,True,2024-12-03 03:46:43.000000
+CUST00839,Jessica,Wilson,Jessica.Wilson839@gmail.com,2147.8539,Male,1967-09-16,2025-09-24 01:26:13,Singapore,SG,Singapore,Gold,True,2025-10-21 01:26:13.000000
+CUST00840,Sarah,Clark,Sarah.Clark840@gmail.com,0495 677 665,M,1953-03-09,2025-05-14 13:15:53,Melbourne,VIC,Australia,Bronze,True,2025-06-26 13:15:53.000000
+CUST00841,Sarah,Nguyen,SARAH.NGUYEN841@GMAIL.COM,(07).6027.3415,M,2005-02-18,2025-07-03 17:07:17,Singapore,SG,Singapore,Bronze,True,2026-02-09 17:07:17.000000
+CUST00842,James​,Smith,James.Smith842@gmail.com,0488 143 111,F,1955-12-30,2024-08-22 07:47:30, Sydney ,WGN,New Zealand,Gold,True,2025-03-20 07:47:30.000000
+CUST00843,Sophia,Smith,Sophia.Smith843@gmail.com,0435-354-443,M,1974-11-25,2023-07-21 06:36:18,Singapore,SG,Singapore,Silver,True,2024-06-02 06:36:18.000000
+CUST00844,John,Walker,John.Walker844@gmail.com,07 0445 6690,M,,2025-12-16 03:23:34,Perth,WA,Australia,Gold,True,2026-12-16 03:23:34.000000
+CUST00845,Emily,Clark,EMILY.CLARK845@GMAIL.COM,0426 333 738,Female,1982-07-04,2026-03-03 21:39:10,Adelaide,SA,Australia,Bronze,True,2027-01-14 21:39:10.000000
+CUST00846,John,Smith,JOHN.SMITH846@GMAIL.COM,+61.8.5153.6637,Male,1990-05-02,2025-09-27 06:21:41,Wellington,WGN,New Zealand,Gold,True,2026-03-29 06:21:41.000000
+CUST00847,Michael,Nguyen,Michael.Nguyen847@gmail.com,5292 4075,Unknown,1981-01-03,2025-10-06 07:46:41,Auckland,AUK,New Zealand,Gold,True,2026-06-28 07:46:41.000000
+CUST00848,John,Brown,John.Brown848@gmail.com,+61-8-6845-9090,F,1973-07-06,2024-05-07 02:16:19,Sydney,NSW,Australia,Bronze,True,2024-08-17 02:16:19.000000
+CUST00849,Olivia,Walker,Olivia.Walker849@gmail.com,(08).6361.8637,Unknown,1959-11-09,2024-01-16 13:23:46,Auckland,AUK,New Zealand,Silver,True,2024-07-05 13:23:46.000000
+CUST00850,Michael,Lee,Michael.Lee850@gmail.com,0474.121.820,F,1957-10-12,2024-10-14 15:27:58,Sydney,NSW,Australia,Gold,True,2025-09-06 15:27:58.000000
+CUST00851,Sophia,Brown,Sophia.Brown851@gmail.com,+61 470 231 643,F,2006-08-18,2026-04-27 04:04:07,Auckland,AUK,New Zealand,Bronze,True,2026-11-17 04:04:07.000000
+CUST00852,Sarah,Taylor,SARAH.TAYLOR852@GMAIL.COM,+61.481.705.802,Unknown,1966-03-31,2024-08-17 00:34:20,Melbourne,VIC,Australia,Silver,False,2025-07-06 00:34:20.000000
+CUST00853,John,Brown,John.Brown853@gmail.com,+61 3 1286 7163,Male,1972-08-15,2025-02-19 01:23:19,Brisbane,QLD,Australia,Gold,True,2025-05-19 01:23:19.000000
+CUST00854,Emily,Smith,Emily.Smith854@gmail.com,(08)-7299-4938,F,,2024-04-06 07:33:58,Adelaide,SA,Australia,Silver,True,2025-03-18 07:33:58.000000
+CUST00855,Sarah,Taylor,Sarah.Taylor855@gmail.com,+61.7.3027.1693,F,1999-03-01,2026-04-20 15:54:20,Adelaide,SA,Australia,Gold,True,2026-10-27 15:54:20.000000
+CUST00856,Sophia,Martin,Sophia.Martin856@gmail.com,0477.790.147,F,1986-03-04,2024-10-14 17:20:02,Melbourne,VIC,Australia,Bronze,True,2024-12-19 17:20:02.000000
+CUST00857,Jessica,Taylor,Jessica.Taylor857@gmail.com,(08)-9263-2967,F,1973-12-26,2026-05-14 17:03:52,Perth,WA,Australia,Gold,True,2027-03-10 17:03:52.000000
+CUST00858,Michael,Taylor,Michael.Taylor858@gmail.com,02-6032-4841,Female,1976-07-24,2026-03-11 15:39:23,Adelaide,SA,Australia,Bronze,True,2027-01-04 15:39:23.000000
+CUST00859,Olivia,Clark,OLIVIA.CLARK859@GMAIL.COM,+61881511856,Male,1997-11-20,2024-04-24 07:13:12,Wellington,WGN,New Zealand,Silver,True,2025-01-09 07:13:12.000000
+CUST00860,Michael,Taylor,Michael.Taylor860@gmail.com,(03) 8070 1765,Unknown,1981-01-27,2024-02-02 21:01:08,Singapore,SG,Singapore,Silver,True,2024-06-18 21:01:08.000000
+CUST00861,Sophia,Smith,Sophia.Smith861@gmail.com,08.0041.2577,Male,2001-02-23,2025-02-01 03:54:51,Perth,WA,Australia,Silver,True,2025-05-23 03:54:51.000000
+CUST00862,Sophia,Nguyen,Sophia.Nguyen862@gmail.com,8372.7422,Male,1981-10-13,2023-09-05 19:26:16,Auckland,AUK,New Zealand,Silver,True,2023-10-18 19:26:16.000000
+CUST00863,Emily,Clark,EMILY.CLARK863@GMAIL.COM,+61 412 418 621,Male,2007-06-12,2023-06-19 20:55:32,Auckland,AUK,New Zealand,Silver,True,2024-01-14 20:55:32.000000
+CUST00864,Daniel,Smith,Daniel.Smith864@gmail.com,+61.442.752.308,Male,1996-01-28,2023-06-09 05:20:01,Perth,WA,Australia,Gold,True,2023-07-21 05:20:01.000000
+CUST00865,Sarah,Wilson,Sarah.Wilson865@gmail.com,8164-7090,F,1965-02-04,2025-04-08 12:29:37,Melbourne,VIC,Australia,Silver,True,2026-01-12 12:29:37.000000
+CUST00866,Jessica,Wilson,Jessica.Wilson866@gmail.com,03.5331.0600,Unknown,1953-09-12,2024-12-29 01:41:48,Adelaide,SA,Australia,Silver,False,2025-03-09 01:41:48.000000
+CUST00867,David,Wilson,David.Wilson867@gmail.com,+61.413.122.068,M,1973-04-30,2024-03-16 07:18:38,Wellington,WGN,New Zealand,Silver,True,2025-02-14 07:18:38.000000
+CUST00868,Michael,Martin,Michael.Martin868@gmail.com,(03).9386.6133,Female,1957-09-18,2024-10-12 00:05:22,Perth,WA,Australia,Gold,True,2025-07-21 00:05:22.000000
+CUST00869,Jessica,Lee,Jessica.Lee869@gmail.com,(03).0650.6373,F,1957-08-04,2024-11-26 17:30:02,Perth,WA,Australia,Silver,True,2025-06-27 17:30:02.000000
+CUST00870,James,Smith,James.Smith870@gmail.com,(07) 0136 4971,Male,1954-11-17,2026-03-09 21:57:42,Brisbane,QLD,Australia,Silver,True,2026-11-19 21:57:42.000000
+CUST00871,Daniel,Martin,Daniel.Martin871@gmail.com,0424.195.625,F,,2025-09-01 17:40:04,Adelaide,SA,Australia,Bronze,True,2025-09-17 17:40:04.000000
+CUST00872,Jessica,Clark,Jessica.Clark872@gmail.com,(08).1509.9768,M,1962-04-26,2026-02-02 19:03:54,Wellington,WGN,New Zealand,Gold,True,2026-08-21 19:03:54.000000
+CUST00873,Olivia,Lee,Olivia.Lee873@gmail.com,0490 309 143,M,1993-12-23,2024-05-17 20:49:17,Singapore,SG,Singapore,Gold,True,2024-08-12 20:49:17.000000
+CUST00874,John,Clark,John.Clark874@gmail.com,0202574326,Male,2000-08-07,2025-03-18 10:55:48,Brisbane,QLD,Australia,Bronze,True,2025-10-01 10:55:48.000000
+CUST00875,James,Lee,James.Lee875@gmail.com,3975-2450,Female,1964-04-18,2026-02-13 04:19:00,Auckland,AUK,New Zealand,Bronze,True,2026-09-11 04:19:00.000000
+CUST00876,Michael,Harris,Michael.Harris876@gmail.com,+61-440-355-338,F,1985-10-31,2025-02-25 07:43:07,Melbourne,VIC,Australia,Bronze,True,2025-06-10 07:43:07.000000
+CUST00877,Olivia,Nguyen,Olivia.Nguyen877@gmail.com,0396852701,Female,1954-01-25,2026-03-20 20:35:34,Adelaide,SA,Australia,Silver,True,2027-03-05 20:35:34.000000
+CUST00878,Michael,Walker,MICHAEL.WALKER878@GMAIL.COM,02.2321.2983,Unknown,1983-11-04,2023-09-08 12:35:54,Wellington,WGN,New Zealand,Silver,True,2024-02-23 12:35:54.000000
+CUST00879,Sophia,Smith,Sophia.Smith879@gmail.com,6742.3362,Male,1966-06-20,2025-07-19 01:31:48,Adelaide,SA,Australia,Silver,True,2026-01-12 01:31:48.000000
+CUST00880,Michael,Martin,Michael.Martin880@gmail.com,(07)-9734-7156,Unknown,1991-08-13,2024-06-12 13:37:29,Wellington,WGN,New Zealand,Bronze,True,2024-09-13 13:37:29.000000
+CUST00881,John,Brown,John.Brown881@gmail.com,+61868962706,M,1976-02-03,2024-02-07 10:08:34,Brisbane,QLD,Australia,Gold,True,2024-07-05 10:08:34.000000
+CUST00882,Emily,Walker,Emily.Walker882@gmail.com,(03)-8246-7474,Unknown,1979-06-22,2023-09-29 02:31:02,Melbourne,VIC,Australia,Silver,True,2023-11-21 02:31:02.000000
+CUST00883,Michael,Wilson,Michael.Wilson883@gmail.com,+61 471 527 323,Female,1975-12-01,2025-10-12 01:32:53,Sydney,NSW,Australia,Silver,True,2026-10-02 01:32:53.000000
+CUST00884,Daniel,Brown,Daniel.Brown884@gmail.com,0457 666 567,Male,1950-09-02,2023-06-11 17:52:04,Sydney,NSW,Australia,Gold,True,2023-08-19 17:52:04.000000
+CUST00885,Olivia,Walker,OLIVIA.WALKER885@GMAIL.COM,0416.016.923,Male,1971-05-02,2026-02-11 15:24:00,Perth,WA,Australia,Bronze,True,2026-10-10 15:24:00.000000
+CUST00886,John,Clark,JOHN.CLARK886@GMAIL.COM,(07) 8750 6633,M,2002-04-22,2025-03-30 13:44:16,Adelaide,SA,Australia,Gold,True,2025-06-24 13:44:16.000000
+CUST00887,David,Nguyen,David.Nguyen887@gmail.com,(02)24972439,Unknown,,2023-07-15 09:54:25,Brisbane,QLD,Australia,Bronze,True,2024-06-24 09:54:25.000000
+CUST00888,John,Harris,John.Harris888@gmail.com,02-1166-9183,Unknown,1989-09-28,2026-03-17 03:03:50,Melbourne,VIC,Australia,Bronze,False,2026-04-12 03:03:50.000000
+CUST00889,Daniel,Brown,Daniel.Brown889@gmail.com,+61-7-4886-9461,Female,1979-03-03,2024-02-04 09:43:25,Auckland,AUK,New Zealand,Bronze,True,2024-02-12 09:43:25.000000
+CUST00890,Jessica,Brown,Jessica.Brown890@gmail.com,0452.436.402,F,1957-10-28,2026-02-04 01:53:25,Melbourne,VIC,Australia,Gold,True,2027-01-10 01:53:25.000000
+CUST00891,Daniel,Harris,DANIEL.HARRIS891@GMAIL.COM,1168 6462,F,2005-12-10,2025-06-24 16:08:37,Auckland,AUK,New Zealand,Gold,True,2026-05-09 16:08:37.000000
+CUST00892,Daniel,Lee,Daniel.Lee892@gmail.com,03-3728-1793,Male,1962-05-23,2024-12-24 19:23:16,Melbourne,VIC,Australia,Bronze,True,2025-07-17 19:23:16.000000
+CUST00893,Olivia,Brown,OLIVIA.BROWN893@GMAIL.COM,2346-7912,F,1963-01-08,2024-03-29 22:59:22,Adelaide,SA,Australia,Silver,True,2024-05-02 22:59:22.000000
+CUST00894,Sophia,Walker,Sophia.Walker894@gmail.com,6141.5093,F,1955-10-26,2024-08-20 03:53:08,Melbourne,VIC,Australia,Silver,True,2025-06-07 03:53:08.000000
+CUST00895,Sophia,Taylor,Sophia.Taylor895@gmail.com,+61.410.040.901,F,1982-11-28,2025-06-14 12:43:41,Wellington,WGN,New Zealand,Silver,True,2026-06-04 12:43:41.000000
+CUST00896,Jessica,Walker,JESSICA.WALKER896@GMAIL.COM,6984 7759,Unknown,1964-10-01,2025-08-11 05:24:53,Sydney,NSW,Australia,Gold,True,2026-02-22 05:24:53.000000
+CUST00897,James,Clark,James.Clark897@gmail.com,(07)53566905,Male,1979-08-12,2024-10-26 14:52:21,Sydney,NSW,Australia,Bronze,True,2024-12-28 14:52:21.000000
+CUST00898,Emily,Clark,EMILY.CLARK898@GMAIL.COM,7620 9184,Female,1972-11-10,2023-10-25 10:15:16,Brisbane,QLD,Australia,Bronze,True,2024-01-10 10:15:16.000000
+CUST00899,Emily,Clark,Emily.Clark899@gmail.com,(08)97863050,Male,1997-12-21,2024-06-11 21:31:35,Singapore,SG,Singapore,Gold,True,2024-10-31 21:31:35.000000
+CUST00900,John,Harris,John.Harris900@gmail.com,5739-7691,F,1993-07-07,2024-12-02 08:48:36,Wellington,WGN,New Zealand,Gold,True,2024-12-14 08:48:36.000000
+CUST00901,Emily,Brown,Emily.Brown901@gmail.com,+61264932898,Unknown,1974-02-02,2025-03-17 13:14:48,Perth,WA,Australia,Silver,True,2025-07-08 13:14:48.000000
+CUST00902,Michael,Walker,Michael.Walker902@gmail.com,+61248727178,M,1952-07-19,2023-12-07 10:23:18,Melbourne,VIC,Australia,Gold,True,2024-03-14 10:23:18.000000
+CUST00903,Emily,Nguyen,EMILY.NGUYEN903@GMAIL.COM,03.1160.2564,Male,1966-10-12,2024-06-03 20:20:27,Perth,WA,Australia,Bronze,True,2025-01-28 20:20:27.000000
+CUST00904,Emily,Martin,Emily.Martin904@gmail.com,+61.471.287.153,F,1965-05-20,2024-06-26 00:27:35,Perth,WA,Australia,Silver,True,2025-05-17 00:27:35.000000
+CUST00905,Olivia,Lee,Olivia.Lee905@gmail.com,5668.6334,Female,1989-07-31,2025-12-10 22:19:25,Auckland,AUK,N/A,Gold,True,2026-07-23 22:19:25.000000
+CUST00906,Daniel,Nguyen,Daniel.Nguyen906@gmail.com,1159.3195,Male,1958-04-05,2024-08-16 19:45:43,Singapor,SG,Singapore,Gold,True,2024-09-27 19:45:43.000000
+CUST00907,James,Nguyen,James.Nguyen907@gmail.com,+61 2 4098 3665,Unknown,1959-01-21,2024-09-20 14:44:14,Singapore,SG,Singapore,Silver,False,2025-07-04 14:44:14.000000
+CUST00908,Michael,Walker,Michael.Walker908@gmail.com,+61.428.993.160,Female,2002-11-15,2024-12-09 20:26:48,Pert,WA,Australia,Silver,True,2025-06-18 20:26:48.000000
+CUST00909,Daniel,Taylor,Daniel.Taylor909@gmail.com,(03).4377.2942,M,1987-01-07,2025-05-07 07:53:15,Adelaide,SA,Australia,Bronze,True,2025-12-02 07:53:15.000000
+CUST00910,Sophia,Nguyen,Sophia.Nguyen910@gmail.com,9548-1497,Unknown,2001-03-23,2026-03-21 09:26:37,Wellington,WGN,New Zealand,Gold,True,2026-09-15 09:26:37.000000
+CUST00911,Jessica,Smith,Jessica.Smith911@gmail.com,+61760523302,Male,1993-05-01,2024-04-21 21:26:21,Wellington,WGN,New Zealand,Gold,True,2024-05-08 21:26:21.000000
+CUST00912,John,Nguyen,John.Nguyen912@gmail.com,(03)-0865-6756,Unknown,1983-07-24,2025-01-20 11:01:39,Singapore,SG,Singapore,Gold,True,2025-05-26 11:01:39.000000
+CUST00913,Michael,Smith,MICHAEL.SMITH913@GMAIL.COM,0444 386 125,Unknown,1976-12-30,2023-09-11 09:08:07,Melbourne,VIC,Australia,Bronze,True,2024-04-01 09:08:07.000000
+CUST00914,Emily,Martin,Emily.Martin914@gmail.com,4729-2774,Female,2001-07-30,2025-11-09 09:38:36,Wellington,WGN,New Zealand,Gold,True,2026-08-08 09:38:36.000000
+CUST00915,Daniel​,Lee,NULL,03.0591.2662,Female,2026-08-30,2024-04-12 16:01:40, Sydney ,AUK,New Zealand,Gold,True,2024-07-28 16:01:40.000000
+CUST00916,Michael,Walker,MICHAEL.WALKER916@GMAIL.COM,(08)20185962,Male,1954-03-22,2023-10-19 00:17:26,Melbourne,VIC,Australia,Gold,True,2024-05-19 00:17:26.000000
+CUST00917,Michael,Taylor,Michael.Taylor917@gmail.com,0213674926,Female,1993-01-19,2025-02-08 09:21:34,Brisbane,QLD,Australia,Gold,True,2025-04-05 09:21:34.000000
+CUST00918,Michael,Brown,MICHAEL.BROWN918@GMAIL.COM,+61.417.647.501,Female,2003-03-08,2026-05-01 11:21:10,Brisbane,QLD,Australia,Gold,True,2026-11-26 11:21:10.000000
+CUST00919,Sarah,Nguyen,SARAH.NGUYEN919@GMAIL.COM,78309997,M,1958-04-28,2023-09-28 04:18:07,Melbourne,VIC,Australia,Gold,True,2024-03-21 04:18:07.000000
+CUST00920,Olivia,Lee,OLIVIA.LEE920@GMAIL.COM,92676492,M,,2026-05-04 11:20:45,Adelaide,SA,Australia,Bronze,True,2027-02-26 11:20:45.000000
+CUST00921,John,Martin,John.Martin921@gmail.com,8260.6888,Unknown,1957-02-25,2024-10-09 00:47:12,Adelaide,SA,Australia,Silver,True,2025-03-30 00:47:12.000000
+CUST00922,Jessica,Taylor,Jessica.Taylor922@gmail.com,0498 131 292,Male,1983-08-20,2023-08-30 02:55:00,Auckland,AUK,New Zealand,Silver,True,2023-09-28 02:55:00.000000
+CUST00923,John,Walker,John.Walker923@gmail.com,+61.7.1029.3218,M,1950-10-01,2025-09-30 12:53:53,Wellington,WGN,New Zealand,Gold,True,2025-12-10 12:53:53.000000
+CUST00924,James,Wilson,James.Wilson924@gmail.com,1845.8260,Female,1967-11-10,2023-07-16 04:27:47,Perth,WA,Australia,Gold,True,2024-06-17 04:27:47.000000
+CUST00925,Emily,Smith,Emily.Smith925@gmail.com,8487-2975,Male,1967-04-15,2024-08-31 18:33:04,Aucklan,AUK,New Zealand,Gold,True,2024-09-23 18:33:04.000000
+CUST00926,Sophia,Walker,Sophia.Walker926@gmail.com,+61 488 310 303,M,1985-12-14,2024-11-19 19:14:58,Melbourne,VIC,Australia,Gold,True,2025-07-20 19:14:58.000000
+CUST00927,Sophia,Brown,Sophia.Brown927@gmail.com,03.9839.5429,Unknown,1960-01-11,2024-08-30 09:20:29,Sydney,NSW,Australia,Silver,True,2025-01-31 09:20:29.000000
+CUST00928,Olivia,Lee,Olivia.Lee928@gmail.com,0444-626-714,M,1979-02-08,2023-09-15 07:42:02,Perth,WA,Australia,Bronze,True,2024-08-17 07:42:02.000000
+CUST00929,John,Nguyen,John.Nguyen929@gmail.com,03 1435 9892,Male,1996-06-04,2025-03-13 13:19:17, Sydney ,AUK,New Zealand,Gold,True,2025-07-03 13:19:17.000000
+CUST00930,Sarah,Nguyen,Sarah.Nguyen930@gmail.com,(08).6093.1418,Unknown,1978-12-12,2024-01-16 05:56:46,Singapore,SG,Singapore,Gold,False,2024-05-09 05:56:46.000000
+CUST00931,Jessica,Martin,Jessica.Martin931@gmail.com,0461-515-542,F,1957-11-14,2026-04-19 07:57:58,Wellington,WGN,New Zealand,Bronze,True,2026-11-28 07:57:58.000000
+CUST00932,David,Lee,DAVID.LEE932@GMAIL.COM,(02) 1636 1128,Unknown,2004-09-11,2024-05-07 12:31:06,Auckland,AUK,New Zealand,Silver,True,2024-07-05 12:31:06.000000
+CUST00933,Jessica,Martin,Jessica.Martin933@gmail.com,0471.859.484,Female,1999-12-13,2024-09-10 00:22:02,Sydney,NSW,Australia,Silver,True,2024-12-16 00:22:02.000000
+CUST00934,Jessica,Nguyen,Jessica.Nguyen934@gmail.com,2562-5889,Male,,2023-10-23 16:49:31,Perth,WA,Australia,Bronze,True,2024-06-14 16:49:31.000000
+CUST00935,David,Brown,David.Brown935@gmail.com,+61340822269,M,2008-03-15,2025-02-06 07:17:55,Singapore,SG,Singapore,Gold,True,2026-01-12 07:17:55.000000
+CUST00936,James,Lee,James.Lee936@gmail.com,5396-7275,Female,2000-06-07,2024-07-11 03:38:39,Singapore,SG,Singapore,Bronze,True,2024-12-07 03:38:39.000000
+CUST00937,Jessica,Nguyen,Jessica.Nguyen937@gmail.com,0444 683 414,M,2004-09-21,2025-05-19 20:29:59,Perth,WA,Australia,Bronze,True,2025-09-11 20:29:59.000000
+CUST00938,Daniel,Wilson,Daniel.Wilson938@gmail.com,1131.2901,Female,1978-01-18,2024-09-19 15:02:55,Brisbane,QLD,Australia,Gold,True,2025-03-10 15:02:55.000000
+CUST00939,Jessica,Martin,Jessica.Martin939@gmail.com,0470-682-778,Unknown,2000-12-22,2024-08-08 20:39:51,Adelaide,SA,Australia,Silver,False,2025-08-01 20:39:51.000000
+CUST00940,Jessica,Clark,Jessica.Clark940@gmail.com,0416-093-068,F,1997-01-03,2026-04-08 03:20:28,Sydney,NSW,Australia,Gold,True,2026-11-28 03:20:28.000000
+CUST00941,Olivia,Wilson,Olivia.Wilson941@gmail.com,0297283215,M,2001-05-27,2024-11-08 20:09:51,Perth,WA,Australia,Silver,True,2025-10-07 20:09:51.000000
+CUST00942,Sophia,Lee,Sophia.Lee942@gmail.com,0450 676 251,F,2007-07-05,2023-12-15 21:51:24,Brisbane,QLD,Australia,Bronze,False,2024-11-26 21:51:24.000000
+CUST00943,Olivia,Nguyen,Olivia.Nguyen943@gmail.com,0244744309,Female,1973-05-21,2026-04-11 16:40:54,Melbourne,VIC,Australia,Bronze,True,2027-02-08 16:40:54.000000
+CUST00944,Daniel,Brown,DANIEL.BROWN944@GMAIL.COM,(02)-7970-5097,F,1977-03-04,2024-04-24 14:59:13,Perth,WA,Australia,Gold,True,2025-02-23 14:59:13.000000
+CUST00945,Sarah,Walker,Sarah.Walker945@gmail.com,(02)05265016,M,1972-09-29,2024-08-28 06:41:24,Wellington,WGN,New Zealand,Bronze,True,2025-03-04 06:41:24.000000
+CUST00946,Sarah,Walker,Sarah.Walker946@gmail.com,8826.1702,Female,1983-11-14,2024-03-24 16:21:43,Pert,WA,Australia,Silver,True,2025-01-11 16:21:43.000000
+CUST00947,Sarah,Clark,Sarah.Clark947@gmail.com,(03) 7654 5628,Unknown,2002-09-30,2026-03-07 20:26:27,Singapore,SG,Singapore,Bronze,False,2026-08-06 20:26:27.000000
+CUST00948,Sarah,Harris,Sarah.Harris948@gmail.com,77225605,Female,2005-08-12,2024-07-14 10:22:36,Sydney,NSW,Australia,Bronze,True,2025-04-11 10:22:36.000000
+CUST00949,Sophia,Harris,Sophia.Harris949@gmail.com,34026650,M,1998-08-25,2024-03-26 02:40:08,Melbourne,VIC,Australia,Bronze,True,2025-02-26 02:40:08.000000
+CUST00950,Michael,Smith,Michael.Smith950@gmail.com,08.4167.8725,F,1961-04-18,2026-03-22 17:17:15,Auckland,AUK,New Zealand,Bronze,True,2026-07-05 17:17:15.000000
+CUST00951,John,Lee,John.Lee951@gmail.com,0462 110 225,M,2001-07-01,2025-02-01 23:49:49,Adelaide,SA,Australia,Bronze,True,2025-09-05 23:49:49.000000
+CUST00952,James,Wilson,James.Wilson952@gmail.com,+61.430.569.067,Unknown,1984-05-30,2023-06-13 00:14:29,Singapore,SG,Singapore,Silver,True,2023-11-20 00:14:29.000000
+CUST00953,James,Brown,James.Brown953@gmail.com,+61263928234,F,1970-01-31,2024-08-03 05:25:17,Sydney,NSW,Australia,Bronze,True,2025-01-03 05:25:17.000000
+CUST00954,Emily,Clark,Emily.Clark954@gmail.com,(03) 6371 8923,Male,2002-07-25,2023-11-17 11:37:39,Brisbane,QLD,Australia,Silver,True,2024-08-24 11:37:39.000000
+CUST00955,Michael,Martin,Michael.Martin955@gmail.com,+61-423-126-043,Unknown,1990-08-14,2026-01-23 18:45:28,Adelaide,SA,Australia,Bronze,False,2026-04-06 18:45:28.000000
+CUST00956,David,Brown,David.Brown956@gmail.com,9310 6684,Female,1960-05-03,2025-03-15 01:05:55,Brisbane,QLD,Australia,Bronze,True,2025-10-23 01:05:55.000000
+CUST00957,Emily,Lee,Emily.Lee957@gmail.com,0356708604,M,1998-01-12,2026-01-30 14:52:43,Melbourne,VIC,Australia,Silver,True,2026-07-17 14:52:43.000000
+CUST00958,David,Nguyen,David.Nguyen958@gmail.com,(07)56350200,Female,1957-11-16,2024-07-14 01:35:36,Perth,WA,Australia,Bronze,True,2024-11-04 01:35:36.000000
+CUST00959,Sarah,Nguyen,Sarah.Nguyen959@gmail.com,(03).4749.1624,Unknown,1953-12-07,2026-03-13 18:00:53,Adelaide,SA,Australia,Silver,True,2026-04-30 18:00:53.000000
+CUST00960,David,Harris,David.Harris960@gmail.com,(07).1108.2555,F,1983-10-26,2024-12-07 14:39:46,Melbourne,VIC,Australia,Silver,True,2025-06-24 14:39:46.000000
+CUST00961,James,Harris,James.Harris961@gmail.com,0495 343 961,Unknown,2000-12-10,2025-11-22 15:34:04,Wellington,WGN,New Zealand,Gold,True,2025-11-26 15:34:04.000000
+CUST00962,Michael,Nguyen,Michael.Nguyen962@gmail.com,+61-491-093-371,F,1957-08-16,2023-12-11 12:13:12,Adelaide,SA,Australia,Gold,True,2024-06-17 12:13:12.000000
+CUST00963,Olivia,Nguyen,Olivia.Nguyen963@gmail.com,+61 454 738 202,Female,1955-06-26,2025-09-17 21:18:52,Auckland,AUK,New Zealand,Gold,True,2026-02-05 21:18:52.000000
+CUST00964,Emily,Wilson,Emily.Wilson964@gmail.com,0448-557-161,M,1963-06-07,2025-03-02 11:27:57,Melbourne,VIC,Australia,Gold,False,2025-08-09 11:27:57.000000
+CUST00965,Emily,Lee,Emily.Lee965@gmail.com,0480 294 240,M,1983-03-30,2025-03-03 16:58:44,Sydney,NSW,Australia,Silver,True,2025-11-10 16:58:44.000000
+CUST00966,Michael,Walker,Michael.Walker966@gmail.com,08.7881.2786,Female,1988-11-30,2023-08-25 05:54:48,Melbourne,VIC,Australia,Gold,True,2023-08-28 05:54:48.000000
+CUST00967,Jessica,Brown,Jessica.Brown967@gmail.com,+61 7 3202 9390,Unknown,1988-08-30,2025-01-18 00:49:50,Sydney,NSW,Australia,Bronze,True,2025-12-29 00:49:50.000000
+CUST00968,Jessica,Nguyen,Jessica.Nguyen968@gmail.com,+61.7.4344.8123,M,2004-03-10,2025-07-27 09:46:48,Sydney,NSW,Australia,Silver,True,2026-02-03 09:46:48.000000
+CUST00969,Emily,Harris,Emily.Harris969@gmail.com,0702424033,F,1953-06-28,2025-08-28 16:08:46,Melbourne,VIC,Australia,Bronze,True,2026-01-10 16:08:46.000000
+CUST00970,Sophia,Martin,Sophia.Martin970@gmail.com,5955 1842,M,1986-10-07,2023-11-19 07:03:23,Adelaide,SA,Australia,Silver,True,2024-08-08 07:03:23.000000
+CUST00971,Olivia,Smith,Olivia.Smith971@gmail.com,(07)-0053-4240,Male,1978-03-05,2025-12-27 17:04:27,Singapore,SG,Singapore,Gold,True,2025-12-29 17:04:27.000000
+CUST00972,Jessica,Smith,JESSICA.SMITH972@GMAIL.COM,0416.498.373,Female,1986-12-15,2026-03-08 21:56:51,Singapore,SG,Singapore,Bronze,True,2026-05-25 21:56:51.000000
+CUST00973,John,Nguyen,John.Nguyen973@gmail.com,08.2736.5271,Male,1972-06-14,2024-07-13 08:43:11,Adelaide,SA,Australia,Silver,True,2024-12-13 08:43:11.000000
+CUST00974,James,Wilson,JAMES.WILSON974@GMAIL.COM,+61.3.2397.2404,Male,1984-02-20,2024-02-28 18:41:13,Singapore,SG,Singapore,Gold,True,2024-05-09 18:41:13.000000
+CUST00975,Jessica,Brown,JESSICA.BROWN975@GMAIL.COM,+61 3 1216 3761,M,1961-06-22,2024-02-22 21:47:07,Adelaide,SA,Australia,Bronze,True,2024-08-09 21:47:07.000000
+CUST00976,Olivia,Wilson,OLIVIA.WILSON976@GMAIL.COM,02 9166 0100,F,1999-09-04,2025-08-18 03:05:58,Singapore,SG,Singapore,Silver,True,2026-08-18 03:05:58.000000
+CUST00977,Daniel,Harris,Daniel.Harris977@gmail.com,4290.0185,F,1959-05-20,2024-06-11 14:16:03,Wellington,WGN,New Zealand,Bronze,True,2024-06-21 14:16:03.000000
+CUST00978,John,Brown,JOHN.BROWN978@GMAIL.COM,03.7972.4572,Female,1998-07-12,2023-10-01 19:06:13,Auckland,AUK,New Zealand,Silver,True,2023-10-05 19:06:13.000000
+CUST00979,Olivia,Lee,Olivia.Lee979@gmail.com,0448-100-184,F,1966-12-23,2023-08-17 14:33:41,Perth,WA,Australia,Silver,True,2023-11-20 14:33:41.000000
+CUST00980,David,Brown,David.Brown980@gmail.com,+61-3-0303-6625,Unknown,1957-05-14,2025-07-25 11:03:18,Wellington,WGN,New Zealand,Gold,True,2025-09-15 11:03:18.000000
+CUST00981,Sophia,Nguyen,Sophia.Nguyen981@gmail.com,0817213145,F,1994-12-26,2024-08-10 09:46:24,Brisbane,QLD,Australia,Silver,False,2024-11-16 09:46:24.000000
+CUST00982,Emily,Lee,Emily.Lee982@gmail.com,(02).5109.2268,F,1955-07-31,2026-01-03 06:12:39,Wellington,WGN,New Zealand,Bronze,True,2026-11-23 06:12:39.000000
+CUST00983,Olivia,Smith,Olivia.Smith983@gmail.com,08-2494-5147,Male,1973-03-04,2025-12-09 06:30:29,Sydney,NSW,Australia,Gold,True,2026-05-01 06:30:29.000000
+CUST00984,Jessica,Smith,Jessica.Smith984@gmail.com,(02) 0225 2677,Male,1995-06-02,2024-12-16 04:52:58,Sydney,NSW,Australia,Silver,True,2025-04-03 04:52:58.000000
+CUST00985,Sophia,Lee,Sophia.Lee985@gmail.com,96421522,M,2005-10-28,2023-09-04 09:00:21,Adelaide,SA,Australia,Bronze,True,2024-02-06 09:00:21.000000
+CUST00986,James,Nguyen,James.Nguyen986@gmail.com,(07)76769523,Male,2002-08-14,2025-01-09 21:51:38, Sydney ,AUK,New Zealand,Bronze,True,2025-11-14 21:51:38.000000
+CUST00987,Emily,Clark,Emily.Clark987@gmail.com,0478-878-836,M,1976-06-18,2025-03-03 04:08:02,Melbourne,VIC,Australia,Gold,True,2025-05-03 04:08:02.000000
+CUST00988,Emily,Brown,Emily.Brown988@gmail.com,+61-3-1350-3058,Male,1956-01-29,2025-11-10 07:16:37,Melbourne,VIC,Australia,Gold,True,2026-05-04 07:16:37.000000
+CUST00989,Emily,Harris,Emily.Harris989@gmail.com,05524728,Male,1982-08-21,2023-12-16 08:04:03,Sydney,NSW,Australia,Gold,True,2024-12-14 08:04:03.000000
+CUST00990,Jessica,Walker,Jessica.Walker990@gmail.com,03.0212.6065,Unknown,1979-01-15,2024-06-02 12:19:49,Melbourne,VIC,Australia,Gold,True,2025-01-02 12:19:49.000000
+CUST00991,Michael,Clark,Michael.Clark991@gmail.com,91792025,F,1954-01-25,2026-05-16 09:31:29,Brisbane,QLD,Australia,Gold,True,2026-06-16 09:31:29.000000
+CUST00992,Olivia,Harris,Olivia.Harris992@gmail.com,0209622728,Unknown,1960-01-01,2023-09-22 12:27:18,Melbourne,VIC,Australia,Silver,True,2024-04-05 12:27:18.000000
+CUST00993,David,Brown,David.Brown993@gmail.com,+61857041200,Unknown,1997-12-03,2024-08-30 01:49:40,Brisbane,QLD,Australia,Silver,True,2024-09-03 01:49:40.000000
+CUST00994,James,Wilson,James.Wilson994@gmail.com,0420 667 849,F,1991-07-02,2024-02-16 10:54:38,Perth,WA,Australia,Bronze,False,2024-04-16 10:54:38.000000
+CUST00995,Emily,Wilson,EMILY.WILSON995@GMAIL.COM,0824186236,Male,1984-07-16,2024-09-09 05:08:40,Brisbane,QLD,Australia,Bronze,True,2024-11-16 05:08:40.000000
+CUST00996,Emily,Brown,Emily.Brown996@gmail.com,0828917756,Male,1992-07-06,2023-08-17 19:05:04,Sydney,NSW,Australia,Bronze,True,2024-02-21 19:05:04.000000
+CUST00997,James,Wilson,James.Wilson997@gmail.com,02-5634-1115,M,2006-09-06,2025-01-02 20:19:25,Wellington,WGN,New Zealand,Silver,True,2025-01-31 20:19:25.000000
+CUST00998,David,Nguyen,David.Nguyen998@gmail.com,3428 1139,M,1991-06-08,2024-10-24 22:39:42,Sydney,NSW,Australia,Gold,True,2025-08-18 22:39:42.000000
+CUST00999,Daniel,Wilson,Daniel.Wilson999@gmail.com,03.0341.9909,F,1951-02-18,2024-09-14 00:12:17,Perth,WA,Australia,Gold,True,2025-01-29 00:12:17.000000
+CUST01000,Daniel,Nguyen,Daniel.Nguyen1000@gmail.com,0514-0546,Female,2004-02-29,2025-06-12 09:00:13,Wellington,WGN,New Zealand,Bronze,True,2025-07-29 09:00:13.000000
+CUST00522,Emily,Clark,Emily.Clark522@gmail.com,(03)55904259,M,1979-03-18,2024-12-10 05:32:11,Sydney,NSW,Australia,Silver,True,2025-08-18 05:32:11.000000
+CUST00738,Emily,Wilson,Emily.Wilson738@gmail.com,+61.415.041.659,Female,2002-09-01,2025-07-04 14:17:14,Brisbane,QLD,Australia,Bronze,True,2026-05-29 14:17:14.000000
+CUST00741,Michael,Smith,Michael.Smith741@gmail.com,8961.6423,F,2004-09-13,2023-08-17 01:52:02,Adelaide,SA,Australia,Gold,True,2023-11-05 01:52:02.000000
+CUST00661,Daniel,Wilson,Daniel.Wilson661@gmail.com,0405 626 565,M,1991-06-07,2025-12-17 18:18:28,Perth,WA,Australia,Gold,True,2026-06-06 18:18:28.000000
+CUST00412,John,Harris,John.Harris412@gmail.com,+61 2 6484 0858,Unknown,1996-10-31,2024-10-02 08:46:14,Singapore,SG,Singapore,Bronze,True,2024-12-31 08:46:14.000000
+CUST00927,Sophia,Brown,Sophia.Brown927@gmail.com,03.9839.5429,Unknown,1960-01-11,2024-08-30 09:20:29,Sydney,NSW,Australia,Silver,True,2025-01-31 09:20:29.000000
+CUST00631,Sarah,Harris,Sarah.Harris631@gmail.com,(08).0108.2207,M,1979-12-19,2024-06-16 07:33:49,Wellington,WGN,New Zealand,Gold,True,2025-02-17 07:33:49.000000
+CUST00683,David,Martin,David.Martin683@gmail.com,0436 151 718,F,1979-03-31,2024-04-19 16:05:07,Singapore,SG,Singapore,Bronze,True,2024-06-28 16:05:07.000000
+CUST00515,James,Taylor,James.Taylor515@gmail.com,+61379194096,Male,,2024-10-08 04:46:07,Singapore,SG,Singapore,Gold,True,2025-04-19 04:46:07.000000
+CUST00366,John,Nguyen,John.Nguyen366@gmail.com,02.6846.0223,M,1955-03-27,2025-05-25 08:59:50,Perth,WA,Australia,Silver,True,2026-01-13 08:59:50.000000
+CUST00656,Emily,Clark,Emily.Clark656@gmail.com,6727 5208,Unknown,,2023-11-27 12:50:52,Sydney,NSW,Australia,Bronze,True,2024-07-24 12:50:52.000000
+CUST00657,Daniel,Walker,Daniel.Walker657@gmail.com,+61-447-492-975,M,1984-11-30,2024-10-18 10:24:33,Melbourne,VIC,Australia,Gold,True,2025-07-30 10:24:33.000000
+CUST00530,Emily,Taylor,EMILY.TAYLOR530@GMAIL.COM,5554 3840,Unknown,1977-02-27,2024-01-21 16:57:06,Adelaide,SA,Australia,Bronze,False,2024-11-08 16:57:06.000000
+CUST00322,Olivia,Walker,Olivia.Walker322@gmail.com,(02) 3965 2239,Female,1995-02-01,2024-05-31 10:11:58, Sydney ,VIC,Australia,Silver,True,2024-09-14 10:11:58.000000
+CUST00071,Emily,Lee,Emily.Lee71@gmail.com,03-3749-8941,F,2002-04-03,2026-04-28 22:32:02,Auckland,AUK,New Zealand,Bronze,True,2027-04-16 22:32:02.000000
+CUST00753,James​,Martin,bademail,+61.464.122.031,Male,2026-08-30,2026-04-29 17:07:41, Sydney ,VIC,Australia,Gold,True,2026-05-22 12:39:33.325056
+CUST00520,Daniel​,Taylor,missingatsign.com,03 7837 6938,M,2026-08-30,2025-03-27 18:22:27, Sydney ,VIC,Australia,Gold,True,2026-05-22 12:39:33.325056
+CUST00211,David​,Smith,@gmail.com,+61.484.145.933,Unknown,2026-08-30,2025-02-10 14:23:54, Sydney ,VIC,Australia,Gold,True,2026-05-22 12:39:33.325056
+CUST00612,Olivia​,Clark,test@,1947.0720,Male,2026-08-30,2023-07-15 23:04:48, Sydney ,WGN,New Zealand,Gold,False,2026-05-22 12:39:33.325056
+CUST00915,Daniel​,Lee,NULL,03.0591.2662,Female,2026-08-30,2024-04-12 16:01:40, Sydney ,AUK,New Zealand,Gold,True,2026-05-22 12:39:33.325056
+CUST00535,Daniel​,Smith,Daniel.Smith535@gmail.com,(08).6474.2312,Unknown,1999-11-12,2023-07-07 14:35:25, Sydney ,NSW,Australia,Gold,True,2026-05-22 12:39:33.325056
+CUST00842,James​,Smith,James.Smith842@gmail.com,0488 143 111,F,1955-12-30,2024-08-22 07:47:30, Sydney ,WGN,New Zealand,Gold,True,2026-05-22 12:39:33.325056
+CUST00200,Daniel​,Nguyen,Daniel.Nguyen200@gmail.com,(07)41986652,F,1971-12-18,2025-06-06 03:44:23, Sydney ,WA,Australia,Gold,True,2026-05-22 12:39:33.325056
+CUST00216,David​,Nguyen,David.Nguyen216@gmail.com,8740-6403,Male,1981-06-21,2025-10-14 19:30:16, Sydney ,SA,Australia,Gold,True,2026-05-22 12:39:33.325056
+CUST00589,David​,Lee,DAVID.LEE589@GMAIL.COM,2762 1267,Male,1955-04-09,2026-02-23 01:04:29, Sydney ,VIC,Australia,Gold,True,2026-05-22 12:39:33.325056
+CUST00595,John,Lee,John.Lee595@gmail.com,0479 565 442,Male,1982-04-17,2025-04-27 03:00:53, Sydney ,AUK,New Zealand,Gold,True,2026-05-22 12:39:33.325056
+CUST00430,Sarah,Nguyen,Sarah.Nguyen430@gmail.com,(03)-7881-6580,F,1965-08-01,2025-11-23 17:16:51, Sydney ,NSW,Australia,Gold,True,2026-05-22 12:39:33.325056
+CUST00548,Michael,Smith,Michael.Smith548@gmail.com,(08)-4212-3094,Male,1978-12-09,2024-09-12 08:45:47, Sydney ,AUK,New Zealand,Gold,True,2026-05-22 12:39:33.325056
+CUST00598,Daniel,Clark,Daniel.Clark598@gmail.com,(07) 4019 2927,Unknown,1959-05-29,2026-01-03 09:58:34, Sydney ,WA,Australia,Gold,True,2026-05-22 12:39:33.325056
+CUST00741,Michael,Smith,Michael.Smith741@gmail.com,8961.6423,F,2004-09-13,2023-08-17 01:52:02, Sydney ,SA,Australia,Gold,True,2026-05-22 12:39:33.325056
+CUST00406,John,Lee,John.Lee406@gmail.com,2281.6064,Female,1962-06-17,2026-04-17 06:44:18, Sydney ,SA,Australia,Gold,True,2026-05-22 12:39:33.325056
+CUST00986,James,Nguyen,James.Nguyen986@gmail.com,(07)76769523,Male,2002-08-14,2025-01-09 21:51:38, Sydney ,AUK,New Zealand,Gold,True,2026-05-22 12:39:33.325056
+CUST00356,James,Clark,James.Clark356@gmail.com,7229 0349,F,2003-06-27,2026-04-16 13:37:16, Sydney ,QLD,Australia,Gold,True,2026-05-22 12:39:33.325056
+CUST00667,David,Lee,David.Lee667@gmail.com,+61-471-462-730,M,1968-04-05,2024-08-31 02:29:53, Sydney ,SG,Singapore,Gold,True,2026-05-22 12:39:33.325056
+CUST00824,Daniel,Taylor,Daniel.Taylor824@gmail.com,(07)98227495,F,1985-04-21,2026-02-28 04:41:39, Sydney ,WA,Australia,Gold,True,2026-05-22 12:39:33.325056
